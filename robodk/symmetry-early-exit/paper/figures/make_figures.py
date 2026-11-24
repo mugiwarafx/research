@@ -1,7 +1,6 @@
-"""Figures of the note that are computed, not drawn by hand. Run from the top folder of the repository:
+"""Figures of the note that are computed, not drawn by hand. Run from the folder that holds `experiments/`:
 
-    experiments/reference/.venv/bin/python -B paper/figures/make_figures.py            English
-    experiments/reference/.venv/bin/python -B paper/figures/make_figures.py --lang ca  Catalan (.ca.png, kept out of Git)
+    experiments/reference/.venv/bin/python -B paper/figures/make_figures.py
 
 grid-condition.png    the sampled centroid equals the axis only when the samples pair up around it
 exit-regions.png      where in the input square the early exit applies, for the tank controller and the
@@ -54,22 +53,6 @@ TEXT = {
         "time": "Time per inference (µs), logarithmic scale",
         "pyfuzzylite": "(a) pyfuzzylite", "numpy": "(b) NumPy engine", "untimed": "not timed",
     },
-    "ca": {
-        "pairs": "Mostres en parelles simètriques", "nopairs": "Mostres sense parella",
-        "y": "Sortida $y$, en passos de graella", "mu": "Pertinença",
-        "axis": "eix $c$", "sampled": "centroide mostrejat", "mirror": "posició simètrica",
-        "tank": "(a) Controlador del dipòsit\ntal com es distribueix", "eeg0": "(b) Controlador esquerra-dreta\nper EEG, fracció de nucli 0",
-        "eeg5": "(c) Controlador esquerra-dreta\nper EEG, fracció de nucli 0,5",
-        "level": "nivell", "change": "canvi de nivell", "conf": "confiança", "rate": "velocitat de canvi",
-        "share": "{:.1f}% del quadrat",
-        "g_tank": "Controlador del dipòsit", "g_eeg": "Controlador esquerra-dreta per EEG",
-        "g_joint_overlap": "Controlador d'articulació, amb solapament",
-        "g_joint_plain": "Controlador d'articulació, sense solapament",
-        "shipped": "tal com es distribueix", "core": "fracció de nucli {}", "exit_rate": "Taxa de sortida",
-        "sampling": "Mostreig", "exit": "Sortida anticipada", "direct": "Fórmula directa",
-        "time": "Temps per inferència (µs), escala logarítmica",
-        "pyfuzzylite": "(a) pyfuzzylite", "numpy": "(b) Motor NumPy", "untimed": "no mesurat",
-    },
 }
 
 
@@ -82,7 +65,6 @@ def grid_condition(t, out):
     its axis lies on a cell boundary, so the samples pair up around it; on the right it is moved by
     0.3 of a step and they do not."""
     W, CLIP = 1.2, 0.7
-    sep = "," if t is TEXT["ca"] else "."
     ys = np.arange(10) + 0.5
     fig, axes = plt.subplots(1, 2, figsize=(7.2, 2.6), sharey=True)
     for ax, c, title in ((axes[0], 5.0, t["pairs"]), (axes[1], 5.3, t["nopairs"])):
@@ -98,8 +80,8 @@ def grid_condition(t, out):
         ax.vlines(c, 0, 0.78, color=INK, lw=0.9, linestyles=(0, (2, 2)), zorder=4)
         ax.vlines(yc, 0, 0.78, color=ORANGE, lw=1.6, zorder=5)
         # The three notes sit above the vertical lines, so that a long label never crosses them.
-        ax.text(2.6, 1.07, f"{t['axis']} = {c:.3f}".replace(".", sep), fontsize=9.5, color=INK, va="center")
-        ax.text(2.6, 0.97, f"{t['sampled']} = {yc:.3f}".replace(".", sep), fontsize=9.5, color=ORANGE, va="center")
+        ax.text(2.6, 1.07, f"{t['axis']} = {c:.3f}", fontsize=9.5, color=INK, va="center")
+        ax.text(2.6, 0.97, f"{t['sampled']} = {yc:.3f}", fontsize=9.5, color=ORANGE, va="center")
         ax.plot([2.72], [0.87], "o", mfc="none", mec=MUTED, ms=8, mew=1.0)
         ax.text(2.9, 0.87, t["mirror"], fontsize=9.5, color=MUTED, va="center")
         ax.set_title(title, fontsize=10.5, color=INK, pad=4)
@@ -107,7 +89,7 @@ def grid_condition(t, out):
         ax.set_ylim(0, 1.14)
         ax.set_xticks(range(3, 8))
         ax.set_yticks([0, CLIP])
-        ax.set_yticklabels(["0", f"{CLIP:g}".replace(".", sep)])
+        ax.set_yticklabels(["0", f"{CLIP:g}"])
         ax.set_xlabel(t["y"])
     axes[0].set_ylabel(t["mu"])
     fig.tight_layout(w_pad=2.0)
@@ -148,7 +130,6 @@ def tank_exit_mask(levels, changes):
 def exit_regions(t, out, n=400):
     import lean_engine
 
-    sep = "," if t is TEXT["ca"] else "."
     cells = (np.arange(n) + 0.5) / n
     lv, ch = -1 + 2 * cells, -0.1 + 0.2 * cells
     x = -1 + 2 * cells
@@ -164,13 +145,13 @@ def exit_regions(t, out, n=400):
         for s in ("top", "right"):
             ax.spines[s].set_visible(True)
         ax.set_title(title, fontsize=9.5, color=INK, pad=4, linespacing=1.25)
-        share = t["share"].format(100 * mask.mean()).replace(".", sep)
+        share = t["share"].format(100 * mask.mean())
         ax.set_xlabel(f"{xl}\n{share}", fontsize=9.5, linespacing=1.6)
         ax.set_ylabel(yl, fontsize=9.5, labelpad=1)
         ax.set_xticks([ext[0], 0, ext[1]])
         ax.set_yticks([ext[2], 0, ext[3]])
-        ax.set_xticklabels([f"{v:g}".replace(".", sep).replace("-", "−") for v in (ext[0], 0, ext[1])], fontsize=9)
-        ax.set_yticklabels([f"{v:g}".replace(".", sep).replace("-", "−") for v in (ext[2], 0, ext[3])], fontsize=9)
+        ax.set_xticklabels([f"{v:g}".replace("-", "−") for v in (ext[0], 0, ext[1])], fontsize=9)
+        ax.set_yticklabels([f"{v:g}".replace("-", "−") for v in (ext[2], 0, ext[3])], fontsize=9)
     fig.tight_layout(w_pad=1.2)
     fig.savefig(out)
     plt.close(fig)
@@ -213,11 +194,8 @@ def stored_times():
 def inference_times(t, out):
     """One row per controller and core share, one panel per engine; in each row the time per inference of
     sampling (ring), the early exit (diamond) and the direct formula (triangle) on a logarithmic axis."""
-    ca = t is TEXT["ca"]
-
     def num(v, digits=0):
-        text = f"{v:,.{digits}f}"
-        return text.translate(str.maketrans(",.", ".,")) if ca else text
+        return f"{v:,.{digits}f}"
 
     groups = stored_times()
     lines, y = [], 0.0                                   # (y, kind, payload), top to bottom
@@ -269,7 +247,7 @@ def inference_times(t, out):
         if kind == "head":
             fig.text(label_x, ypos, row, fontsize=9.5, color=INK, va="center", fontweight="bold")
         else:
-            core = t["shipped"] if row[0] is None else t["core"].format(f"{row[0]:g}".replace(".", "," if ca else "."))
+            core = t["shipped"] if row[0] is None else t["core"].format(f"{row[0]:g}")
             fig.text(label_x + 0.016, ypos, core, fontsize=9.5, color=INK, va="center")
             fig.text(rate_x, ypos, (num(100 * row[1], 1) + "%"), fontsize=9.5, color=INK, va="center", ha="right")
     head_y = axes[0].get_position().y1 + 5 / 72 / height     # the baseline of the panel titles
@@ -284,11 +262,9 @@ def inference_times(t, out):
 
 
 def main():
-    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--lang", choices=("en", "ca"), default="en")
-    args = ap.parse_args()
-    t = TEXT[args.lang]
-    suffix = ".ca.png" if args.lang == "ca" else ".png"
+    argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter).parse_args()
+    t = TEXT["en"]
+    suffix = ".png"
     grid_condition(t, os.path.join(HERE, "grid-condition" + suffix))
     shares = exit_regions(t, os.path.join(HERE, "exit-regions" + suffix))
     print("shares of the input square with an early exit:", [round(100 * s, 2) for s in shares])

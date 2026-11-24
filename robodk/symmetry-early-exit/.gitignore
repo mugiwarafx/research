@@ -20,9 +20,6 @@
 # Word files are only for conversion to other editors.
 /paper/*.docx
 
-# The Catalan versions of the note and of its figures are not part of the repository.
-/paper/*.ca.*
-/paper/figures/*.ca.*
 
 # Environments, caches and build products.
 .venv/

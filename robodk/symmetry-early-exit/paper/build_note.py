@@ -1,6 +1,6 @@
 """Builds the HTML of the note from its Markdown source, and on request the PDF and the Word file.
 
-    python3 paper/build_note.py          NOTE.md -> NOTE.html, and NOTE.ca.md -> NOTE.ca.html when it exists
+    python3 paper/build_note.py          NOTE.md -> NOTE.html
     python3 paper/build_note.py --check  also lists every letter set as a variable, with its context
     python3 paper/build_note.py --pdf    also prints each HTML file to PDF (needs Chrome or Chromium)
     python3 paper/build_note.py --docx   also converts each HTML file to Word (needs pandoc)
@@ -14,8 +14,8 @@ The note uses a small subset of Markdown, and only that subset is supported:
 - `# Title`, then one line with the kind of document; `## Section`.
 - Paragraphs with `**bold**`, `_italic_`, `` `code` `` and `[text](address)`.
 - A figure: a paragraph with only `![description](file)`, followed by a paragraph that starts with
-  `**Figure N.**` (or `**Figura N.**`) and is its caption.
-- A table: an optional paragraph that starts with `**Table N.**` (or `**Taula N.**`), its caption, followed
+  `**Figure N.**` and is its caption.
+- A table: an optional paragraph that starts with `**Table N.**`, its caption, followed
   by a pipe table. A separator row of `:---` cells marks a table of text, set left-aligned.
 - Under the last heading, each paragraph that starts with `[n]` is a reference.
 
@@ -208,13 +208,13 @@ CSS = """
 """
 
 PAGE = """<!doctype html>
-<html lang="{lang}">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
 <title>{title}</title>
-<style>{css}{extra}</style>
+<style>{css}</style>
 </head>
 <body>
 <main class="sheet">
@@ -334,10 +334,7 @@ def build(source):
         i += 1
     if references:
         out[-1] += "\n</div>"
-    lang = "ca" if source.name.endswith(".ca.md") else "en"
-    # The Catalan text is longer; a slightly smaller type on paper keeps the same number of pages.
-    extra = "\n  @media print { :root { --body: 10pt; } }\n" if lang == "ca" else ""
-    return PAGE.format(lang=lang, title=html.escape(title, quote=False), css=CSS, extra=extra, body="\n\n".join(out))
+    return PAGE.format(title=html.escape(title, quote=False), css=CSS, body="\n\n".join(out))
 
 
 BROWSERS = ("/Applications/Google Chrome.app/Contents/MacOS/Google Chrome", "/Applications/Chromium.app/Contents/MacOS/Chromium",
@@ -383,21 +380,17 @@ def main():
     unknown = options - {"--check", "--pdf", "--docx"}
     if unknown:
         raise SystemExit(f"unknown option: {' '.join(sorted(unknown))}\n{__doc__}")
-    for name in ("NOTE.md", "NOTE.ca.md"):
-        source = HERE / name
-        if not source.exists():
-            continue
-        variables.clear()
-        target = source.with_suffix(".html")
-        target.write_text(build(source), encoding="utf-8")
-        print(f"{name} -> {target.name}")
-        if "--check" in options:
-            for letter, context in variables:
-                print(f"   {letter}  …{' '.join(context.split())}…")
-        if "--pdf" in options:
-            print(f"{target.name} -> {print_pdf(target).name}")
-        if "--docx" in options:
-            print(f"{target.name} -> {convert_docx(target).name}")
+    source = HERE / "NOTE.md"
+    target = source.with_suffix(".html")
+    target.write_text(build(source), encoding="utf-8")
+    print(f"{source.name} -> {target.name}")
+    if "--check" in options:
+        for letter, context in variables:
+            print(f"   {letter}  …{' '.join(context.split())}…")
+    if "--pdf" in options:
+        print(f"{target.name} -> {print_pdf(target).name}")
+    if "--docx" in options:
+        print(f"{target.name} -> {convert_docx(target).name}")
 
 
 if __name__ == "__main__":
