@@ -1,0 +1,47 @@
+pyfuzzylite firing threshold (lib.abs_tolerance): 1e-05; gaps are absolute, in output units
+closed forms of the sampled sum against brute-force sums, 100,001 heights in [0, 1]:
+    nodes     largest difference 3.55e-15
+    midpoints largest difference 3.55e-15
+    sampled sum minus continuous area 20(2a - a^2): nodes up to 0.0125, midpoints up to 0.0125 (a full triangle is 20)
+
+tank2 as shipped: output [-1, 1], midpoint rule with 200 intervals (step 0.01); implication AlgebraicProduct, aggregation Maximum
+    every term centre lies on an interval boundary, so the midpoints pair up around it: True
+    grid 81 x 41 = 3,321 inputs; 0 with no fired rule (the engine returns its default)
+    1 active output term(s):   2337 inputs   largest gap: direct 4.441e-16 (2.22e-14% of range)
+    2 active output term(s):    984 inputs   largest gap: direct 6.661e-16 (3.33e-14% of range)
+
+W3 interior governor, NumPy engine (201 nodes, step 1, minimum implication, maximum aggregation):
+  core share 0, grid 161 x 161 = 25,921 inputs
+    1 active output term(s):   3535 inputs   largest gap: sampled_form 1.421e-14 (7.11e-15% of range)  continuous_form 2.842e-14 (1.42e-14% of range)
+    2 active output term(s):   7176 inputs   largest gap: sampled_form 5.684e-14 (2.84e-14% of range)  continuous_form 2.937e-02 (1.47e-02% of range)
+    3 active output term(s):  15210 inputs   largest gap: sampled_form 2.842e-14 (1.42e-14% of range)  continuous_form 5.919e-02 (2.96e-02% of range)
+  core share 0.25, grid 161 x 161 = 25,921 inputs
+    1 active output term(s):   6375 inputs   largest gap: sampled_form 2.842e-14 (1.42e-14% of range)  continuous_form 2.842e-14 (1.42e-14% of range)
+    2 active output term(s):  11136 inputs   largest gap: sampled_form 4.263e-14 (2.13e-14% of range)  continuous_form 2.507e-02 (1.25e-02% of range)
+    3 active output term(s):   8410 inputs   largest gap: sampled_form 4.263e-14 (2.13e-14% of range)  continuous_form 4.880e-02 (2.44e-02% of range)
+  core share 0.5, grid 161 x 161 = 25,921 inputs
+    1 active output term(s):  11215 inputs   largest gap: sampled_form 1.421e-14 (7.11e-15% of range)  continuous_form 2.842e-14 (1.42e-14% of range)
+    2 active output term(s):  11096 inputs   largest gap: sampled_form 2.842e-14 (1.42e-14% of range)  continuous_form 2.842e-14 (1.42e-14% of range)
+    3 active output term(s):   3610 inputs   largest gap: sampled_form 2.132e-14 (1.07e-14% of range)  continuous_form 2.132e-14 (1.07e-14% of range)
+  core share 0.75, grid 161 x 161 = 25,921 inputs
+    1 active output term(s):  18055 inputs   largest gap: sampled_form 1.421e-14 (7.11e-15% of range)  continuous_form 2.842e-14 (1.42e-14% of range)
+    2 active output term(s):   7056 inputs   largest gap: sampled_form 1.421e-14 (7.11e-15% of range)  continuous_form 2.842e-14 (1.42e-14% of range)
+    3 active output term(s):    810 inputs   largest gap: sampled_form 1.421e-14 (7.11e-15% of range)  continuous_form 2.842e-14 (1.42e-14% of range)
+
+W3 interior governor, pyfuzzylite (midpoint rule, 200 intervals, step 1):
+  core share 0, grid 41 x 41 = 1,681 inputs, 0 with no fired rule
+    1 active output term(s):    295 inputs   largest gap: sampled_form 2.842e-14 (1.42e-14% of range)  continuous_form 2.842e-14 (1.42e-14% of range)
+    2 active output term(s):    576 inputs   largest gap: sampled_form 1.563e-13 (7.82e-14% of range)  continuous_form 1.563e-13 (7.82e-14% of range)
+    3 active output term(s):    810 inputs   largest gap: sampled_form 2.061e-13 (1.03e-13% of range)  continuous_form 2.132e-13 (1.07e-13% of range)
+  core share 0.25, grid 41 x 41 = 1,681 inputs, 0 with no fired rule
+    1 active output term(s):    463 inputs   largest gap: sampled_form 2.842e-14 (1.42e-14% of range)  continuous_form 2.842e-14 (1.42e-14% of range)
+    2 active output term(s):    728 inputs   largest gap: sampled_form 1.563e-13 (7.82e-14% of range)  continuous_form 6.168e-03 (3.08e-03% of range)
+    3 active output term(s):    490 inputs   largest gap: sampled_form 2.061e-13 (1.03e-13% of range)  continuous_form 6.836e-03 (3.42e-03% of range)
+  core share 0.5, grid 41 x 41 = 1,681 inputs, 0 with no fired rule
+    1 active output term(s):    711 inputs   largest gap: sampled_form 2.842e-14 (1.42e-14% of range)  continuous_form 2.842e-14 (1.42e-14% of range)
+    2 active output term(s):    720 inputs   largest gap: sampled_form 1.421e-13 (7.11e-14% of range)  continuous_form 1.563e-13 (7.82e-14% of range)
+    3 active output term(s):    250 inputs   largest gap: sampled_form 2.061e-13 (1.03e-13% of range)  continuous_form 2.132e-13 (1.07e-13% of range)
+  core share 0.75, grid 41 x 41 = 1,681 inputs, 0 with no fired rule
+    1 active output term(s):   1039 inputs   largest gap: sampled_form 1.421e-14 (7.11e-15% of range)  continuous_form 1.421e-14 (7.11e-15% of range)
+    2 active output term(s):    552 inputs   largest gap: sampled_form 1.563e-13 (7.82e-14% of range)  continuous_form 1.563e-13 (7.82e-14% of range)
+    3 active output term(s):     90 inputs   largest gap: sampled_form 1.208e-13 (6.04e-14% of range)  continuous_form 1.350e-13 (6.75e-14% of range)

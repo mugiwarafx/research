@@ -1,0 +1,27 @@
+[23:56:47] start  tests
+[23:58:51] done   tests
+[23:58:51] start  note_cases
+[23:58:51] done   note_cases
+[23:58:51] start  grid_bias
+[23:59:52] done   grid_bias
+[23:59:52] start  cbench
+[00:00:00] done   cbench
+[00:00:00] start  w1_corpus
+[00:21:50] done   w1_corpus
+[00:21:50] start  w1_corpus_exact
+[00:42:19] done   w1_corpus_exact
+[00:42:20] start  pyfuzzylite
+[01:09:17] done   pyfuzzylite
+[01:09:17] start  skfuzzy
+[01:15:13] done   skfuzzy
+[01:15:14] start  w2_loop
+[03:07:48] done   w2_loop
+[03:07:48] start  w2_loop_exact
+[03:39:25] done   w2_loop_exact
+[03:39:25] start  w3_bci
+[05:31:41] done   w3_bci
+[05:31:41] start  w4_lean
+[05:32:18] done   w4_lean
+[05:32:18] start  w4_fuzzylite
+[05:36:52] done   w4_fuzzylite
+[05:36:52] finished; results in results-laptop-i9-16cpu-32gb-20261118/ (start with results-laptop-i9-16cpu-32gb-20261118/SUMMARY.md)

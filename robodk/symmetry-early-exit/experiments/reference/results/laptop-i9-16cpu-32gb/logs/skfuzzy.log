@@ -1,0 +1,4 @@
+Matplotlib is building the font cache; this may take a moment.
+points   101: compute   6186.4 us, defuzz share 10.9%, with exit   7105.8 us (0.87x), exits 29.3% of defuzz calls, max deviation 1.1e-16 of range
+points   201: compute   5600.3 us, defuzz share 14.0%, with exit   4618.3 us (1.21x), exits 29.3% of defuzz calls, max deviation 1.4e-16 of range
+points  1001: compute   6508.2 us, defuzz share 32.6%, with exit   6178.8 us (1.05x), exits 29.3% of defuzz calls, max deviation 5.8e-16 of range

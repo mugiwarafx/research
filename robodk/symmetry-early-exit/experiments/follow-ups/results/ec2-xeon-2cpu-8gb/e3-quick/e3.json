@@ -1,0 +1,1019 @@
+{
+ "experiment": "E3",
+ "quick": true,
+ "machine": {
+  "host": "ec2-xeon-2cpu-8gb",
+  "platform": "Linux-7.0.0-1010-aws-x86_64-with-glibc2.43",
+  "python": "3.13.12",
+  "logical_cpus": 2,
+  "pinned_to": [
+   1
+  ],
+  "clk_tck": 100,
+  "time": "2026-11-20 03:57:16 +0000",
+  "cpu_model": [
+   "Intel(R) Xeon(R) Platinum 8259CL CPU @ 2.50GHz"
+  ],
+  "cpu_mhz": [
+   "2499.998",
+   "2499.998"
+  ],
+  "virtualised": true,
+  "dmi_vendor": "Amazon EC2",
+  "dmi_product": "t3.large",
+  "smt_siblings": {
+   "cpu0": "0-1",
+   "cpu1": "0-1"
+  },
+  "cpufreq_governor": null,
+  "clocksource": "tsc",
+  "loadavg": [
+   0.08,
+   0.02,
+   0.01
+  ],
+  "thread_env": {
+   "OMP_NUM_THREADS": "1",
+   "OPENBLAS_NUM_THREADS": "1",
+   "MKL_NUM_THREADS": "1",
+   "NUMEXPR_NUM_THREADS": "1"
+  }
+ },
+ "versions": {
+  "pyfuzzylite": "7.1.1",
+  "numpy": "2.3.5",
+  "scipy": "1.18.1",
+  "scikit-learn": "1.9.1",
+  "mne": "1.13.2"
+ },
+ "parameters": {
+  "SEED": 20261118,
+  "CORE_SHARES": [
+   0.0,
+   0.25,
+   0.5,
+   0.75
+  ],
+  "N_UNIFORM": 5000,
+  "CHECK_PER_KIND": 10,
+  "TIMED_INPUTS": 30,
+  "REPEATS": 3,
+  "SUBJECTS": [
+   1,
+   4
+  ],
+  "EXPANSIONS": [
+   [
+    2,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "RESOLUTION": 200,
+  "REL_TOL": 1e-09,
+  "firing_threshold": 0.0
+ },
+ "baseline": [
+  {
+   "core_share": 0.0,
+   "uniform": {
+    "inputs": 5000,
+    "no_exit": 1.0,
+    "one_term": 0.0,
+    "two_or_more_terms": 0.0
+   },
+   "disagreements_with_eligible_mask": 0,
+   "decoder_all": {
+    "inputs": 66151,
+    "no_exit": 1.0,
+    "one_term": 0.0,
+    "two_or_more_terms": 0.0
+   },
+   "decoder_varying": {
+    "inputs": 66151,
+    "no_exit": 1.0,
+    "one_term": 0.0,
+    "two_or_more_terms": 0.0
+   }
+  },
+  {
+   "core_share": 0.25,
+   "uniform": {
+    "inputs": 5000,
+    "no_exit": 0.963,
+    "one_term": 0.037,
+    "two_or_more_terms": 0.0
+   },
+   "disagreements_with_eligible_mask": 0,
+   "decoder_all": {
+    "inputs": 66151,
+    "no_exit": 0.9369775211259089,
+    "one_term": 0.0630224788740911,
+    "two_or_more_terms": 0.0
+   },
+   "decoder_varying": {
+    "inputs": 66151,
+    "no_exit": 0.9369775211259089,
+    "one_term": 0.0630224788740911,
+    "two_or_more_terms": 0.0
+   }
+  },
+  {
+   "core_share": 0.5,
+   "uniform": {
+    "inputs": 5000,
+    "no_exit": 0.8482,
+    "one_term": 0.1518,
+    "two_or_more_terms": 0.0
+   },
+   "disagreements_with_eligible_mask": 0,
+   "decoder_all": {
+    "inputs": 66151,
+    "no_exit": 0.7756647669725325,
+    "one_term": 0.22433523302746747,
+    "two_or_more_terms": 0.0
+   },
+   "decoder_varying": {
+    "inputs": 66151,
+    "no_exit": 0.7756647669725325,
+    "one_term": 0.22433523302746747,
+    "two_or_more_terms": 0.0
+   }
+  },
+  {
+   "core_share": 0.75,
+   "uniform": {
+    "inputs": 5000,
+    "no_exit": 0.6564,
+    "one_term": 0.3436,
+    "two_or_more_terms": 0.0
+   },
+   "disagreements_with_eligible_mask": 0,
+   "decoder_all": {
+    "inputs": 66151,
+    "no_exit": 0.5297274417620293,
+    "one_term": 0.4702725582379707,
+    "two_or_more_terms": 0.0
+   },
+   "decoder_varying": {
+    "inputs": 66151,
+    "no_exit": 0.5297274417620293,
+    "one_term": 0.4702725582379707,
+    "two_or_more_terms": 0.0
+   }
+  }
+ ],
+ "rows": [
+  {
+   "core_share": 0.0,
+   "expand": [
+    2,
+    2
+   ],
+   "rules": 33,
+   "uniform": {
+    "inputs": 5000,
+    "no_exit": 1.0,
+    "one_term": 0.0,
+    "two_or_more_terms": 0.0
+   },
+   "multi_term_sets": [],
+   "exactness": {
+    "checked": {
+     "no_exit": 10,
+     "one_term": 0,
+     "two_or_more_terms": 0
+    },
+    "certificate_disagreements_reference": 0,
+    "certificate_disagreements_pyfuzzylite": 0,
+    "max_gap_axis_vs_exact_centroid": 0.0,
+    "max_gap_axis_vs_sampled_engine": 0.0,
+    "max_gap_exit_vs_sampled_engine": 0.0,
+    "max_gap_sampled_engine_vs_exact_no_exit": 0.0041404718499835624,
+    "finite_mismatch": 0,
+    "passed": true
+   },
+   "decoder_all": {
+    "inputs": 66151,
+    "no_exit": 1.0,
+    "one_term": 0.0,
+    "two_or_more_terms": 0.0
+   },
+   "decoder_varying": {
+    "inputs": 66151,
+    "no_exit": 1.0,
+    "one_term": 0.0,
+    "two_or_more_terms": 0.0
+   }
+  },
+  {
+   "core_share": 0.0,
+   "expand": [
+    1,
+    3
+   ],
+   "rules": 33,
+   "uniform": {
+    "inputs": 5000,
+    "no_exit": 1.0,
+    "one_term": 0.0,
+    "two_or_more_terms": 0.0
+   },
+   "multi_term_sets": [],
+   "exactness": {
+    "checked": {
+     "no_exit": 10,
+     "one_term": 0,
+     "two_or_more_terms": 0
+    },
+    "certificate_disagreements_reference": 0,
+    "certificate_disagreements_pyfuzzylite": 0,
+    "max_gap_axis_vs_exact_centroid": 0.0,
+    "max_gap_axis_vs_sampled_engine": 0.0,
+    "max_gap_exit_vs_sampled_engine": 0.0,
+    "max_gap_sampled_engine_vs_exact_no_exit": 0.0037262435082183742,
+    "finite_mismatch": 0,
+    "passed": true
+   },
+   "decoder_all": {
+    "inputs": 66151,
+    "no_exit": 1.0,
+    "one_term": 0.0,
+    "two_or_more_terms": 0.0
+   },
+   "decoder_varying": {
+    "inputs": 66151,
+    "no_exit": 1.0,
+    "one_term": 0.0,
+    "two_or_more_terms": 0.0
+   }
+  },
+  {
+   "core_share": 0.0,
+   "expand": [
+    0,
+    0
+   ],
+   "rules": 28,
+   "uniform": {
+    "inputs": 5000,
+    "no_exit": 1.0,
+    "one_term": 0.0,
+    "two_or_more_terms": 0.0
+   },
+   "multi_term_sets": [],
+   "exactness": {
+    "checked": {
+     "no_exit": 10,
+     "one_term": 0,
+     "two_or_more_terms": 0
+    },
+    "certificate_disagreements_reference": 0,
+    "certificate_disagreements_pyfuzzylite": 0,
+    "max_gap_axis_vs_exact_centroid": 0.0,
+    "max_gap_axis_vs_sampled_engine": 0.0,
+    "max_gap_exit_vs_sampled_engine": 0.0,
+    "max_gap_sampled_engine_vs_exact_no_exit": 0.00461838926462832,
+    "finite_mismatch": 0,
+    "passed": true
+   },
+   "decoder_all": {
+    "inputs": 66151,
+    "no_exit": 1.0,
+    "one_term": 0.0,
+    "two_or_more_terms": 0.0
+   },
+   "decoder_varying": {
+    "inputs": 66151,
+    "no_exit": 1.0,
+    "one_term": 0.0,
+    "two_or_more_terms": 0.0
+   }
+  },
+  {
+   "core_share": 0.25,
+   "expand": [
+    2,
+    2
+   ],
+   "rules": 33,
+   "uniform": {
+    "inputs": 5000,
+    "no_exit": 0.9698,
+    "one_term": 0.0292,
+    "two_or_more_terms": 0.001
+   },
+   "multi_term_sets": [
+    {
+     "terms": "Z+F4",
+     "inputs": 5
+    }
+   ],
+   "exactness": {
+    "checked": {
+     "no_exit": 10,
+     "one_term": 10,
+     "two_or_more_terms": 5
+    },
+    "certificate_disagreements_reference": 0,
+    "certificate_disagreements_pyfuzzylite": 0,
+    "max_gap_axis_vs_exact_centroid": 5.684341886080802e-16,
+    "max_gap_axis_vs_sampled_engine": 7.105427357601002e-15,
+    "max_gap_exit_vs_sampled_engine": 7.105427357601002e-15,
+    "max_gap_sampled_engine_vs_exact_no_exit": 0.005762146064419937,
+    "finite_mismatch": 0,
+    "passed": true
+   },
+   "decoder_all": {
+    "inputs": 66151,
+    "no_exit": 0.9614669468337591,
+    "one_term": 0.03821559764780578,
+    "two_or_more_terms": 0.0003174555184350955
+   },
+   "decoder_varying": {
+    "inputs": 66151,
+    "no_exit": 0.9614669468337591,
+    "one_term": 0.03821559764780578,
+    "two_or_more_terms": 0.0003174555184350955
+   }
+  },
+  {
+   "core_share": 0.25,
+   "expand": [
+    1,
+    3
+   ],
+   "rules": 33,
+   "uniform": {
+    "inputs": 5000,
+    "no_exit": 0.9704,
+    "one_term": 0.0288,
+    "two_or_more_terms": 0.0008
+   },
+   "multi_term_sets": [
+    {
+     "terms": "Z+F4",
+     "inputs": 4
+    }
+   ],
+   "exactness": {
+    "checked": {
+     "no_exit": 10,
+     "one_term": 10,
+     "two_or_more_terms": 4
+    },
+    "certificate_disagreements_reference": 0,
+    "certificate_disagreements_pyfuzzylite": 0,
+    "max_gap_axis_vs_exact_centroid": 5.684341886080803e-16,
+    "max_gap_axis_vs_sampled_engine": 7.105427357601002e-15,
+    "max_gap_exit_vs_sampled_engine": 7.105427357601002e-15,
+    "max_gap_sampled_engine_vs_exact_no_exit": 0.006257784912136799,
+    "finite_mismatch": 0,
+    "passed": true
+   },
+   "decoder_all": {
+    "inputs": 66151,
+    "no_exit": 0.9478012426116007,
+    "one_term": 0.05115568925639824,
+    "two_or_more_terms": 0.001043068132001028
+   },
+   "decoder_varying": {
+    "inputs": 66151,
+    "no_exit": 0.9478012426116007,
+    "one_term": 0.05115568925639824,
+    "two_or_more_terms": 0.001043068132001028
+   }
+  },
+  {
+   "core_share": 0.25,
+   "expand": [
+    0,
+    0
+   ],
+   "rules": 28,
+   "uniform": {
+    "inputs": 5000,
+    "no_exit": 0.963,
+    "one_term": 0.037,
+    "two_or_more_terms": 0.0
+   },
+   "multi_term_sets": [],
+   "exactness": {
+    "checked": {
+     "no_exit": 10,
+     "one_term": 10,
+     "two_or_more_terms": 0
+    },
+    "certificate_disagreements_reference": 0,
+    "certificate_disagreements_pyfuzzylite": 0,
+    "max_gap_axis_vs_exact_centroid": 0.0,
+    "max_gap_axis_vs_sampled_engine": 7.105427357601002e-15,
+    "max_gap_exit_vs_sampled_engine": 7.105427357601002e-15,
+    "max_gap_sampled_engine_vs_exact_no_exit": 0.002421046194996279,
+    "finite_mismatch": 0,
+    "passed": true
+   },
+   "decoder_all": {
+    "inputs": 66151,
+    "no_exit": 0.9369775211259089,
+    "one_term": 0.0630224788740911,
+    "two_or_more_terms": 0.0
+   },
+   "decoder_varying": {
+    "inputs": 66151,
+    "no_exit": 0.9369775211259089,
+    "one_term": 0.0630224788740911,
+    "two_or_more_terms": 0.0
+   }
+  },
+  {
+   "core_share": 0.5,
+   "expand": [
+    2,
+    2
+   ],
+   "rules": 33,
+   "uniform": {
+    "inputs": 5000,
+    "no_exit": 0.8708,
+    "one_term": 0.126,
+    "two_or_more_terms": 0.0032
+   },
+   "multi_term_sets": [
+    {
+     "terms": "Z+F4",
+     "inputs": 16
+    }
+   ],
+   "exactness": {
+    "checked": {
+     "no_exit": 10,
+     "one_term": 10,
+     "two_or_more_terms": 10
+    },
+    "certificate_disagreements_reference": 0,
+    "certificate_disagreements_pyfuzzylite": 0,
+    "max_gap_axis_vs_exact_centroid": 1.7053025658242404e-15,
+    "max_gap_axis_vs_sampled_engine": 7.105427357601002e-15,
+    "max_gap_exit_vs_sampled_engine": 7.105427357601002e-15,
+    "max_gap_sampled_engine_vs_exact_no_exit": 0.0033333333333587234,
+    "finite_mismatch": 0,
+    "passed": true
+   },
+   "decoder_all": {
+    "inputs": 66151,
+    "no_exit": 0.8712339949509456,
+    "one_term": 0.12722407824522683,
+    "two_or_more_terms": 0.0015419268038276066
+   },
+   "decoder_varying": {
+    "inputs": 66151,
+    "no_exit": 0.8712339949509456,
+    "one_term": 0.12722407824522683,
+    "two_or_more_terms": 0.0015419268038276066
+   }
+  },
+  {
+   "core_share": 0.5,
+   "expand": [
+    1,
+    3
+   ],
+   "rules": 33,
+   "uniform": {
+    "inputs": 5000,
+    "no_exit": 0.8758,
+    "one_term": 0.1232,
+    "two_or_more_terms": 0.001
+   },
+   "multi_term_sets": [
+    {
+     "terms": "Z+F4",
+     "inputs": 5
+    }
+   ],
+   "exactness": {
+    "checked": {
+     "no_exit": 10,
+     "one_term": 10,
+     "two_or_more_terms": 5
+    },
+    "certificate_disagreements_reference": 0,
+    "certificate_disagreements_pyfuzzylite": 0,
+    "max_gap_axis_vs_exact_centroid": 5.684341886080803e-16,
+    "max_gap_axis_vs_sampled_engine": 7.105427357601002e-15,
+    "max_gap_exit_vs_sampled_engine": 7.105427357601002e-15,
+    "max_gap_sampled_engine_vs_exact_no_exit": 0.002723948747863858,
+    "finite_mismatch": 0,
+    "passed": true
+   },
+   "decoder_all": {
+    "inputs": 66151,
+    "no_exit": 0.8082266330063037,
+    "one_term": 0.1873441066650542,
+    "two_or_more_terms": 0.004429260328642046
+   },
+   "decoder_varying": {
+    "inputs": 66151,
+    "no_exit": 0.8082266330063037,
+    "one_term": 0.1873441066650542,
+    "two_or_more_terms": 0.004429260328642046
+   }
+  },
+  {
+   "core_share": 0.5,
+   "expand": [
+    0,
+    0
+   ],
+   "rules": 28,
+   "uniform": {
+    "inputs": 5000,
+    "no_exit": 0.8482,
+    "one_term": 0.1518,
+    "two_or_more_terms": 0.0
+   },
+   "multi_term_sets": [],
+   "exactness": {
+    "checked": {
+     "no_exit": 10,
+     "one_term": 10,
+     "two_or_more_terms": 0
+    },
+    "certificate_disagreements_reference": 0,
+    "certificate_disagreements_pyfuzzylite": 0,
+    "max_gap_axis_vs_exact_centroid": 0.0,
+    "max_gap_axis_vs_sampled_engine": 7.105427357601002e-15,
+    "max_gap_exit_vs_sampled_engine": 7.105427357601002e-15,
+    "max_gap_sampled_engine_vs_exact_no_exit": 0.0033333333333587234,
+    "finite_mismatch": 0,
+    "passed": true
+   },
+   "decoder_all": {
+    "inputs": 66151,
+    "no_exit": 0.7756647669725325,
+    "one_term": 0.22433523302746747,
+    "two_or_more_terms": 0.0
+   },
+   "decoder_varying": {
+    "inputs": 66151,
+    "no_exit": 0.7756647669725325,
+    "one_term": 0.22433523302746747,
+    "two_or_more_terms": 0.0
+   }
+  },
+  {
+   "core_share": 0.75,
+   "expand": [
+    2,
+    2
+   ],
+   "rules": 33,
+   "uniform": {
+    "inputs": 5000,
+    "no_exit": 0.7028,
+    "one_term": 0.2868,
+    "two_or_more_terms": 0.0104
+   },
+   "multi_term_sets": [
+    {
+     "terms": "Z+F4",
+     "inputs": 20
+    },
+    {
+     "terms": "PS+F6",
+     "inputs": 17
+    },
+    {
+     "terms": "NS+F2",
+     "inputs": 15
+    }
+   ],
+   "exactness": {
+    "checked": {
+     "no_exit": 10,
+     "one_term": 10,
+     "two_or_more_terms": 10
+    },
+    "certificate_disagreements_reference": 0,
+    "certificate_disagreements_pyfuzzylite": 0,
+    "max_gap_axis_vs_exact_centroid": 7.105427357601002e-15,
+    "max_gap_axis_vs_sampled_engine": 9.947598300641403e-14,
+    "max_gap_exit_vs_sampled_engine": 9.947598300641403e-14,
+    "max_gap_sampled_engine_vs_exact_no_exit": 0.0033333333333587234,
+    "finite_mismatch": 0,
+    "passed": true
+   },
+   "decoder_all": {
+    "inputs": 66151,
+    "no_exit": 0.6992940393947181,
+    "one_term": 0.2757932608728515,
+    "two_or_more_terms": 0.02491269973243035
+   },
+   "decoder_varying": {
+    "inputs": 66151,
+    "no_exit": 0.6992940393947181,
+    "one_term": 0.2757932608728515,
+    "two_or_more_terms": 0.02491269973243035
+   }
+  },
+  {
+   "core_share": 0.75,
+   "expand": [
+    1,
+    3
+   ],
+   "rules": 33,
+   "uniform": {
+    "inputs": 5000,
+    "no_exit": 0.7052,
+    "one_term": 0.2832,
+    "two_or_more_terms": 0.0116
+   },
+   "multi_term_sets": [
+    {
+     "terms": "NS+F2",
+     "inputs": 21
+    },
+    {
+     "terms": "Z+F4",
+     "inputs": 21
+    },
+    {
+     "terms": "PS+F6",
+     "inputs": 16
+    }
+   ],
+   "exactness": {
+    "checked": {
+     "no_exit": 10,
+     "one_term": 10,
+     "two_or_more_terms": 10
+    },
+    "certificate_disagreements_reference": 0,
+    "certificate_disagreements_pyfuzzylite": 0,
+    "max_gap_axis_vs_exact_centroid": 7.105427357601002e-15,
+    "max_gap_axis_vs_sampled_engine": 2.842170943040401e-14,
+    "max_gap_exit_vs_sampled_engine": 2.842170943040401e-14,
+    "max_gap_sampled_engine_vs_exact_no_exit": 0.0033333333333587234,
+    "finite_mismatch": 0,
+    "passed": true
+   },
+   "decoder_all": {
+    "inputs": 66151,
+    "no_exit": 0.5881241402246375,
+    "one_term": 0.3974694260101888,
+    "two_or_more_terms": 0.014406433765173619
+   },
+   "decoder_varying": {
+    "inputs": 66151,
+    "no_exit": 0.5881241402246375,
+    "one_term": 0.3974694260101888,
+    "two_or_more_terms": 0.014406433765173619
+   }
+  },
+  {
+   "core_share": 0.75,
+   "expand": [
+    0,
+    0
+   ],
+   "rules": 28,
+   "uniform": {
+    "inputs": 5000,
+    "no_exit": 0.6564,
+    "one_term": 0.3436,
+    "two_or_more_terms": 0.0
+   },
+   "multi_term_sets": [],
+   "exactness": {
+    "checked": {
+     "no_exit": 10,
+     "one_term": 10,
+     "two_or_more_terms": 0
+    },
+    "certificate_disagreements_reference": 0,
+    "certificate_disagreements_pyfuzzylite": 0,
+    "max_gap_axis_vs_exact_centroid": 0.0,
+    "max_gap_axis_vs_sampled_engine": 7.105427357601002e-15,
+    "max_gap_exit_vs_sampled_engine": 7.105427357601002e-15,
+    "max_gap_sampled_engine_vs_exact_no_exit": 0.004777772720800044,
+    "finite_mismatch": 0,
+    "passed": true
+   },
+   "decoder_all": {
+    "inputs": 66151,
+    "no_exit": 0.5297274417620293,
+    "one_term": 0.4702725582379707,
+    "two_or_more_terms": 0.0
+   },
+   "decoder_varying": {
+    "inputs": 66151,
+    "no_exit": 0.5297274417620293,
+    "one_term": 0.4702725582379707,
+    "two_or_more_terms": 0.0
+   }
+  }
+ ],
+ "decoder_ticks": 66151,
+ "output_axes": {
+  "NB": null,
+  "NS": -50.0,
+  "Z": 0.0,
+  "PS": 50.0,
+  "PB": null,
+  "F0": null,
+  "F1": -75.0,
+  "F2": -50.0,
+  "F3": -25.0,
+  "F4": 0.0,
+  "F5": 25.0,
+  "F6": 50.0,
+  "F7": 75.0,
+  "F8": null
+ },
+ "quiet_wait": {
+  "limit": 0.05,
+  "window_s": 5.0,
+  "readings": [
+   0.003
+  ],
+  "quiet": true
+ },
+ "timed_cell": {
+  "core_share": 0.75,
+  "expand": [
+   1,
+   3
+  ],
+  "inputs": {
+   "no_exit": 30,
+   "one_term": 30,
+   "two_or_more_terms": 30
+  },
+  "sets": {
+   "no_exit": {
+    "times": {
+     "sampled": {
+      "wall": [
+       0.003919013372311989,
+       0.0037523820996284486,
+       0.0036994557517270247
+      ],
+      "cpu": [
+       0.003918605866666702,
+       0.003752338833333309,
+       0.003698161099999986
+      ]
+     },
+     "exit": {
+      "wall": [
+       0.003820996234814326,
+       0.0037854131311178207,
+       0.0037689429086943467
+      ],
+      "cpu": [
+       0.0038209600666666787,
+       0.0037853330666666927,
+       0.0037684364666667135
+      ]
+     }
+    },
+    "us": {
+     "sampled": [
+      3699.4557517270246,
+      3725.9189256777368,
+      3752.3820996284485,
+      3835.6977359702187,
+      3919.0133723119893
+     ],
+     "exit": [
+      3768.942908694347,
+      3777.1780199060836,
+      3785.4131311178207,
+      3803.2046829660735,
+      3820.9962348143263
+     ]
+    },
+    "speedup": [
+     0.9912741277252298,
+     null,
+     null
+    ],
+    "blocks_off_cpu": 0
+   },
+   "one_term": {
+    "times": {
+     "sampled": {
+      "wall": [
+       0.0022516746694842974,
+       0.002245968828598658,
+       0.0022236252514024574
+      ],
+      "cpu": [
+       0.0022516601333333478,
+       0.0022451717333333695,
+       0.0022235878666666763
+      ]
+     },
+     "exit": {
+      "wall": [
+       9.747979541619619e-05,
+       9.867477541168531e-05,
+       9.567507853110631e-05
+      ],
+      "cpu": [
+       9.740983333331362e-05,
+       9.837693333333656e-05,
+       9.562010000004524e-05
+      ]
+     }
+    },
+    "us": {
+     "sampled": [
+      2223.6252514024573,
+      2234.797040000558,
+      2245.968828598658,
+      2248.821749041478,
+      2251.6746694842973
+     ],
+     "exit": [
+      95.67507853110631,
+      96.57743697365126,
+      97.47979541619618,
+      98.07728541394074,
+      98.67477541168532
+     ]
+    },
+    "speedup": [
+     23.040352300795785,
+     null,
+     null
+    ],
+    "blocks_off_cpu": 0
+   },
+   "two_or_more_terms": {
+    "times": {
+     "sampled": {
+      "wall": [
+       0.003557195235043764,
+       0.0035891627271970113,
+       0.0035166771772007148
+      ],
+      "cpu": [
+       0.003557193033333306,
+       0.003588817166666658,
+       0.0035158918666666613
+      ]
+     },
+     "exit": {
+      "wall": [
+       9.769697984059651e-05,
+       9.81504408021768e-05,
+       9.856754913926125e-05
+      ],
+      "cpu": [
+       9.760693333333847e-05,
+       9.806853333328054e-05,
+       9.848049999998665e-05
+      ]
+     }
+    },
+    "us": {
+     "sampled": [
+      3516.6771772007146,
+      3536.936206122239,
+      3557.195235043764,
+      3573.178981120388,
+      3589.1627271970115
+     ],
+     "exit": [
+      97.69697984059651,
+      97.92371032138665,
+      98.1504408021768,
+      98.35899497071902,
+      98.56754913926125
+     ]
+    },
+    "speedup": [
+     36.24227467519302,
+     null,
+     null
+    ],
+    "blocks_off_cpu": 0
+   }
+  },
+  "max_gap_exit_vs_sampled": 6.394884621840902e-14,
+  "equivalent": true,
+  "machine_by_repeat": [
+   {
+    "seconds": 0.768,
+    "own_cpu_share_of_wall": 1.0,
+    "loadavg_start": [
+     0.26,
+     0.06,
+     0.02
+    ],
+    "loadavg_end": [
+     0.26,
+     0.06,
+     0.02
+    ],
+    "cpus": {
+     "cpu": {
+      "busy": 0.5,
+      "steal": 0.0065
+     },
+     "cpu0": {
+      "busy": 0.0,
+      "steal": 0.0
+     },
+     "cpu1": {
+      "busy": 1.0,
+      "steal": 0.013
+     }
+    },
+    "other_processes_cpu_seconds": 0,
+    "busiest_other_processes": []
+   },
+   {
+    "seconds": 0.754,
+    "own_cpu_share_of_wall": 0.9997,
+    "loadavg_start": [
+     0.26,
+     0.06,
+     0.02
+    ],
+    "loadavg_end": [
+     0.26,
+     0.06,
+     0.02
+    ],
+    "cpus": {
+     "cpu": {
+      "busy": 0.5,
+      "steal": 0.0
+     },
+     "cpu0": {
+      "busy": 0.0,
+      "steal": 0.0
+     },
+     "cpu1": {
+      "busy": 1.0,
+      "steal": 0.0
+     }
+    },
+    "other_processes_cpu_seconds": 0,
+    "busiest_other_processes": []
+   },
+   {
+    "seconds": 0.746,
+    "own_cpu_share_of_wall": 0.9999,
+    "loadavg_start": [
+     0.26,
+     0.06,
+     0.02
+    ],
+    "loadavg_end": [
+     0.26,
+     0.06,
+     0.02
+    ],
+    "cpus": {
+     "cpu": {
+      "busy": 0.5,
+      "steal": 0.0
+     },
+     "cpu0": {
+      "busy": 0.0,
+      "steal": 0.0
+     },
+     "cpu1": {
+      "busy": 1.0,
+      "steal": 0.0
+     }
+    },
+    "other_processes_cpu_seconds": 0.01,
+    "busiest_other_processes": [
+     {
+      "name": "process-01",
+      "cpu_seconds": 0.01
+     }
+    ]
+   }
+  ],
+  "cost_model": {
+   "failed_check_factor": 1.0088026833654928,
+   "shared_axis_certificate": 1.231739426753195,
+   "single_term_rule_only": 1.2135297892292094
+  }
+ },
+ "finished": "2026-11-20 03:57:36 +0000"
+}

@@ -1,0 +1,527 @@
+{
+ "pyfuzzylite": "7.1.1",
+ "args": {
+  "samples": 5000,
+  "seed": 20261118,
+  "eps": 0.01,
+  "hires": 20000,
+  "hires_checks": 50,
+  "abs_tolerance": null,
+  "out": "results-laptop-i9-16cpu-32gb-20261118/corpus_scan.json"
+ },
+ "firing_threshold": 1e-05,
+ "rows": [
+  {
+   "engine": "AllTerms",
+   "output": "AllOutputTerms",
+   "inputs": 1,
+   "rules": 20,
+   "input_terms": [
+    "Bell",
+    "Concave",
+    "Cosine",
+    "Discrete",
+    "Gaussian",
+    "GaussianProduct",
+    "PiShape",
+    "Ramp",
+    "Rectangle",
+    "SShape",
+    "Sigmoid",
+    "SigmoidDifference",
+    "SigmoidProduct",
+    "Spike",
+    "Trapezoid",
+    "Triangle",
+    "ZShape"
+   ],
+   "output_terms": [
+    "Bell",
+    "Concave",
+    "Cosine",
+    "Discrete",
+    "Gaussian",
+    "GaussianProduct",
+    "PiShape",
+    "Ramp",
+    "Rectangle",
+    "SShape",
+    "Sigmoid",
+    "SigmoidDifference",
+    "SigmoidProduct",
+    "Spike",
+    "Trapezoid",
+    "Triangle",
+    "ZShape"
+   ],
+   "certified_output_terms": 5,
+   "output_term_count": 20,
+   "resolution": 200,
+   "samples": 5000,
+   "valid": 5000,
+   "eligible_share": 0.0,
+   "max_dev_vs_engine": 0.0,
+   "max_dev_vs_hires": 0.0,
+   "eligible_share_eps": 0.0,
+   "max_dev_eps_vs_engine": 0.0,
+   "defuzz_share_of_process": 0.9907483663107308,
+   "process_us": 11998.418087942991,
+   "file": "AllTerms.fll"
+  },
+  {
+   "engine": "ObstacleAvoidance",
+   "output": "mSteer",
+   "inputs": 1,
+   "rules": 2,
+   "input_terms": [
+    "Ramp"
+   ],
+   "output_terms": [
+    "Ramp"
+   ],
+   "certified_output_terms": 0,
+   "output_term_count": 2,
+   "resolution": 100,
+   "samples": 5000,
+   "valid": 5000,
+   "eligible_share": 0.0,
+   "max_dev_vs_engine": 0.0,
+   "max_dev_vs_hires": 0.0,
+   "eligible_share_eps": 0.0,
+   "max_dev_eps_vs_engine": 0.0,
+   "defuzz_share_of_process": 0.9833601145563303,
+   "process_us": 2286.721244431101,
+   "file": "ObstacleAvoidance.fll"
+  },
+  {
+   "engine": "SimpleDimmer",
+   "output": "Power",
+   "inputs": 1,
+   "rules": 3,
+   "input_terms": [
+    "Triangle"
+   ],
+   "output_terms": [
+    "Triangle"
+   ],
+   "certified_output_terms": 3,
+   "output_term_count": 3,
+   "resolution": 200,
+   "samples": 5000,
+   "valid": 5000,
+   "eligible_share": 0.4972,
+   "max_dev_vs_engine": 2.220446049250313e-15,
+   "max_dev_vs_hires": 1.836308882730009e-13,
+   "eligible_share_eps": 0.5018,
+   "max_dev_eps_vs_engine": 0.003547208927992429,
+   "defuzz_share_of_process": 0.982811445407871,
+   "process_us": 3747.368830477353,
+   "file": "SimpleDimmer.fll"
+  },
+  {
+   "engine": "SimpleDimmerChained",
+   "output": "Power",
+   "inputs": 1,
+   "rules": 6,
+   "input_terms": [
+    "Triangle"
+   ],
+   "output_terms": [
+    "Triangle"
+   ],
+   "certified_output_terms": 3,
+   "output_term_count": 3,
+   "resolution": 200,
+   "samples": 5000,
+   "valid": 5000,
+   "eligible_share": 0.4972,
+   "max_dev_vs_engine": 2.220446049250313e-15,
+   "max_dev_vs_hires": 1.836308882730009e-13,
+   "eligible_share_eps": 0.5018,
+   "max_dev_eps_vs_engine": 0.003547208927992429,
+   "defuzz_share_of_process": 0.27346846489125703,
+   "process_us": 16090.317575039808,
+   "file": "SimpleDimmerChained.fll"
+  },
+  {
+   "engine": "SimpleDimmerChained",
+   "output": "InversePower",
+   "inputs": 1,
+   "rules": 6,
+   "input_terms": [
+    "Triangle"
+   ],
+   "output_terms": [
+    "Cosine"
+   ],
+   "certified_output_terms": 1,
+   "output_term_count": 3,
+   "resolution": 500,
+   "samples": 5000,
+   "valid": 5000,
+   "eligible_share": 0.0,
+   "max_dev_vs_engine": 0.0,
+   "max_dev_vs_hires": 0.0,
+   "eligible_share_eps": 0.0056,
+   "max_dev_eps_vs_engine": 0.0036446067914397973,
+   "defuzz_share_of_process": 0.7168096034497903,
+   "process_us": 16090.317575039808,
+   "file": "SimpleDimmerChained.fll"
+  },
+  {
+   "engine": "SimpleDimmerInverse",
+   "output": "Power",
+   "inputs": 1,
+   "rules": 6,
+   "input_terms": [
+    "Triangle"
+   ],
+   "output_terms": [
+    "Triangle"
+   ],
+   "certified_output_terms": 3,
+   "output_term_count": 3,
+   "resolution": 200,
+   "samples": 5000,
+   "valid": 5000,
+   "eligible_share": 0.4972,
+   "max_dev_vs_engine": 2.220446049250313e-15,
+   "max_dev_vs_hires": 1.836308882730009e-13,
+   "eligible_share_eps": 0.5018,
+   "max_dev_eps_vs_engine": 0.003547208927992429,
+   "defuzz_share_of_process": 0.2747810914385348,
+   "process_us": 15226.986319362188,
+   "file": "SimpleDimmerInverse.fll"
+  },
+  {
+   "engine": "SimpleDimmerInverse",
+   "output": "InversePower",
+   "inputs": 1,
+   "rules": 6,
+   "input_terms": [
+    "Triangle"
+   ],
+   "output_terms": [
+    "Cosine"
+   ],
+   "certified_output_terms": 1,
+   "output_term_count": 3,
+   "resolution": 500,
+   "samples": 5000,
+   "valid": 5000,
+   "eligible_share": 0.0,
+   "max_dev_vs_engine": 0.0,
+   "max_dev_vs_hires": 0.0,
+   "eligible_share_eps": 0.0056,
+   "max_dev_eps_vs_engine": 0.0036446067914397973,
+   "defuzz_share_of_process": 0.7217343063438132,
+   "process_us": 15226.986319362188,
+   "file": "SimpleDimmerInverse.fll"
+  },
+  {
+   "engine": "mam21",
+   "output": "force",
+   "inputs": 2,
+   "rules": 4,
+   "input_terms": [
+    "Bell"
+   ],
+   "output_terms": [
+    "Bell"
+   ],
+   "certified_output_terms": 0,
+   "output_term_count": 4,
+   "resolution": 200,
+   "samples": 5000,
+   "valid": 5000,
+   "eligible_share": 0.0,
+   "max_dev_vs_engine": 0.0,
+   "max_dev_vs_hires": 0.0,
+   "eligible_share_eps": 0.0,
+   "max_dev_eps_vs_engine": 0.0,
+   "defuzz_share_of_process": 0.9884213399853381,
+   "process_us": 7734.780139790383,
+   "file": "matlab/mam21.fll"
+  },
+  {
+   "engine": "mam22",
+   "output": "force",
+   "inputs": 2,
+   "rules": 4,
+   "input_terms": [
+    "Bell"
+   ],
+   "output_terms": [
+    "Bell"
+   ],
+   "certified_output_terms": 0,
+   "output_term_count": 4,
+   "resolution": 200,
+   "samples": 5000,
+   "valid": 5000,
+   "eligible_share": 0.0,
+   "max_dev_vs_engine": 0.0,
+   "max_dev_vs_hires": 0.0,
+   "eligible_share_eps": 0.0,
+   "max_dev_eps_vs_engine": 0.0,
+   "defuzz_share_of_process": 0.49504130186826206,
+   "process_us": 15234.044710337186,
+   "file": "matlab/mam22.fll"
+  },
+  {
+   "engine": "mam22",
+   "output": "force2",
+   "inputs": 2,
+   "rules": 4,
+   "input_terms": [
+    "Bell"
+   ],
+   "output_terms": [
+    "Bell"
+   ],
+   "certified_output_terms": 0,
+   "output_term_count": 4,
+   "resolution": 200,
+   "samples": 5000,
+   "valid": 5000,
+   "eligible_share": 0.0,
+   "max_dev_vs_engine": 0.0,
+   "max_dev_vs_hires": 0.0,
+   "eligible_share_eps": 0.0,
+   "max_dev_eps_vs_engine": 0.0,
+   "defuzz_share_of_process": 0.4973869609173505,
+   "process_us": 15234.044710337186,
+   "file": "matlab/mam22.fll"
+  },
+  {
+   "engine": "shower",
+   "output": "cold",
+   "inputs": 2,
+   "rules": 9,
+   "input_terms": [
+    "Trapezoid",
+    "Triangle"
+   ],
+   "output_terms": [
+    "Triangle"
+   ],
+   "certified_output_terms": 3,
+   "output_term_count": 5,
+   "resolution": 200,
+   "samples": 5000,
+   "valid": 5000,
+   "eligible_share": 0.2988,
+   "max_dev_vs_engine": 2.7755575615628914e-16,
+   "max_dev_vs_hires": 1.0602629885170245e-14,
+   "eligible_share_eps": 0.307,
+   "max_dev_eps_vs_engine": 0.006417609558472287,
+   "defuzz_share_of_process": 0.4942883206956578,
+   "process_us": 8819.734407158103,
+   "file": "matlab/shower.fll"
+  },
+  {
+   "engine": "shower",
+   "output": "hot",
+   "inputs": 2,
+   "rules": 9,
+   "input_terms": [
+    "Trapezoid",
+    "Triangle"
+   ],
+   "output_terms": [
+    "Triangle"
+   ],
+   "certified_output_terms": 3,
+   "output_term_count": 5,
+   "resolution": 200,
+   "samples": 5000,
+   "valid": 5000,
+   "eligible_share": 0.3014,
+   "max_dev_vs_engine": 2.498001805406602e-16,
+   "max_dev_vs_hires": 1.2934098236883074e-14,
+   "eligible_share_eps": 0.3078,
+   "max_dev_eps_vs_engine": 0.0068715016162744225,
+   "defuzz_share_of_process": 0.4920403050370394,
+   "process_us": 8819.734407158103,
+   "file": "matlab/shower.fll"
+  },
+  {
+   "engine": "tank",
+   "output": "valve",
+   "inputs": 2,
+   "rules": 5,
+   "input_terms": [
+    "Gaussian"
+   ],
+   "output_terms": [
+    "Triangle"
+   ],
+   "certified_output_terms": 5,
+   "output_term_count": 5,
+   "resolution": 200,
+   "samples": 5000,
+   "valid": 5000,
+   "eligible_share": 0.0,
+   "max_dev_vs_engine": 0.0,
+   "max_dev_vs_hires": 0.0,
+   "eligible_share_eps": 0.0942,
+   "max_dev_eps_vs_engine": 0.011001743807067477,
+   "defuzz_share_of_process": 0.9856803974482532,
+   "process_us": 7090.915868838784,
+   "file": "matlab/tank.fll"
+  },
+  {
+   "engine": "tank2",
+   "output": "valve",
+   "inputs": 2,
+   "rules": 4,
+   "input_terms": [
+    "Trapezoid",
+    "Triangle"
+   ],
+   "output_terms": [
+    "Triangle"
+   ],
+   "certified_output_terms": 5,
+   "output_term_count": 5,
+   "resolution": 200,
+   "samples": 5000,
+   "valid": 5000,
+   "eligible_share": 0.6752,
+   "max_dev_vs_engine": 3.3306690738754696e-16,
+   "max_dev_vs_hires": 3.2751579226442118e-15,
+   "eligible_share_eps": 0.6936,
+   "max_dev_eps_vs_engine": 0.06713585706481184,
+   "defuzz_share_of_process": 0.9876173265302538,
+   "process_us": 4524.529122852255,
+   "file": "matlab/tank2.fll"
+  },
+  {
+   "engine": "tipper",
+   "output": "tip",
+   "inputs": 2,
+   "rules": 3,
+   "input_terms": [
+    "Gaussian",
+    "Trapezoid"
+   ],
+   "output_terms": [
+    "Triangle"
+   ],
+   "certified_output_terms": 3,
+   "output_term_count": 3,
+   "resolution": 200,
+   "samples": 5000,
+   "valid": 5000,
+   "eligible_share": 0.0,
+   "max_dev_vs_engine": 0.0,
+   "max_dev_vs_hires": 0.0,
+   "eligible_share_eps": 0.097,
+   "max_dev_eps_vs_engine": 0.013549266606030544,
+   "defuzz_share_of_process": 0.9892688774868846,
+   "process_us": 5336.280594114214,
+   "file": "matlab/tipper.fll"
+  },
+  {
+   "engine": "tipper1",
+   "output": "tip",
+   "inputs": 1,
+   "rules": 3,
+   "input_terms": [
+    "Gaussian"
+   ],
+   "output_terms": [
+    "Triangle"
+   ],
+   "certified_output_terms": 3,
+   "output_term_count": 3,
+   "resolution": 200,
+   "samples": 5000,
+   "valid": 5000,
+   "eligible_share": 0.0,
+   "max_dev_vs_engine": 0.0,
+   "max_dev_vs_hires": 0.0,
+   "eligible_share_eps": 0.19,
+   "max_dev_eps_vs_engine": 0.006469182284477881,
+   "defuzz_share_of_process": 0.9883621785693658,
+   "process_us": 4864.1269811894745,
+   "file": "matlab/tipper1.fll"
+  },
+  {
+   "engine": "investment_portfolio",
+   "output": "PercentageInStocks",
+   "inputs": 2,
+   "rules": 4,
+   "input_terms": [
+    "SShape",
+    "ZShape"
+   ],
+   "output_terms": [
+    "Gaussian"
+   ],
+   "certified_output_terms": 1,
+   "output_term_count": 3,
+   "resolution": 200,
+   "samples": 5000,
+   "valid": 5000,
+   "eligible_share": 0.0,
+   "max_dev_vs_engine": 0.0,
+   "max_dev_vs_hires": 0.0,
+   "eligible_share_eps": 0.0,
+   "max_dev_eps_vs_engine": 0.0,
+   "defuzz_share_of_process": 0.9862549158554343,
+   "process_us": 6666.186064283829,
+   "file": "octave/investment_portfolio.fll"
+  },
+  {
+   "engine": "mamdani_tip_calculator",
+   "output": "Tip",
+   "inputs": 2,
+   "rules": 4,
+   "input_terms": [
+    "Trapezoid"
+   ],
+   "output_terms": [
+    "Gaussian"
+   ],
+   "certified_output_terms": 1,
+   "output_term_count": 3,
+   "resolution": 200,
+   "samples": 5000,
+   "valid": 5000,
+   "eligible_share": 0.1448,
+   "max_dev_vs_engine": 0.0,
+   "max_dev_vs_hires": 4.914587255674026e-15,
+   "eligible_share_eps": 0.1478,
+   "max_dev_eps_vs_engine": 0.004159705643210879,
+   "defuzz_share_of_process": 0.4875266051308065,
+   "process_us": 8826.122578163631,
+   "file": "octave/mamdani_tip_calculator.fll"
+  },
+  {
+   "engine": "mamdani_tip_calculator",
+   "output": "CheckPlusTip",
+   "inputs": 2,
+   "rules": 4,
+   "input_terms": [
+    "Trapezoid"
+   ],
+   "output_terms": [
+    "Gaussian"
+   ],
+   "certified_output_terms": 1,
+   "output_term_count": 3,
+   "resolution": 200,
+   "samples": 5000,
+   "valid": 5000,
+   "eligible_share": 0.1448,
+   "max_dev_vs_engine": 2.9605947323337505e-15,
+   "max_dev_vs_hires": 8.88178419700125e-15,
+   "eligible_share_eps": 0.1478,
+   "max_dev_eps_vs_engine": 0.004159705643208185,
+   "defuzz_share_of_process": 0.5028705042785814,
+   "process_us": 8826.122578163631,
+   "file": "octave/mamdani_tip_calculator.fll"
+  }
+ ]
+}

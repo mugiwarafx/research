@@ -1,0 +1,30 @@
+== system
+Linux 7.0.0-1010-aws x86_64
+Ubuntu 26.04 LTS
+== tools
+python3.13: missing
+python3.12: missing
+python3.11: missing
+python3: /usr/bin/python3
+uv: missing
+cc: /usr/bin/cc
+gcc: /usr/bin/gcc
+taskset: /usr/bin/taskset
+flock: /usr/bin/flock
+Python 3.14.4
+cc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+== disk
+/dev/root        28G   14G   15G  50% /
+creating venv with <ROOT>/python/cpython-3.13.12-linux-x86_64-gnu/bin/python3.13 (Python 3.13.12)
+Python 3.13.12 (main, Mar 24 2026, 22:49:35) [Clang 22.1.1 ]
+== exact versions asked for
+ok      hypothesis==6.170.15
+ok      mne==1.13.2
+ok      networkx==3.7
+ok      numpy==2.3.5
+ok      packaging==26.3
+ok      pyfuzzylite==7.1.1
+ok      pytest==9.2.0
+ok      scikit-fuzzy==0.5.0
+ok      scikit-learn==1.9.1
+ok      scipy==1.18.1

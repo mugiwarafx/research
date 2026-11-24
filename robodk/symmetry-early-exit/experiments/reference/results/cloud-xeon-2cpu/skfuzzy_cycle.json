@@ -1,0 +1,43 @@
+{
+ "scikit-fuzzy": "0.5.0",
+ "numpy": "2.3.5",
+ "args": {
+  "points": [
+   101,
+   201,
+   1001
+  ],
+  "inputs": 300,
+  "repeats": 9,
+  "out": "results/skfuzzy_cycle.json"
+ },
+ "rows": [
+  {
+   "universe_points": 101,
+   "compute_us": 2884.675929999503,
+   "defuzz_share": 0.12005419001246309,
+   "compute_with_exit_us": 2845.679620001344,
+   "speedup": 1.0137036895243114,
+   "exit_share_of_defuzz_calls": 0.29333333333333333,
+   "max_dev_fraction_of_range": 1.1102230246251565e-16
+  },
+  {
+   "universe_points": 201,
+   "compute_us": 3112.995376667034,
+   "defuzz_share": 0.15190874353475892,
+   "compute_with_exit_us": 3054.662876667559,
+   "speedup": 1.0190962153123464,
+   "exit_share_of_defuzz_calls": 0.29333333333333333,
+   "max_dev_fraction_of_range": 1.3877787807814457e-16
+  },
+  {
+   "universe_points": 1001,
+   "compute_us": 4049.058446667004,
+   "defuzz_share": 0.36189895147055373,
+   "compute_with_exit_us": 3681.6885966663904,
+   "speedup": 1.09978297739066,
+   "exit_share_of_defuzz_calls": 0.29333333333333333,
+   "max_dev_fraction_of_range": 5.828670879282072e-16
+  }
+ ]
+}

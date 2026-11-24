@@ -1,0 +1,10 @@
+matlab/tank2.fll                       3167.1 us ->   1475.6 us  (2.15x)  exits  65.0%  max deviation 3.3e-16 of range
+SimpleDimmer.fll                       3490.1 us ->   2208.2 us  (1.58x)  exits  48.1%  max deviation 2.0e-15 of range
+matlab/shower.fll                      8495.2 us ->   6578.3 us  (1.29x)  exits  30.2%  max deviation 2.2e-16 of range
+octave/mamdani_tip_calculator.fll      9019.2 us ->   8103.5 us  (1.11x)  exits  13.4%  max deviation 3.0e-15 of range
+matlab/tipper.fll                      5120.0 us ->   5120.5 us  (1.00x)  exits   0.0%  max deviation 0.0e+00 of range
+
+grid effect (claim M4): SimpleDimmer, same engine, only the resolution changes
+  resolution   200: max |early exit - engine| = 2.00e-15 of range
+  resolution   101: max |early exit - engine| = 2.48e-03 of range
+  resolution  1001: max |early exit - engine| = 2.50e-04 of range

@@ -1,0 +1,14 @@
+[05:50:42] settling for 180 s
+[05:53:42] start  skfuzzy run1
+[05:58:10] exit 0 skfuzzy run1
+[05:58:10] start  w4_fuzzylite run1
+[06:02:26] exit 0 w4_fuzzylite run1
+[06:02:26] start  skfuzzy run2
+[06:06:53] exit 0 skfuzzy run2
+[06:06:53] start  w4_fuzzylite run2
+[06:11:04] exit 0 w4_fuzzylite run2
+[06:11:04] start  skfuzzy run3
+[06:15:32] exit 0 skfuzzy run3
+[06:15:32] start  w4_fuzzylite run3
+[06:19:43] exit 0 w4_fuzzylite run3
+[06:19:43] finished

@@ -1,0 +1,2301 @@
+{
+ "env": {
+  "host": "laptop-i9-16cpu-32gb",
+  "platform": "macOS-26.7.3-x86_64-i386-64bit-Mach-O",
+  "cpu": "Intel(R) Core(TM) i9-9880H CPU @ 2.30GHz",
+  "logical_cpus": 16,
+  "python": "3.13.12",
+  "cc": "Apple clang version 21.0.0 (clang-2100.1.1.101)",
+  "pinned_core": "none",
+  "started": "2026-11-18 23:56:46 -0300",
+  "load_average": "23:56  up 4 days, 10:48, 13 users, load averages: 4.27 3.70 3.55",
+  "power": "Now drawing from 'AC Power'\n -InternalBattery-0 (id removed)\t100%; charged; 0:00 remaining present: true"
+ },
+ "w1": [
+  {
+   "file": "AllTerms.fll",
+   "output": "AllOutputTerms",
+   "eligible_share": 0.0,
+   "max_dev_vs_engine": 0.0
+  },
+  {
+   "file": "ObstacleAvoidance.fll",
+   "output": "mSteer",
+   "eligible_share": 0.0,
+   "max_dev_vs_engine": 0.0
+  },
+  {
+   "file": "SimpleDimmer.fll",
+   "output": "Power",
+   "eligible_share": 0.4972,
+   "max_dev_vs_engine": 2.220446049250313e-15
+  },
+  {
+   "file": "SimpleDimmerChained.fll",
+   "output": "Power",
+   "eligible_share": 0.4972,
+   "max_dev_vs_engine": 2.220446049250313e-15
+  },
+  {
+   "file": "SimpleDimmerChained.fll",
+   "output": "InversePower",
+   "eligible_share": 0.0,
+   "max_dev_vs_engine": 0.0
+  },
+  {
+   "file": "SimpleDimmerInverse.fll",
+   "output": "Power",
+   "eligible_share": 0.4972,
+   "max_dev_vs_engine": 2.220446049250313e-15
+  },
+  {
+   "file": "SimpleDimmerInverse.fll",
+   "output": "InversePower",
+   "eligible_share": 0.0,
+   "max_dev_vs_engine": 0.0
+  },
+  {
+   "file": "matlab/mam21.fll",
+   "output": "force",
+   "eligible_share": 0.0,
+   "max_dev_vs_engine": 0.0
+  },
+  {
+   "file": "matlab/mam22.fll",
+   "output": "force",
+   "eligible_share": 0.0,
+   "max_dev_vs_engine": 0.0
+  },
+  {
+   "file": "matlab/mam22.fll",
+   "output": "force2",
+   "eligible_share": 0.0,
+   "max_dev_vs_engine": 0.0
+  },
+  {
+   "file": "matlab/shower.fll",
+   "output": "cold",
+   "eligible_share": 0.2988,
+   "max_dev_vs_engine": 2.7755575615628914e-16
+  },
+  {
+   "file": "matlab/shower.fll",
+   "output": "hot",
+   "eligible_share": 0.3014,
+   "max_dev_vs_engine": 2.498001805406602e-16
+  },
+  {
+   "file": "matlab/tank.fll",
+   "output": "valve",
+   "eligible_share": 0.0,
+   "max_dev_vs_engine": 0.0
+  },
+  {
+   "file": "matlab/tank2.fll",
+   "output": "valve",
+   "eligible_share": 0.6752,
+   "max_dev_vs_engine": 3.3306690738754696e-16
+  },
+  {
+   "file": "matlab/tipper.fll",
+   "output": "tip",
+   "eligible_share": 0.0,
+   "max_dev_vs_engine": 0.0
+  },
+  {
+   "file": "matlab/tipper1.fll",
+   "output": "tip",
+   "eligible_share": 0.0,
+   "max_dev_vs_engine": 0.0
+  },
+  {
+   "file": "octave/investment_portfolio.fll",
+   "output": "PercentageInStocks",
+   "eligible_share": 0.0,
+   "max_dev_vs_engine": 0.0
+  },
+  {
+   "file": "octave/mamdani_tip_calculator.fll",
+   "output": "Tip",
+   "eligible_share": 0.1448,
+   "max_dev_vs_engine": 0.0
+  },
+  {
+   "file": "octave/mamdani_tip_calculator.fll",
+   "output": "CheckPlusTip",
+   "eligible_share": 0.1448,
+   "max_dev_vs_engine": 2.9605947323337505e-15
+  }
+ ],
+ "w1_exact_firing": [
+  {
+   "file": "AllTerms.fll",
+   "output": "AllOutputTerms",
+   "eligible_share": 0.0
+  },
+  {
+   "file": "ObstacleAvoidance.fll",
+   "output": "mSteer",
+   "eligible_share": 0.0
+  },
+  {
+   "file": "SimpleDimmer.fll",
+   "output": "Power",
+   "eligible_share": 0.4972
+  },
+  {
+   "file": "SimpleDimmerChained.fll",
+   "output": "Power",
+   "eligible_share": 0.4972
+  },
+  {
+   "file": "SimpleDimmerChained.fll",
+   "output": "InversePower",
+   "eligible_share": 0.0
+  },
+  {
+   "file": "SimpleDimmerInverse.fll",
+   "output": "Power",
+   "eligible_share": 0.4972
+  },
+  {
+   "file": "SimpleDimmerInverse.fll",
+   "output": "InversePower",
+   "eligible_share": 0.0
+  },
+  {
+   "file": "matlab/mam21.fll",
+   "output": "force",
+   "eligible_share": 0.0
+  },
+  {
+   "file": "matlab/mam22.fll",
+   "output": "force",
+   "eligible_share": 0.0
+  },
+  {
+   "file": "matlab/mam22.fll",
+   "output": "force2",
+   "eligible_share": 0.0
+  },
+  {
+   "file": "matlab/shower.fll",
+   "output": "cold",
+   "eligible_share": 0.2988
+  },
+  {
+   "file": "matlab/shower.fll",
+   "output": "hot",
+   "eligible_share": 0.3014
+  },
+  {
+   "file": "matlab/tank.fll",
+   "output": "valve",
+   "eligible_share": 0.0
+  },
+  {
+   "file": "matlab/tank2.fll",
+   "output": "valve",
+   "eligible_share": 0.6752
+  },
+  {
+   "file": "matlab/tipper.fll",
+   "output": "tip",
+   "eligible_share": 0.0
+  },
+  {
+   "file": "matlab/tipper1.fll",
+   "output": "tip",
+   "eligible_share": 0.0
+  },
+  {
+   "file": "octave/investment_portfolio.fll",
+   "output": "PercentageInStocks",
+   "eligible_share": 0.0
+  },
+  {
+   "file": "octave/mamdani_tip_calculator.fll",
+   "output": "Tip",
+   "eligible_share": 0.1448
+  },
+  {
+   "file": "octave/mamdani_tip_calculator.fll",
+   "output": "CheckPlusTip",
+   "eligible_share": 0.1448
+  }
+ ],
+ "pyfuzzylite": [
+  {
+   "engine": "matlab/tank2.fll",
+   "resolution": "as shipped",
+   "inputs": 1000,
+   "repeats": 30,
+   "plain_us": 3167.066741996677,
+   "early_exit_us": 1475.615645525977,
+   "speedup": 2.146268068923727,
+   "plain_us_repeats": [
+    3118.9629699802026,
+    3018.067115044687,
+    3023.00758799538,
+    3157.80880197417,
+    3185.502781008836,
+    3211.12124400679,
+    3191.660537966527,
+    3234.7766300081275,
+    3199.018689978402,
+    3095.2117690467276,
+    3041.5319409803487,
+    2998.7391069880687,
+    2996.4960129582323,
+    3200.827426975593,
+    3178.251901990734,
+    3165.898606996052,
+    3158.8909000274725,
+    3144.5482689887285,
+    3043.8377439859323,
+    3202.84476300003,
+    3182.0252110483125,
+    3176.3164790463634,
+    3163.9970620162785,
+    3174.1014500148594,
+    3191.316431039013,
+    2997.136903984938,
+    3031.644747010432,
+    3184.501615993213,
+    3185.17905799672,
+    3168.234876997303
+   ],
+   "early_exit_us_repeats": [
+    1378.869935986586,
+    1417.587106989231,
+    1391.7516020010225,
+    1404.4046829803847,
+    1479.9038759665564,
+    1483.0151710193604,
+    1517.7773379837163,
+    1493.9433320541866,
+    1498.6408869735897,
+    1484.26911997376,
+    1397.02217199374,
+    1412.1468049706891,
+    1465.0807160069235,
+    1479.218190012034,
+    1487.2316219843924,
+    1484.7981029888615,
+    1469.4811190129258,
+    1469.2211209912784,
+    1417.4851460265927,
+    1593.9566940069199,
+    1487.0666130445898,
+    1472.01310103992,
+    1481.5477409865707,
+    1495.6544140004553,
+    1458.3044199971482,
+    1392.8007960203104,
+    1386.6439110133797,
+    1437.354077002965,
+    1480.310988961719,
+    1482.2275409824215
+   ],
+   "exit_share_of_defuzz_calls": 0.65,
+   "max_dev_fraction_of_range": 3.3306690738754696e-16
+  },
+  {
+   "engine": "SimpleDimmer.fll",
+   "resolution": "as shipped",
+   "inputs": 1000,
+   "repeats": 30,
+   "plain_us": 3490.0861400237773,
+   "early_exit_us": 2208.166700496804,
+   "speedup": 1.580535626788757,
+   "plain_us_repeats": [
+    3501.1767050018534,
+    3537.511714035645,
+    3507.4862919864245,
+    3276.9941790029407,
+    3277.3619079962373,
+    3283.839743002318,
+    3489.33442204725,
+    3512.522820965387,
+    3500.8447259897366,
+    3490.8378580003045,
+    3499.76619501831,
+    3322.935377014801,
+    3317.437065008562,
+    3515.92122198781,
+    3486.35490500601,
+    3501.6663699643686,
+    3525.575452018529,
+    3285.9140019863844,
+    3354.378793039359,
+    3494.5968610118143,
+    3500.8812519954517,
+    3479.092856985517,
+    3273.9605859969743,
+    3541.71481000958,
+    3519.670629000757,
+    3491.458264994435,
+    3485.5130129726604,
+    3489.0417890273966,
+    3424.34269702062,
+    3301.4489019988105
+   ],
+   "early_exit_us_repeats": [
+    2238.5375989833847,
+    2246.06357695302,
+    2214.490249985829,
+    2203.862171038054,
+    2096.901682962198,
+    2080.827504978515,
+    2209.8291149595752,
+    2237.481440999545,
+    2209.5052750082687,
+    2227.5312970159575,
+    2121.7792709940113,
+    2063.8176819775254,
+    2101.433052041102,
+    2253.6434329813346,
+    2217.3532220185734,
+    2211.450639006216,
+    2243.3370599756017,
+    2125.6742830155417,
+    2079.7065849765204,
+    2116.9460289529525,
+    2225.2039490267634,
+    2228.1777019961737,
+    2124.987441988196,
+    2081.0953740146942,
+    2269.3545240326785,
+    2212.4141849926673,
+    2201.881824003067,
+    2206.8281259853393,
+    2099.030824028887,
+    2098.516213009134
+   ],
+   "exit_share_of_defuzz_calls": 0.481,
+   "max_dev_fraction_of_range": 1.9984014443252818e-15
+  },
+  {
+   "engine": "matlab/shower.fll",
+   "resolution": "as shipped",
+   "inputs": 1000,
+   "repeats": 30,
+   "plain_us": 8495.237178489333,
+   "early_exit_us": 6578.311368502909,
+   "speedup": 1.2914008934214796,
+   "plain_us_repeats": [
+    8532.766219985206,
+    8219.508421025239,
+    8631.56536698807,
+    8251.29238201771,
+    8405.000477971043,
+    8318.425333010964,
+    8463.631305960007,
+    8135.948623996229,
+    8526.843051018659,
+    8186.229158018249,
+    8579.047785024159,
+    8175.886714016088,
+    8593.657332006842,
+    8375.619842030574,
+    8642.945969011635,
+    8151.476638042369,
+    8275.994577968959,
+    8744.86033798894,
+    8131.759411015082,
+    8711.259292962495,
+    8696.827672014479,
+    8386.862237995956,
+    8631.868601951282,
+    8201.52819599025,
+    8643.297080998309,
+    8435.021354001947,
+    8727.965747995768,
+    8745.075472048484,
+    8702.544251980726,
+    8732.383563008625
+   ],
+   "early_exit_us_repeats": [
+    6565.076139988378,
+    6540.79202900175,
+    6584.418358979747,
+    6603.700099978596,
+    6590.421690954827,
+    6606.645819963887,
+    6625.671076006256,
+    6521.671757975128,
+    6580.865386989899,
+    6553.085879015271,
+    6563.515189976897,
+    6476.447539986111,
+    6578.430483001284,
+    6611.378588015214,
+    6610.794069012627,
+    6556.3940309803,
+    6592.843463004101,
+    6641.140862018801,
+    6213.981100008823,
+    6432.573216967285,
+    6581.28313702764,
+    6360.3065850329585,
+    6578.192254004534,
+    6302.106596995145,
+    6549.674727022648,
+    6499.985968985129,
+    6568.006374989636,
+    6604.869474016596,
+    6590.747533016838,
+    6681.9593500113115
+   ],
+   "exit_share_of_defuzz_calls": 0.302,
+   "max_dev_fraction_of_range": 2.220446049250313e-16
+  },
+  {
+   "engine": "octave/mamdani_tip_calculator.fll",
+   "resolution": "as shipped",
+   "inputs": 1000,
+   "repeats": 30,
+   "plain_us": 9019.176692003384,
+   "early_exit_us": 8103.502459503944,
+   "speedup": 1.1129973412207113,
+   "plain_us_repeats": [
+    9066.251087991986,
+    9085.38825501455,
+    8975.023243983742,
+    9232.682277972344,
+    9265.857028018218,
+    10897.212529031094,
+    10939.755845989566,
+    9042.706256965175,
+    8936.256512999535,
+    9031.59540600609,
+    8978.190104011446,
+    8911.988673964515,
+    8953.706257976592,
+    9049.796958977822,
+    8912.11968101561,
+    9003.054864995647,
+    8804.93620596826,
+    9006.757978000678,
+    8591.241437999997,
+    9038.25522295665,
+    8993.282983021345,
+    8978.9025009959,
+    9047.76446602773,
+    8988.298493030015,
+    9036.304271023255,
+    8955.276079999749,
+    9036.520445952192,
+    9046.42975697061,
+    8999.161226965953,
+    9063.40513197938
+   ],
+   "early_exit_us_repeats": [
+    7851.262800977565,
+    7889.761246042326,
+    8234.48677599663,
+    7941.127235011664,
+    8870.088046009187,
+    9706.057567032985,
+    9372.8780260426,
+    8591.567635012325,
+    8226.738271012437,
+    8339.939439028967,
+    8120.708025991916,
+    7765.959954995196,
+    7855.438249011057,
+    8168.1964580202475,
+    7830.533381958958,
+    8024.985746014863,
+    7911.997683986556,
+    8316.14080601139,
+    8186.4901369554,
+    8274.447497969959,
+    8086.2968930159695,
+    7809.604351990856,
+    8179.071145015768,
+    7772.183954017237,
+    8241.961291001644,
+    7856.598518032115,
+    7906.033439969179,
+    8219.274611969013,
+    7911.1466219765125,
+    7923.890598001891
+   ],
+   "exit_share_of_defuzz_calls": 0.134,
+   "max_dev_fraction_of_range": 2.9605947323337505e-15
+  },
+  {
+   "engine": "matlab/tipper.fll",
+   "resolution": "as shipped",
+   "inputs": 1000,
+   "repeats": 30,
+   "plain_us": 5120.000273978803,
+   "early_exit_us": 5120.5214514920945,
+   "speedup": 0.9998982178830362,
+   "plain_us_repeats": [
+    5157.479472050909,
+    5124.196888995357,
+    5166.087665013038,
+    5076.304406044073,
+    4835.3500090306625,
+    5141.076159023214,
+    5122.4318579770625,
+    5165.684457984753,
+    4928.800445981324,
+    5137.973367993254,
+    5158.8338849833235,
+    4921.15761700552,
+    4839.999869000167,
+    5142.769064987078,
+    5112.893214041833,
+    4893.886232050136,
+    5100.750087003689,
+    5160.859135969076,
+    5144.970812951215,
+    5015.250481956173,
+    5108.38061402319,
+    5231.512770988047,
+    5169.304511975497,
+    5117.568689980544,
+    4915.067774010822,
+    5164.193912991323,
+    5167.6706679863855,
+    4830.8722079964355,
+    4821.1805379833095,
+    5116.760200995486
+   ],
+   "early_exit_us_repeats": [
+    5230.163035041187,
+    5145.359305955935,
+    5154.875613981858,
+    5156.546376994811,
+    4835.811123950407,
+    4980.9644089546055,
+    5183.636046014726,
+    5271.273429971188,
+    4853.826273989398,
+    4990.390878985636,
+    5141.876576002687,
+    4993.152195005678,
+    5033.133606018964,
+    5170.195851998869,
+    5120.623007998802,
+    4893.744982022326,
+    5122.084625007119,
+    5116.36051395908,
+    5038.638088968582,
+    4955.515626992565,
+    5165.0903429836035,
+    5120.419894985389,
+    5167.681558988988,
+    5128.576664021239,
+    5073.163474036846,
+    5164.293646987062,
+    5148.707611020654,
+    5108.884976012632,
+    4898.395192984026,
+    5116.802976990584
+   ],
+   "exit_share_of_defuzz_calls": 0.0,
+   "max_dev_fraction_of_range": 0.0
+  },
+  {
+   "engine": "SimpleDimmer.fll",
+   "resolution": 200,
+   "inputs": 1000,
+   "repeats": 1,
+   "plain_us": 3486.8788609746844,
+   "early_exit_us": 2246.0842769942246,
+   "speedup": 1.5524256577054745,
+   "plain_us_repeats": [
+    3486.8788609746844
+   ],
+   "early_exit_us_repeats": [
+    2246.0842769942246
+   ],
+   "exit_share_of_defuzz_calls": 0.481,
+   "max_dev_fraction_of_range": 1.9984014443252818e-15
+  },
+  {
+   "engine": "SimpleDimmer.fll",
+   "resolution": 101,
+   "inputs": 1000,
+   "repeats": 1,
+   "plain_us": 1775.1116960425861,
+   "early_exit_us": 1077.8075350099243,
+   "speedup": 1.64696537960856,
+   "plain_us_repeats": [
+    1775.1116960425861
+   ],
+   "early_exit_us_repeats": [
+    1077.8075350099243
+   ],
+   "exit_share_of_defuzz_calls": 0.481,
+   "max_dev_fraction_of_range": 0.002475247524752505
+  },
+  {
+   "engine": "SimpleDimmer.fll",
+   "resolution": 1001,
+   "inputs": 1000,
+   "repeats": 1,
+   "plain_us": 16990.274076000787,
+   "early_exit_us": 11019.194328982849,
+   "speedup": 1.5418798842046662,
+   "plain_us_repeats": [
+    16990.274076000787
+   ],
+   "early_exit_us_repeats": [
+    11019.194328982849
+   ],
+   "exit_share_of_defuzz_calls": 0.481,
+   "max_dev_fraction_of_range": 0.00024975024975021354
+  }
+ ],
+ "skfuzzy": [
+  {
+   "universe_points": 101,
+   "compute_us": 6186.364144959953,
+   "defuzz_share": 0.10938432934222173,
+   "compute_with_exit_us": 7105.810684928049,
+   "speedup": 0.8706063838826565,
+   "compute_us_repeats": [
+    5674.114426753174,
+    5765.851769829169,
+    5970.929186829987,
+    5965.0971232137335,
+    5953.940926701762,
+    6155.547919915989,
+    5979.381896710644,
+    5984.356076611827,
+    6097.611329945114,
+    6193.304236706657,
+    6173.646666575223,
+    6191.251953326476,
+    6181.329630004862,
+    6179.079589977239,
+    6195.683800033294,
+    6173.066846677102,
+    6193.094926614625,
+    6637.739783230549,
+    6237.577536570219,
+    6233.029026576939,
+    6207.8457832103595,
+    6245.151179997872,
+    6215.438206757729,
+    6197.033459902741,
+    6228.9261365852635,
+    6205.086610085952,
+    6181.47633659343,
+    6175.255199971919,
+    6208.581930065217,
+    6273.091576683025
+   ],
+   "compute_with_exit_us_repeats": [
+    6188.09116325186,
+    6115.509230100239,
+    6435.552186643084,
+    7026.023866686349,
+    6435.66370010376,
+    6896.604376573426,
+    7357.741039983618,
+    7082.7403365789605,
+    7128.881033277139,
+    7279.685346681314,
+    7262.216106755659,
+    7244.208643290524,
+    7470.375170038702,
+    8286.363086663187,
+    7840.0062265185015,
+    7363.54212994532,
+    7423.207060007068,
+    7831.611136789435,
+    7478.093910031021,
+    7568.021860012474,
+    7326.905546554674,
+    7229.7446633456275,
+    6789.153823434996,
+    6579.36251993912,
+    6244.5955199655145,
+    6136.765716752659,
+    5926.234629975322,
+    5819.93576992924,
+    5700.7739299054565,
+    5681.617153265203
+   ],
+   "exit_share_of_defuzz_calls": 0.29333333333333333,
+   "max_dev_fraction_of_range": 1.1102230246251565e-16
+  },
+  {
+   "universe_points": 201,
+   "compute_us": 5600.270936750652,
+   "defuzz_share": 0.13951672931053666,
+   "compute_with_exit_us": 4618.319441797212,
+   "speedup": 1.2126209560270944,
+   "compute_us_repeats": [
+    5725.404433324002,
+    5916.23175656423,
+    6043.689206708223,
+    6953.60432669986,
+    5839.883453251484,
+    5829.37447334795,
+    5755.413983327647,
+    5759.36993661647,
+    5736.644899977061,
+    5741.184376723443,
+    5741.867583322649,
+    5734.465093313095,
+    5806.653236698669,
+    5786.478443381687,
+    5642.7351967431605,
+    5557.806676758143,
+    5408.980623469688,
+    5371.4126464910805,
+    5275.563843315467,
+    5253.368173337853,
+    5326.113673315073,
+    5257.637183337162,
+    5265.357953224641,
+    5222.114966794228,
+    5233.10865003926,
+    5151.397713343613,
+    5072.790650107588,
+    4953.945523399549,
+    4944.038986577652,
+    4942.81041668728
+   ],
+   "compute_with_exit_us_repeats": [
+    4754.116399950969,
+    4744.4898800070705,
+    4635.11188669751,
+    4629.675916706522,
+    4634.0638866725685,
+    4630.69516660956,
+    4708.307929880296,
+    4629.301619910015,
+    4627.368539998619,
+    4618.532036741575,
+    4750.062910025008,
+    4618.617686792277,
+    4642.804389974723,
+    4618.106846852848,
+    4584.345270025854,
+    4576.048093343464,
+    4624.070036613072,
+    4571.290913348396,
+    4565.283389917264,
+    4644.758069965367,
+    4573.471373296343,
+    4596.685426658951,
+    4574.388286564499,
+    4614.767250022851,
+    4608.473900007084,
+    4611.21852005211,
+    4611.49454000406,
+    4614.093689985263,
+    4616.531060116055,
+    4600.803103336753
+   ],
+   "exit_share_of_defuzz_calls": 0.29333333333333333,
+   "max_dev_fraction_of_range": 1.3877787807814457e-16
+  },
+  {
+   "universe_points": 1001,
+   "compute_us": 6508.211398419613,
+   "defuzz_share": 0.32554962728838455,
+   "compute_with_exit_us": 6178.800026633932,
+   "speedup": 1.0533131628092416,
+   "compute_us_repeats": [
+    6047.4865734189125,
+    6218.139263413225,
+    6072.826243471354,
+    6087.96344002864,
+    6107.513683382422,
+    6095.963120072459,
+    6089.571556658484,
+    6098.221446736716,
+    6338.069606766415,
+    6254.629569981868,
+    6410.192920011468,
+    6385.8465099474415,
+    6240.708636663234,
+    6183.452563321528,
+    6299.1054365799455,
+    6683.927343304579,
+    6606.229876827759,
+    6823.9829400166245,
+    6726.112846517935,
+    6748.942869987029,
+    6713.345503473343,
+    6700.964043460165,
+    6686.5404800046235,
+    6788.275113406902,
+    6782.400203325476,
+    6704.392723428707,
+    6731.258709914982,
+    6684.4776365906,
+    6708.917626529001,
+    6706.6972198275225
+   ],
+   "compute_with_exit_us_repeats": [
+    6132.553840094867,
+    6219.047503351855,
+    6140.920443382735,
+    6141.64186331133,
+    6142.6225465644775,
+    6140.232203373064,
+    6135.361983324401,
+    6054.866383395468,
+    5954.910843283869,
+    6130.797033353399,
+    6024.745753384195,
+    5988.621156817922,
+    6195.042060183672,
+    6166.022190009244,
+    6147.119336528704,
+    6249.675253250947,
+    6142.492386667679,
+    6156.546879986611,
+    6191.57786325862,
+    6434.348499945675,
+    6493.400900120226,
+    6551.040286625114,
+    6533.703623378338,
+    6559.667389956303,
+    6640.032409923151,
+    6618.756726578188,
+    6718.9777733680485,
+    6776.3407666158555,
+    6792.290576656038,
+    6788.025776622817
+   ],
+   "exit_share_of_defuzz_calls": 0.29333333333333333,
+   "max_dev_fraction_of_range": 5.828670879282072e-16
+  }
+ ],
+ "w2": [
+  {
+   "controller": "matlab/tank2.fll",
+   "output": "valve",
+   "sensor": "ideal",
+   "eligible_share": 0.2724,
+   "eligible_share_settled": 0.2835042586476621,
+   "eligible_share_unsettled": 0.20248084640642103,
+   "settled_share": 0.86295,
+   "speedup": 1.2260732322642471
+  },
+  {
+   "controller": "matlab/tank2.fll",
+   "output": "valve",
+   "sensor": "adc12",
+   "eligible_share": 0.0303,
+   "eligible_share_settled": 0.003088008234688626,
+   "eligible_share_unsettled": 0.21965777954635893,
+   "settled_share": 0.87435,
+   "speedup": 1.0311448107431025
+  },
+  {
+   "controller": "matlab/tank2.fll",
+   "output": "valve",
+   "sensor": "adc12_noise",
+   "eligible_share": 0.0353,
+   "eligible_share_settled": 0.00843929334983684,
+   "eligible_share_unsettled": 0.24977538185085355,
+   "settled_share": 0.8887,
+   "speedup": 1.0200649197230292
+  },
+  {
+   "controller": "matlab/tank2.fll",
+   "output": "valve",
+   "sensor": "adc10",
+   "eligible_share": 0.0283,
+   "eligible_share_settled": 0.0004460551993309172,
+   "eligible_share_unsettled": 0.2702179176755448,
+   "settled_share": 0.89675,
+   "speedup": 1.0205155563469859
+  },
+  {
+   "controller": "matlab/tank.fll",
+   "output": "valve",
+   "sensor": "ideal",
+   "eligible_share": 0.0,
+   "eligible_share_settled": 0.0,
+   "eligible_share_unsettled": 0.0,
+   "settled_share": 0.1715,
+   "speedup": 1.0074835430057207
+  },
+  {
+   "controller": "matlab/tank.fll",
+   "output": "valve",
+   "sensor": "adc12",
+   "eligible_share": 0.0,
+   "eligible_share_settled": 0.0,
+   "eligible_share_unsettled": 0.0,
+   "settled_share": 0.17325,
+   "speedup": 0.9978811829643045
+  },
+  {
+   "controller": "matlab/tank.fll",
+   "output": "valve",
+   "sensor": "adc12_noise",
+   "eligible_share": 0.0,
+   "eligible_share_settled": 0.0,
+   "eligible_share_unsettled": 0.0,
+   "settled_share": 0.1751,
+   "speedup": 1.0023114181376551
+  },
+  {
+   "controller": "matlab/tank.fll",
+   "output": "valve",
+   "sensor": "adc10",
+   "eligible_share": 0.0,
+   "eligible_share_settled": 0.0,
+   "eligible_share_unsettled": 0.0,
+   "settled_share": 0.19225,
+   "speedup": 1.0008780411376514
+  },
+  {
+   "controller": "matlab/shower.fll",
+   "output": "cold",
+   "sensor": "ideal",
+   "eligible_share": 0.193,
+   "eligible_share_settled": 0.24587893973361466,
+   "eligible_share_unsettled": 0.027099710384774513,
+   "settled_share": 0.7583,
+   "speedup": 1.10612755176099
+  },
+  {
+   "controller": "matlab/shower.fll",
+   "output": "hot",
+   "sensor": "ideal",
+   "eligible_share": 0.1886,
+   "eligible_share_settled": 0.24587893973361466,
+   "eligible_share_unsettled": 0.00889532478278858,
+   "settled_share": 0.7583,
+   "speedup": 1.10612755176099
+  },
+  {
+   "controller": "matlab/shower.fll",
+   "output": "cold",
+   "sensor": "adc12",
+   "eligible_share": 0.4486,
+   "eligible_share_settled": 0.5823886105984709,
+   "eligible_share_unsettled": 0.028169014084507043,
+   "settled_share": 0.7586,
+   "speedup": 1.3636490969463466
+  },
+  {
+   "controller": "matlab/shower.fll",
+   "output": "hot",
+   "sensor": "adc12",
+   "eligible_share": 0.444,
+   "eligible_share_settled": 0.5823886105984709,
+   "eligible_share_unsettled": 0.009113504556752278,
+   "settled_share": 0.7586,
+   "speedup": 1.3636490969463466
+  },
+  {
+   "controller": "matlab/shower.fll",
+   "output": "cold",
+   "sensor": "adc12_noise",
+   "eligible_share": 0.0773,
+   "eligible_share_settled": 0.09462932454695222,
+   "eligible_share_unsettled": 0.022797927461139896,
+   "settled_share": 0.75875,
+   "speedup": 1.0446653062288929
+  },
+  {
+   "controller": "matlab/shower.fll",
+   "output": "hot",
+   "sensor": "adc12_noise",
+   "eligible_share": 0.0727,
+   "eligible_share_settled": 0.09462932454695222,
+   "eligible_share_unsettled": 0.0037305699481865284,
+   "settled_share": 0.75875,
+   "speedup": 1.0446653062288929
+  },
+  {
+   "controller": "matlab/shower.fll",
+   "output": "cold",
+   "sensor": "adc10",
+   "eligible_share": 0.5521,
+   "eligible_share_settled": 0.718397997496871,
+   "eligible_share_unsettled": 0.02822162274330774,
+   "settled_share": 0.75905,
+   "speedup": 1.5805501521370218
+  },
+  {
+   "controller": "matlab/shower.fll",
+   "output": "hot",
+   "sensor": "adc10",
+   "eligible_share": 0.5477,
+   "eligible_share_settled": 0.718397997496871,
+   "eligible_share_unsettled": 0.009960572732932143,
+   "settled_share": 0.75905,
+   "speedup": 1.5805501521370218
+  }
+ ],
+ "w2_exact_firing": [
+  {
+   "controller": "matlab/tank2.fll",
+   "output": "valve",
+   "sensor": "ideal",
+   "eligible_share": 0.2712,
+   "eligible_share_settled": 0.28211367981922475,
+   "eligible_share_unsettled": 0.20248084640642103,
+   "eligible_share_by_interval": [
+    0.0,
+    0.0,
+    0.0,
+    0.7491666666666666,
+    0.0,
+    0.7575,
+    0.0,
+    0.0,
+    0.7491666666666666,
+    0.0,
+    0.7575,
+    0.0,
+    0.0,
+    0.7491666666666666,
+    0.0,
+    0.7575,
+    0.0
+   ],
+   "settled_share": 0.86295
+  },
+  {
+   "controller": "matlab/tank2.fll",
+   "output": "valve",
+   "sensor": "adc12",
+   "eligible_share": 0.0303,
+   "eligible_share_settled": 0.003088008234688626,
+   "eligible_share_unsettled": 0.21965777954635893,
+   "eligible_share_by_interval": [
+    0.0,
+    0.0,
+    0.0,
+    0.0825,
+    0.0,
+    0.08916666666666667,
+    0.0,
+    0.0,
+    0.08166666666666667,
+    0.0,
+    0.0875,
+    0.0,
+    0.0,
+    0.07916666666666666,
+    0.0,
+    0.085,
+    0.0
+   ],
+   "settled_share": 0.87435
+  },
+  {
+   "controller": "matlab/tank2.fll",
+   "output": "valve",
+   "sensor": "adc12_noise",
+   "eligible_share": 0.0353,
+   "eligible_share_settled": 0.00843929334983684,
+   "eligible_share_unsettled": 0.24977538185085355,
+   "eligible_share_by_interval": [
+    0.0,
+    0.0016666666666666668,
+    0.0025,
+    0.08,
+    0.0,
+    0.08833333333333333,
+    0.0,
+    0.0,
+    0.09833333333333333,
+    0.005833333333333334,
+    0.09333333333333334,
+    0.0016666666666666668,
+    0.0,
+    0.10833333333333334,
+    0.01,
+    0.09833333333333333,
+    0.0
+   ],
+   "settled_share": 0.8887
+  },
+  {
+   "controller": "matlab/tank2.fll",
+   "output": "valve",
+   "sensor": "adc10",
+   "eligible_share": 0.0283,
+   "eligible_share_settled": 0.0004460551993309172,
+   "eligible_share_unsettled": 0.2702179176755448,
+   "eligible_share_by_interval": [
+    0.0,
+    0.0,
+    0.0,
+    0.075,
+    0.0,
+    0.0825,
+    0.0,
+    0.0,
+    0.07583333333333334,
+    0.0,
+    0.08166666666666667,
+    0.0,
+    0.0,
+    0.075,
+    0.0,
+    0.08166666666666667,
+    0.0
+   ],
+   "settled_share": 0.89675
+  },
+  {
+   "controller": "matlab/tank.fll",
+   "output": "valve",
+   "sensor": "ideal",
+   "eligible_share": 0.0,
+   "eligible_share_settled": 0.0,
+   "eligible_share_unsettled": 0.0,
+   "eligible_share_by_interval": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "settled_share": 0.1715
+  },
+  {
+   "controller": "matlab/tank.fll",
+   "output": "valve",
+   "sensor": "adc12",
+   "eligible_share": 0.0,
+   "eligible_share_settled": 0.0,
+   "eligible_share_unsettled": 0.0,
+   "eligible_share_by_interval": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "settled_share": 0.17325
+  },
+  {
+   "controller": "matlab/tank.fll",
+   "output": "valve",
+   "sensor": "adc12_noise",
+   "eligible_share": 0.0,
+   "eligible_share_settled": 0.0,
+   "eligible_share_unsettled": 0.0,
+   "eligible_share_by_interval": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "settled_share": 0.17565
+  },
+  {
+   "controller": "matlab/tank.fll",
+   "output": "valve",
+   "sensor": "adc10",
+   "eligible_share": 0.0,
+   "eligible_share_settled": 0.0,
+   "eligible_share_unsettled": 0.0,
+   "eligible_share_by_interval": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "settled_share": 0.19235
+  },
+  {
+   "controller": "matlab/shower.fll",
+   "output": "cold",
+   "sensor": "ideal",
+   "eligible_share": 0.00475,
+   "eligible_share_settled": 0.0,
+   "eligible_share_unsettled": 0.01965246172941663,
+   "eligible_share_by_interval": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.046,
+    0.0,
+    0.0,
+    0.0,
+    0.002,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.046,
+    0.0,
+    0.0,
+    0.0,
+    0.002,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.046,
+    0.0,
+    0.0,
+    0.0,
+    0.002,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.046,
+    0.0,
+    0.0
+   ],
+   "settled_share": 0.7583
+  },
+  {
+   "controller": "matlab/shower.fll",
+   "output": "hot",
+   "sensor": "ideal",
+   "eligible_share": 0.0002,
+   "eligible_share_settled": 0.0,
+   "eligible_share_unsettled": 0.0008274720728175424,
+   "eligible_share_by_interval": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.002,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.002,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.002,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.002,
+    0.0,
+    0.0
+   ],
+   "settled_share": 0.7583
+  },
+  {
+   "controller": "matlab/shower.fll",
+   "output": "cold",
+   "sensor": "adc12",
+   "eligible_share": 0.4484,
+   "eligible_share_settled": 0.5823886105984709,
+   "eligible_share_unsettled": 0.027340513670256836,
+   "eligible_share_by_interval": [
+    0.532,
+    0.492,
+    0.292,
+    0.436,
+    0.464,
+    0.396,
+    0.156,
+    0.484,
+    0.568,
+    0.59,
+    0.63,
+    0.492,
+    0.292,
+    0.436,
+    0.466,
+    0.396,
+    0.156,
+    0.482,
+    0.568,
+    0.59,
+    0.628,
+    0.492,
+    0.292,
+    0.436,
+    0.466,
+    0.394,
+    0.156,
+    0.486,
+    0.568,
+    0.592,
+    0.63,
+    0.492,
+    0.292,
+    0.436,
+    0.464,
+    0.396,
+    0.156,
+    0.484,
+    0.568,
+    0.59
+   ],
+   "settled_share": 0.7586
+  },
+  {
+   "controller": "matlab/shower.fll",
+   "output": "hot",
+   "sensor": "adc12",
+   "eligible_share": 0.4438,
+   "eligible_share_settled": 0.5823886105984709,
+   "eligible_share_unsettled": 0.008285004142502071,
+   "eligible_share_by_interval": [
+    0.532,
+    0.492,
+    0.292,
+    0.436,
+    0.464,
+    0.396,
+    0.156,
+    0.438,
+    0.568,
+    0.59,
+    0.63,
+    0.492,
+    0.292,
+    0.436,
+    0.466,
+    0.396,
+    0.156,
+    0.436,
+    0.568,
+    0.59,
+    0.628,
+    0.492,
+    0.292,
+    0.436,
+    0.466,
+    0.394,
+    0.156,
+    0.44,
+    0.568,
+    0.592,
+    0.63,
+    0.492,
+    0.292,
+    0.436,
+    0.464,
+    0.396,
+    0.156,
+    0.438,
+    0.568,
+    0.59
+   ],
+   "settled_share": 0.7586
+  },
+  {
+   "controller": "matlab/shower.fll",
+   "output": "cold",
+   "sensor": "adc12_noise",
+   "eligible_share": 0.07725,
+   "eligible_share_settled": 0.09462932454695222,
+   "eligible_share_unsettled": 0.022590673575129533,
+   "eligible_share_by_interval": [
+    0.08,
+    0.08,
+    0.064,
+    0.078,
+    0.076,
+    0.08,
+    0.026,
+    0.112,
+    0.09,
+    0.1,
+    0.104,
+    0.078,
+    0.044,
+    0.072,
+    0.068,
+    0.07,
+    0.048,
+    0.128,
+    0.088,
+    0.096,
+    0.108,
+    0.056,
+    0.05,
+    0.082,
+    0.102,
+    0.066,
+    0.018,
+    0.116,
+    0.09,
+    0.088,
+    0.098,
+    0.074,
+    0.046,
+    0.058,
+    0.076,
+    0.054,
+    0.032,
+    0.106,
+    0.09,
+    0.098
+   ],
+   "settled_share": 0.75875
+  },
+  {
+   "controller": "matlab/shower.fll",
+   "output": "hot",
+   "sensor": "adc12_noise",
+   "eligible_share": 0.0726,
+   "eligible_share_settled": 0.09462932454695222,
+   "eligible_share_unsettled": 0.003316062176165803,
+   "eligible_share_by_interval": [
+    0.08,
+    0.08,
+    0.064,
+    0.078,
+    0.076,
+    0.08,
+    0.026,
+    0.064,
+    0.09,
+    0.1,
+    0.104,
+    0.078,
+    0.044,
+    0.072,
+    0.068,
+    0.07,
+    0.048,
+    0.082,
+    0.088,
+    0.096,
+    0.108,
+    0.054,
+    0.05,
+    0.082,
+    0.102,
+    0.066,
+    0.018,
+    0.07,
+    0.09,
+    0.088,
+    0.098,
+    0.074,
+    0.046,
+    0.058,
+    0.076,
+    0.054,
+    0.032,
+    0.062,
+    0.09,
+    0.098
+   ],
+   "settled_share": 0.75875
+  },
+  {
+   "controller": "matlab/shower.fll",
+   "output": "cold",
+   "sensor": "adc10",
+   "eligible_share": 0.5521,
+   "eligible_share_settled": 0.718397997496871,
+   "eligible_share_unsettled": 0.02822162274330774,
+   "eligible_share_by_interval": [
+    0.62,
+    0.568,
+    0.43,
+    0.546,
+    0.578,
+    0.496,
+    0.316,
+    0.572,
+    0.646,
+    0.67,
+    0.72,
+    0.568,
+    0.43,
+    0.546,
+    0.578,
+    0.498,
+    0.316,
+    0.572,
+    0.646,
+    0.672,
+    0.722,
+    0.568,
+    0.43,
+    0.546,
+    0.578,
+    0.498,
+    0.316,
+    0.574,
+    0.648,
+    0.668,
+    0.722,
+    0.568,
+    0.43,
+    0.546,
+    0.578,
+    0.498,
+    0.316,
+    0.574,
+    0.648,
+    0.668
+   ],
+   "settled_share": 0.75905
+  },
+  {
+   "controller": "matlab/shower.fll",
+   "output": "hot",
+   "sensor": "adc10",
+   "eligible_share": 0.5477,
+   "eligible_share_settled": 0.718397997496871,
+   "eligible_share_unsettled": 0.009960572732932143,
+   "eligible_share_by_interval": [
+    0.62,
+    0.568,
+    0.43,
+    0.546,
+    0.578,
+    0.496,
+    0.316,
+    0.528,
+    0.646,
+    0.67,
+    0.72,
+    0.568,
+    0.43,
+    0.546,
+    0.578,
+    0.498,
+    0.316,
+    0.528,
+    0.646,
+    0.672,
+    0.722,
+    0.568,
+    0.43,
+    0.546,
+    0.578,
+    0.498,
+    0.316,
+    0.53,
+    0.648,
+    0.668,
+    0.722,
+    0.568,
+    0.43,
+    0.546,
+    0.578,
+    0.498,
+    0.316,
+    0.53,
+    0.648,
+    0.668
+   ],
+   "settled_share": 0.75905
+  }
+ ],
+ "w3_varying_output": {
+  "excluded_subjects": [
+   3
+  ],
+  "median": [
+   0.0005328780665291646,
+   0.0,
+   0.08661512792293172,
+   0.07285847913589394,
+   0.29812650595227363,
+   0.2699559999602797,
+   0.6047554631281833,
+   0.5576954004088073
+  ],
+  "min": [
+   0.0,
+   0.0,
+   0.05629985993544851,
+   0.04026356542070264,
+   0.23217221850070033,
+   0.16205629611635744,
+   0.5491139394677547,
+   0.3561473294264112
+  ],
+  "max": [
+   0.04126559985424954,
+   0.0,
+   0.11866516867579631,
+   0.10158215849160664,
+   0.38213091585950154,
+   0.38213091585950154,
+   0.7161076832925443,
+   0.7161076832925443
+  ],
+  "designs": [
+   [
+    0.0,
+    "interior"
+   ],
+   [
+    0.0,
+    "edge"
+   ],
+   [
+    0.25,
+    "interior"
+   ],
+   [
+    0.25,
+    "edge"
+   ],
+   [
+    0.5,
+    "interior"
+   ],
+   [
+    0.5,
+    "edge"
+   ],
+   [
+    0.75,
+    "interior"
+   ],
+   [
+    0.75,
+    "edge"
+   ]
+  ]
+ },
+ "w3": [
+  {
+   "subject": 1,
+   "accuracy": 0.6129032258064516,
+   "designs": [
+    {
+     "core_share": 0.0,
+     "style": "interior",
+     "eligible_share": 0.0,
+     "eligible_share_imagery": 0.0,
+     "eligible_share_rest": 0.0
+    },
+    {
+     "core_share": 0.0,
+     "style": "edge",
+     "eligible_share": 0.0,
+     "eligible_share_imagery": 0.0,
+     "eligible_share_rest": 0.0
+    },
+    {
+     "core_share": 0.25,
+     "style": "interior",
+     "eligible_share": 0.08597748208802457,
+     "eligible_share_imagery": 0.07868055555555556,
+     "eligible_share_rest": 0.09156127112339249
+    },
+    {
+     "core_share": 0.25,
+     "style": "edge",
+     "eligible_share": 0.08558612800289,
+     "eligible_share_imagery": 0.07826388888888888,
+     "eligible_share_rest": 0.09118928685301307
+    },
+    {
+     "core_share": 0.5,
+     "style": "interior",
+     "eligible_share": 0.28960202299957855,
+     "eligible_share_imagery": 0.26993055555555556,
+     "eligible_share_rest": 0.30465511744074825
+    },
+    {
+     "core_share": 0.5,
+     "style": "edge",
+     "eligible_share": 0.28607983623336747,
+     "eligible_share_imagery": 0.26611111111111113,
+     "eligible_share_rest": 0.3013603996173876
+    },
+    {
+     "core_share": 0.75,
+     "style": "interior",
+     "eligible_share": 0.5988319585766753,
+     "eligible_share_imagery": 0.5790972222222223,
+     "eligible_share_rest": 0.6139334679562122
+    },
+    {
+     "core_share": 0.75,
+     "style": "edge",
+     "eligible_share": 0.5834186284544524,
+     "eligible_share_imagery": 0.5640277777777778,
+     "eligible_share_rest": 0.5982569879902221
+    }
+   ]
+  },
+  {
+   "subject": 2,
+   "accuracy": 0.6030534351145038,
+   "designs": [
+    {
+     "core_share": 0.0,
+     "style": "interior",
+     "eligible_share": 0.0,
+     "eligible_share_imagery": 0.0,
+     "eligible_share_rest": 0.0
+    },
+    {
+     "core_share": 0.0,
+     "style": "edge",
+     "eligible_share": 0.0,
+     "eligible_share_imagery": 0.0,
+     "eligible_share_rest": 0.0
+    },
+    {
+     "core_share": 0.25,
+     "style": "interior",
+     "eligible_share": 0.10158215849160664,
+     "eligible_share_imagery": 0.11031746031746031,
+     "eligible_share_rest": 0.09487538845896046
+    },
+    {
+     "core_share": 0.25,
+     "style": "edge",
+     "eligible_share": 0.10158215849160664,
+     "eligible_share_imagery": 0.11031746031746031,
+     "eligible_share_rest": 0.09487538845896046
+    },
+    {
+     "core_share": 0.5,
+     "style": "interior",
+     "eligible_share": 0.38213091585950154,
+     "eligible_share_imagery": 0.39365079365079364,
+     "eligible_share_rest": 0.3732862104685881
+    },
+    {
+     "core_share": 0.5,
+     "style": "edge",
+     "eligible_share": 0.38213091585950154,
+     "eligible_share_imagery": 0.39365079365079364,
+     "eligible_share_rest": 0.3732862104685881
+    },
+    {
+     "core_share": 0.75,
+     "style": "interior",
+     "eligible_share": 0.7161076832925443,
+     "eligible_share_imagery": 0.7193650793650793,
+     "eligible_share_rest": 0.7136067271951739
+    },
+    {
+     "core_share": 0.75,
+     "style": "edge",
+     "eligible_share": 0.7161076832925443,
+     "eligible_share_imagery": 0.7193650793650793,
+     "eligible_share_rest": 0.7136067271951739
+    }
+   ]
+  },
+  {
+   "subject": 3,
+   "accuracy": 0.5084745762711864,
+   "designs": [
+    {
+     "core_share": 0.0,
+     "style": "interior",
+     "eligible_share": 0.0,
+     "eligible_share_imagery": 0.0,
+     "eligible_share_rest": 0.0
+    },
+    {
+     "core_share": 0.0,
+     "style": "edge",
+     "eligible_share": 0.0,
+     "eligible_share_imagery": 0.0,
+     "eligible_share_rest": 0.0
+    },
+    {
+     "core_share": 0.25,
+     "style": "interior",
+     "eligible_share": 1.0,
+     "eligible_share_imagery": 1.0,
+     "eligible_share_rest": 1.0
+    },
+    {
+     "core_share": 0.25,
+     "style": "edge",
+     "eligible_share": 1.0,
+     "eligible_share_imagery": 1.0,
+     "eligible_share_rest": 1.0
+    },
+    {
+     "core_share": 0.5,
+     "style": "interior",
+     "eligible_share": 1.0,
+     "eligible_share_imagery": 1.0,
+     "eligible_share_rest": 1.0
+    },
+    {
+     "core_share": 0.5,
+     "style": "edge",
+     "eligible_share": 1.0,
+     "eligible_share_imagery": 1.0,
+     "eligible_share_rest": 1.0
+    },
+    {
+     "core_share": 0.75,
+     "style": "interior",
+     "eligible_share": 1.0,
+     "eligible_share_imagery": 1.0,
+     "eligible_share_rest": 1.0
+    },
+    {
+     "core_share": 0.75,
+     "style": "edge",
+     "eligible_share": 1.0,
+     "eligible_share_imagery": 1.0,
+     "eligible_share_rest": 1.0
+    }
+   ]
+  },
+  {
+   "subject": 4,
+   "accuracy": 0.9869281045751634,
+   "designs": [
+    {
+     "core_share": 0.0,
+     "style": "interior",
+     "eligible_share": 0.04126559985424954,
+     "eligible_share_imagery": 0.058472222222222224,
+     "eligible_share_rest": 0.027896185183186747
+    },
+    {
+     "core_share": 0.0,
+     "style": "edge",
+     "eligible_share": 0.0,
+     "eligible_share_imagery": 0.0,
+     "eligible_share_rest": 0.0
+    },
+    {
+     "core_share": 0.25,
+     "style": "interior",
+     "eligible_share": 0.11866516867579631,
+     "eligible_share_imagery": 0.14229166666666668,
+     "eligible_share_rest": 0.10030755948848001
+    },
+    {
+     "core_share": 0.25,
+     "style": "edge",
+     "eligible_share": 0.04026356542070264,
+     "eligible_share_imagery": 0.03138888888888889,
+     "eligible_share_rest": 0.04715912156693466
+    },
+    {
+     "core_share": 0.5,
+     "style": "interior",
+     "eligible_share": 0.32845474144475145,
+     "eligible_share_imagery": 0.35965277777777777,
+     "eligible_share_rest": 0.3042141045702261
+    },
+    {
+     "core_share": 0.5,
+     "style": "edge",
+     "eligible_share": 0.16205629611635744,
+     "eligible_share_imagery": 0.12861111111111112,
+     "eligible_share_rest": 0.18804295041277722
+    },
+    {
+     "core_share": 0.75,
+     "style": "interior",
+     "eligible_share": 0.6276682962378162,
+     "eligible_share_imagery": 0.6509722222222222,
+     "eligible_share_rest": 0.6095613230453785
+    },
+    {
+     "core_share": 0.75,
+     "style": "edge",
+     "eligible_share": 0.3561473294264112,
+     "eligible_share_imagery": 0.2954861111111111,
+     "eligible_share_rest": 0.40328063454378676
+    }
+   ]
+  },
+  {
+   "subject": 5,
+   "accuracy": 0.8671328671328671,
+   "designs": [
+    {
+     "core_share": 0.0,
+     "style": "interior",
+     "eligible_share": 0.0067639297521914525,
+     "eligible_share_imagery": 0.008958333333333334,
+     "eligible_share_rest": 0.005062200441596209
+    },
+    {
+     "core_share": 0.0,
+     "style": "edge",
+     "eligible_share": 0.0,
+     "eligible_share_imagery": 0.0,
+     "eligible_share_rest": 0.0
+    },
+    {
+     "core_share": 0.25,
+     "style": "interior",
+     "eligible_share": 0.0810154994085353,
+     "eligible_share_imagery": 0.08055555555555556,
+     "eligible_share_rest": 0.0813721794388497
+    },
+    {
+     "core_share": 0.25,
+     "style": "edge",
+     "eligible_share": 0.06342321574812702,
+     "eligible_share_imagery": 0.05875,
+     "eligible_share_rest": 0.06704722925305617
+    },
+    {
+     "core_share": 0.5,
+     "style": "interior",
+     "eligible_share": 0.28654190299978766,
+     "eligible_share_imagery": 0.28215277777777775,
+     "eligible_share_rest": 0.28994560827185095
+    },
+    {
+     "core_share": 0.5,
+     "style": "edge",
+     "eligible_share": 0.2489308137947769,
+     "eligible_share_imagery": 0.23972222222222223,
+     "eligible_share_rest": 0.25607194787010606
+    },
+    {
+     "core_share": 0.75,
+     "style": "interior",
+     "eligible_share": 0.5959234432345537,
+     "eligible_share_imagery": 0.5914583333333333,
+     "eligible_share_rest": 0.599386073563466
+    },
+    {
+     "core_share": 0.75,
+     "style": "edge",
+     "eligible_share": 0.5146956231611514,
+     "eligible_share_imagery": 0.4995833333333333,
+     "eligible_share_rest": 0.5264149927298185
+    }
+   ]
+  },
+  {
+   "subject": 6,
+   "accuracy": 0.5970149253731343,
+   "designs": [
+    {
+     "core_share": 0.0,
+     "style": "interior",
+     "eligible_share": 0.0010356065913313635,
+     "eligible_share_imagery": 0.0016666666666666668,
+     "eligible_share_rest": 0.0005425641582117085
+    },
+    {
+     "core_share": 0.0,
+     "style": "edge",
+     "eligible_share": 0.0,
+     "eligible_share_imagery": 0.0,
+     "eligible_share_rest": 0.0
+    },
+    {
+     "core_share": 0.25,
+     "style": "interior",
+     "eligible_share": 0.07352806798452682,
+     "eligible_share_imagery": 0.07430555555555556,
+     "eligible_share_rest": 0.07292062286365363
+    },
+    {
+     "core_share": 0.25,
+     "style": "edge",
+     "eligible_share": 0.06898967439310408,
+     "eligible_share_imagery": 0.0675,
+     "eligible_share_rest": 0.07015354565677391
+    },
+    {
+     "core_share": 0.5,
+     "style": "interior",
+     "eligible_share": 0.27178581218969877,
+     "eligible_share_imagery": 0.27194444444444443,
+     "eligible_share_rest": 0.27166187401660247
+    },
+    {
+     "core_share": 0.5,
+     "style": "edge",
+     "eligible_share": 0.25679997563278606,
+     "eligible_share_imagery": 0.2502083333333333,
+     "eligible_share_rest": 0.26194997558461286
+    },
+    {
+     "core_share": 0.75,
+     "style": "interior",
+     "eligible_share": 0.586823429076178,
+     "eligible_share_imagery": 0.5870833333333333,
+     "eligible_share_rest": 0.5866203678584992
+    },
+    {
+     "core_share": 0.75,
+     "style": "edge",
+     "eligible_share": 0.5505467393621882,
+     "eligible_share_imagery": 0.5373611111111111,
+     "eligible_share_rest": 0.5608485703434432
+    }
+   ]
+  },
+  {
+   "subject": 7,
+   "accuracy": 0.6086956521739131,
+   "designs": [
+    {
+     "core_share": 0.0,
+     "style": "interior",
+     "eligible_share": 0.0,
+     "eligible_share_imagery": 0.0,
+     "eligible_share_rest": 0.0
+    },
+    {
+     "core_share": 0.0,
+     "style": "edge",
+     "eligible_share": 0.0,
+     "eligible_share_imagery": 0.0,
+     "eligible_share_rest": 0.0
+    },
+    {
+     "core_share": 0.25,
+     "style": "interior",
+     "eligible_share": 0.05629985993544851,
+     "eligible_share_imagery": 0.050277777777777775,
+     "eligible_share_rest": 0.06100206051404403
+    },
+    {
+     "core_share": 0.25,
+     "style": "edge",
+     "eligible_share": 0.05629985993544851,
+     "eligible_share_imagery": 0.050277777777777775,
+     "eligible_share_rest": 0.06100206051404403
+    },
+    {
+     "core_share": 0.5,
+     "style": "interior",
+     "eligible_share": 0.23217221850070033,
+     "eligible_share_imagery": 0.22305555555555556,
+     "eligible_share_rest": 0.2392907493764234
+    },
+    {
+     "core_share": 0.5,
+     "style": "edge",
+     "eligible_share": 0.23205042323853603,
+     "eligible_share_imagery": 0.22291666666666668,
+     "eligible_share_rest": 0.23918230126884285
+    },
+    {
+     "core_share": 0.75,
+     "style": "interior",
+     "eligible_share": 0.5491139394677547,
+     "eligible_share_imagery": 0.5426388888888889,
+     "eligible_share_rest": 0.5541698297364711
+    },
+    {
+     "core_share": 0.75,
+     "style": "edge",
+     "eligible_share": 0.546830278302174,
+     "eligible_share_imagery": 0.5388888888888889,
+     "eligible_share_rest": 0.5530311246068756
+    }
+   ]
+  },
+  {
+   "subject": 8,
+   "accuracy": 0.8584905660377359,
+   "designs": [
+    {
+     "core_share": 0.0,
+     "style": "interior",
+     "eligible_share": 3.014954172696575e-05,
+     "eligible_share_imagery": 6.944444444444444e-05,
+     "eligible_share_rest": 0.0
+    },
+    {
+     "core_share": 0.0,
+     "style": "edge",
+     "eligible_share": 0.0,
+     "eligible_share_imagery": 0.0,
+     "eligible_share_rest": 0.0
+    },
+    {
+     "core_share": 0.25,
+     "style": "interior",
+     "eligible_share": 0.08725277375783888,
+     "eligible_share_imagery": 0.09944444444444445,
+     "eligible_share_rest": 0.07789855072463768
+    },
+    {
+     "core_share": 0.25,
+     "style": "edge",
+     "eligible_share": 0.08658948383984563,
+     "eligible_share_imagery": 0.09791666666666667,
+     "eligible_share_rest": 0.07789855072463768
+    },
+    {
+     "core_share": 0.5,
+     "style": "interior",
+     "eligible_share": 0.30665098890496867,
+     "eligible_share_imagery": 0.32722222222222225,
+     "eligible_share_rest": 0.2908674339300938
+    },
+    {
+     "core_share": 0.5,
+     "style": "edge",
+     "eligible_share": 0.30215870718765075,
+     "eligible_share_imagery": 0.31916666666666665,
+     "eligible_share_rest": 0.2891091219096334
+    },
+    {
+     "core_share": 0.75,
+     "style": "interior",
+     "eligible_share": 0.6106789676796913,
+     "eligible_share_imagery": 0.6226388888888889,
+     "eligible_share_rest": 0.601502557544757
+    },
+    {
+     "core_share": 0.75,
+     "style": "edge",
+     "eligible_share": 0.5938856729377714,
+     "eligible_share_imagery": 0.5986805555555555,
+     "eligible_share_rest": 0.5902067348678602
+    }
+   ]
+  },
+  {
+   "subject": 9,
+   "accuracy": 0.8518518518518519,
+   "designs": [
+    {
+     "core_share": 0.0,
+     "style": "interior",
+     "eligible_share": 0.0034346346100769727,
+     "eligible_share_imagery": 0.0038194444444444443,
+     "eligible_share_rest": 0.003130320171343841
+    },
+    {
+     "core_share": 0.0,
+     "style": "edge",
+     "eligible_share": 0.0,
+     "eligible_share_imagery": 0.0,
+     "eligible_share_rest": 0.0
+    },
+    {
+     "core_share": 0.25,
+     "style": "interior",
+     "eligible_share": 0.08841117482903493,
+     "eligible_share_imagery": 0.08645833333333333,
+     "eligible_share_rest": 0.08995551650282828
+    },
+    {
+     "core_share": 0.25,
+     "style": "edge",
+     "eligible_share": 0.0767272838786838,
+     "eligible_share_imagery": 0.07381944444444444,
+     "eligible_share_rest": 0.07902685485199626
+    },
+    {
+     "core_share": 0.5,
+     "style": "interior",
+     "eligible_share": 0.31380907111533624,
+     "eligible_share_imagery": 0.30951388888888887,
+     "eligible_share_rest": 0.31720577736284256
+    },
+    {
+     "core_share": 0.5,
+     "style": "edge",
+     "eligible_share": 0.2831120242877733,
+     "eligible_share_imagery": 0.27631944444444445,
+     "eligible_share_rest": 0.28848371684331925
+    },
+    {
+     "core_share": 0.75,
+     "style": "interior",
+     "eligible_share": 0.6243368395228311,
+     "eligible_share_imagery": 0.6271527777777778,
+     "eligible_share_rest": 0.6221099456312812
+    },
+    {
+     "core_share": 0.75,
+     "style": "edge",
+     "eligible_share": 0.5648440614554264,
+     "eligible_share_imagery": 0.5613194444444445,
+     "eligible_share_rest": 0.5676313910703499
+    }
+   ]
+  }
+ ]
+}

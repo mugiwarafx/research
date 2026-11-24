@@ -1,0 +1,9 @@
+[20:42:12] E1 QUICK on ec2-xeon-2cpu-8gb, pinned to [1]; waiting for a quiet machine
+[20:42:17] quiet check: {'limit': 0.05, 'window_s': 5.0, 'readings': [0.015], 'quiet': True}
+[20:42:18] tank2: outputs compared on 100 inputs, equivalent = True, exits 64.0%
+[20:42:19] tank2: timed, sampled 2665.2 us, exit 1278.0 us, direct 16.7 us
+[20:42:26] subject 1: 60 ticks from session 04E, outputs compared, all cells equivalent = True
+[20:42:39] subject 1: timed; core 0.75 pyfuzzylite tick saving exit 26.6%, direct 64.1%
+[20:42:45] subject 4: 60 ticks from session 04E, outputs compared, all cells equivalent = True
+[20:42:59] subject 4: timed; core 0.75 pyfuzzylite tick saving exit 24.5%, direct 64.2%
+[20:42:59] finished; read out/e1-quick-1/e1_summary.md

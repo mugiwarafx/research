@@ -1,0 +1,99 @@
+{
+ "pyfuzzylite": "7.1.1",
+ "args": {
+  "inputs": 1000,
+  "repeats": 7,
+  "seed": 20261118,
+  "out": "results/fuzzylite_speedup.json"
+ },
+ "rows": [
+  {
+   "engine": "matlab/tank2.fll",
+   "resolution": "as shipped",
+   "inputs": 1000,
+   "repeats": 7,
+   "plain_us": 2158.9427070002785,
+   "early_exit_us": 1020.5018579999888,
+   "speedup": 2.115569599482593,
+   "exit_share_of_defuzz_calls": 0.65,
+   "max_dev_fraction_of_range": 3.3306690738754696e-16
+  },
+  {
+   "engine": "SimpleDimmer.fll",
+   "resolution": "as shipped",
+   "inputs": 1000,
+   "repeats": 7,
+   "plain_us": 2403.1014470001537,
+   "early_exit_us": 1545.35830299983,
+   "speedup": 1.5550448348032195,
+   "exit_share_of_defuzz_calls": 0.481,
+   "max_dev_fraction_of_range": 1.9984014443252818e-15
+  },
+  {
+   "engine": "matlab/shower.fll",
+   "resolution": "as shipped",
+   "inputs": 1000,
+   "repeats": 7,
+   "plain_us": 5771.520084999793,
+   "early_exit_us": 4492.440755000189,
+   "speedup": 1.2847181297996995,
+   "exit_share_of_defuzz_calls": 0.302,
+   "max_dev_fraction_of_range": 2.220446049250313e-16
+  },
+  {
+   "engine": "octave/mamdani_tip_calculator.fll",
+   "resolution": "as shipped",
+   "inputs": 1000,
+   "repeats": 7,
+   "plain_us": 6194.438730000002,
+   "early_exit_us": 5869.716901000174,
+   "speedup": 1.0553215486328644,
+   "exit_share_of_defuzz_calls": 0.134,
+   "max_dev_fraction_of_range": 2.9605947323337505e-15
+  },
+  {
+   "engine": "matlab/tipper.fll",
+   "resolution": "as shipped",
+   "inputs": 1000,
+   "repeats": 7,
+   "plain_us": 3458.063783000398,
+   "early_exit_us": 3516.193321999708,
+   "speedup": 0.9834680480633383,
+   "exit_share_of_defuzz_calls": 0.0,
+   "max_dev_fraction_of_range": 0.0
+  },
+  {
+   "engine": "SimpleDimmer.fll",
+   "resolution": 200,
+   "inputs": 1000,
+   "repeats": 1,
+   "plain_us": 2501.4692730001116,
+   "early_exit_us": 1545.5208239995955,
+   "speedup": 1.6185283524855092,
+   "exit_share_of_defuzz_calls": 0.481,
+   "max_dev_fraction_of_range": 1.9984014443252818e-15
+  },
+  {
+   "engine": "SimpleDimmer.fll",
+   "resolution": 101,
+   "inputs": 1000,
+   "repeats": 1,
+   "plain_us": 1190.5802400001448,
+   "early_exit_us": 747.5828500000716,
+   "speedup": 1.5925729703403855,
+   "exit_share_of_defuzz_calls": 0.481,
+   "max_dev_fraction_of_range": 0.002475247524752505
+  },
+  {
+   "engine": "SimpleDimmer.fll",
+   "resolution": 1001,
+   "inputs": 1000,
+   "repeats": 1,
+   "plain_us": 11729.421293000087,
+   "early_exit_us": 7942.1335590000135,
+   "speedup": 1.4768602423851616,
+   "exit_share_of_defuzz_calls": 0.481,
+   "max_dev_fraction_of_range": 0.00024975024975021354
+  }
+ ]
+}

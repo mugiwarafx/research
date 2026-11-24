@@ -1,0 +1,40 @@
+{
+ "host": "ec2-xeon-2cpu-8gb",
+ "platform": "Linux-7.0.0-1010-aws-x86_64-with-glibc2.43",
+ "cpu": "Intel(R) Xeon(R) Platinum 8259CL CPU @ 2.50GHz",
+ "logical_cpus": 2,
+ "python": "3.13.12",
+ "cc": "cc (Ubuntu 15.2.0-16ubuntu1) 15.2.0",
+ "pinned_core": "taskset -c 1",
+ "started": "2026-11-19 21:38:58 +0000",
+ "load_average": "21:38:58 up 92 days,  8:32,  3 users,  load average: 0.29, 0.78, 0.92",
+ "power": "n/a"
+}
+[21:38:59] start  tests
+[21:40:42] done   tests
+[21:40:42] start  note_cases
+[21:40:42] done   note_cases
+[21:40:42] start  grid_bias
+[21:41:35] done   grid_bias
+[21:41:35] start  cbench
+[21:41:44] done   cbench
+[21:41:44] start  w1_corpus
+[21:57:57] done   w1_corpus
+[21:57:57] start  w1_corpus_exact
+[22:14:36] done   w1_corpus_exact
+[22:14:36] start  pyfuzzylite
+[22:36:34] done   pyfuzzylite
+[22:36:34] start  skfuzzy
+[22:40:55] done   skfuzzy
+[22:40:55] start  w2_loop
+[00:14:17] done   w2_loop
+[00:14:17] start  w2_loop_exact
+[00:40:14] done   w2_loop_exact
+[00:40:14] start  w3_bci
+[02:10:59] done   w3_bci
+[02:10:59] start  w4_lean
+[02:11:39] done   w4_lean
+[02:11:39] start  w4_fuzzylite
+[02:15:07] done   w4_fuzzylite
+[02:15:08] finished; results in <ROOT>/out/e2-original-ec2-xeon-2cpu-8gb-20261119-2138/ (start with <ROOT>/out/e2-original-ec2-xeon-2cpu-8gb-20261119-2138/SUMMARY.md)
+run_overnight.sh ended with status 0 at 2026-11-20 02:15:08; results in <ROOT>/out/e2-original-ec2-xeon-2cpu-8gb-20261119-2138
