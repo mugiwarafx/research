@@ -1,0 +1,3984 @@
+{
+ "experiment": "E1",
+ "quick": true,
+ "machine": {
+  "host": "ec2-xeon-2cpu-8gb",
+  "platform": "Linux-7.0.0-1010-aws-x86_64-with-glibc2.43",
+  "python": "3.13.12",
+  "logical_cpus": 2,
+  "pinned_to": [
+   1
+  ],
+  "clk_tck": 100,
+  "time": "2026-11-19 20:42:12 +0000",
+  "cpu_model": [
+   "Intel(R) Xeon(R) Platinum 8259CL CPU @ 2.50GHz"
+  ],
+  "cpu_mhz": [
+   "2499.998",
+   "2499.998"
+  ],
+  "virtualised": true,
+  "dmi_vendor": "Amazon EC2",
+  "dmi_product": "t3.large",
+  "smt_siblings": {
+   "cpu0": "0-1",
+   "cpu1": "0-1"
+  },
+  "cpufreq_governor": null,
+  "clocksource": "tsc",
+  "loadavg": [
+   0.05,
+   0.13,
+   0.28
+  ],
+  "thread_env": {
+   "OMP_NUM_THREADS": "1",
+   "OPENBLAS_NUM_THREADS": "1",
+   "MKL_NUM_THREADS": "1",
+   "NUMEXPR_NUM_THREADS": "1"
+  }
+ },
+ "versions": {
+  "pyfuzzylite": "7.1.1",
+  "numpy": "2.3.5",
+  "scipy": "1.18.1",
+  "scikit-learn": "1.9.1",
+  "mne": "1.13.2"
+ },
+ "parameters": {
+  "TANK2_INPUTS": 100,
+  "SUBJECTS": [
+   1,
+   4
+  ],
+  "TICKS": 60,
+  "REPEATS": 3,
+  "LEAN_PASSES": 5,
+  "SEED": 20261118,
+  "CORE_SHARES": [
+   0.0,
+   0.25,
+   0.5,
+   0.75
+  ],
+  "STYLE": "interior",
+  "REL_TOL": 1e-09,
+  "bootstrap_resamples": 10000,
+  "firing_threshold": 1e-05
+ },
+ "package": "<ROOT>/symexit-experiments",
+ "data_dir": "<ROOT>/inputs/bci-competition-iv-2b/dataset",
+ "quiet_wait": {
+  "limit": 0.05,
+  "window_s": 5.0,
+  "readings": [
+   0.015
+  ],
+  "quiet": true
+ },
+ "tank2": {
+  "controller": "matlab/tank2.fll",
+  "spec": {
+   "centres": {
+    "close_fast": -0.9,
+    "close_slow": -0.5,
+    "no_change": 0.0,
+    "open_slow": 0.5,
+    "open_fast": 0.9
+   },
+   "half_width": 0.09999999999999998,
+   "grid_step": 0.01,
+   "steps_per_half_width": 10,
+   "checks": {
+    "symmetric": true,
+    "congruent": true,
+    "inside_universe": true,
+    "disjoint": true,
+    "grid_aligned": true
+   },
+   "applies": true,
+   "implication": "AlgebraicProduct",
+   "aggregation": "Maximum",
+   "defuzzifier": "Centroid",
+   "resolution": 200
+  },
+  "inputs": 100,
+  "equivalence": {
+   "exit_vs_sampled": {
+    "max_abs": 5.551115123125783e-16,
+    "finite_mismatch": 0
+   },
+   "direct_vs_sampled": {
+    "max_abs": 5.551115123125783e-16,
+    "finite_mismatch": 0
+   },
+   "direct_vs_continuous": {
+    "max_abs": 2.220446049250313e-16,
+    "finite_mismatch": 0
+   },
+   "sampled_vs_continuous": {
+    "max_abs": 5.551115123125783e-16,
+    "finite_mismatch": 0
+   }
+  },
+  "equivalent": true,
+  "exit_share_as_shipped": 0.64,
+  "direct_fallbacks": 0,
+  "active_terms": {
+   "1": 64,
+   "2": 36
+  },
+  "output_range": 2.0,
+  "times": {
+   "sampled": {
+    "wall": [
+     0.002640028614550829,
+     0.0027480722684413194,
+     0.0026651750039309264
+    ],
+    "cpu": [
+     0.0026400215799999983,
+     0.002747497349999999,
+     0.00266502837
+    ]
+   },
+   "exit": {
+    "wall": [
+     0.0012154791783541442,
+     0.0012779614608734845,
+     0.0012916803732514381
+    ],
+    "cpu": [
+     0.00121547171,
+     0.0012777609699999991,
+     0.0012916740799999982
+    ]
+   },
+   "direct": {
+    "wall": [
+     1.888199709355831e-05,
+     1.655769534409046e-05,
+     1.674870029091835e-05
+    ],
+    "cpu": [
+     1.8849050000000476e-05,
+     1.6524289999999552e-05,
+     1.670847999999836e-05
+    ]
+   }
+  },
+  "orders": [
+   [
+    "direct",
+    "sampled",
+    "exit"
+   ],
+   [
+    "exit",
+    "direct",
+    "sampled"
+   ],
+   [
+    "sampled",
+    "exit",
+    "direct"
+   ]
+  ],
+  "machine_by_repeat": [
+   {
+    "seconds": 0.505,
+    "own_cpu_share_of_wall": 1.0,
+    "loadavg_start": [
+     0.12,
+     0.14,
+     0.28
+    ],
+    "loadavg_end": [
+     0.12,
+     0.14,
+     0.28
+    ],
+    "cpus": {
+     "cpu": {
+      "busy": 0.495,
+      "steal": 0.0
+     },
+     "cpu0": {
+      "busy": 0.0,
+      "steal": 0.0
+     },
+     "cpu1": {
+      "busy": 1.0,
+      "steal": 0.02
+     }
+    },
+    "other_processes_cpu_seconds": 0.07,
+    "busiest_other_processes": [
+     {
+      "name": "process-14",
+      "cpu_seconds": 0.07
+     }
+    ]
+   },
+   {
+    "seconds": 0.528,
+    "own_cpu_share_of_wall": 0.9997,
+    "loadavg_start": [
+     0.12,
+     0.14,
+     0.28
+    ],
+    "loadavg_end": [
+     0.12,
+     0.14,
+     0.28
+    ],
+    "cpus": {
+     "cpu": {
+      "busy": 0.5094,
+      "steal": 0.0189
+     },
+     "cpu0": {
+      "busy": 0.0185,
+      "steal": 0.0
+     },
+     "cpu1": {
+      "busy": 1.0,
+      "steal": 0.0192
+     }
+    },
+    "other_processes_cpu_seconds": 0,
+    "busiest_other_processes": []
+   },
+   {
+    "seconds": 0.522,
+    "own_cpu_share_of_wall": 1.0,
+    "loadavg_start": [
+     0.12,
+     0.14,
+     0.28
+    ],
+    "loadavg_end": [
+     0.12,
+     0.14,
+     0.28
+    ],
+    "cpus": {
+     "cpu": {
+      "busy": 0.5,
+      "steal": 0.0
+     },
+     "cpu0": {
+      "busy": 0.0,
+      "steal": 0.0
+     },
+     "cpu1": {
+      "busy": 1.0,
+      "steal": 0.0189
+     }
+    },
+    "other_processes_cpu_seconds": 0,
+    "busiest_other_processes": []
+   }
+  ],
+  "stats": {
+   "us": {
+    "sampled": [
+     2640.028614550829,
+     2652.6018092408776,
+     2665.1750039309263,
+     2706.623636186123,
+     2748.0722684413195
+    ],
+    "exit": [
+     1215.479178354144,
+     1246.7203196138144,
+     1277.9614608734846,
+     1284.8209170624614,
+     1291.6803732514381
+    ],
+    "direct": [
+     16.55769534409046,
+     16.653197817504406,
+     16.74870029091835,
+     17.81534869223833,
+     18.88199709355831
+    ]
+   },
+   "speedup": {
+    "exit": [
+     2.085489340272659,
+     null,
+     null
+    ],
+    "direct": [
+     159.12727302046625,
+     null,
+     null
+    ]
+   },
+   "direct_over_exit": [
+    76.30212725022214,
+    null,
+    null
+   ],
+   "blocks": 9,
+   "blocks_off_cpu": 0
+  }
+ },
+ "w3": [
+  {
+   "subject": 1,
+   "timed_ticks": 60,
+   "train_sessions": [
+    "01T",
+    "02T",
+    "03T"
+   ],
+   "eval_session": "04E",
+   "confidence_quantiles": [
+    -0.31200630327175083,
+    0.004266837892272224,
+    0.20637738145191797
+   ],
+   "designs": [
+    {
+     "core_share": 0.0,
+     "eligible_share_timed_ticks": 0.0,
+     "pyfuzzylite": {
+      "spec": {
+       "centres": {
+        "NB": -80.0,
+        "NS": -40.0,
+        "Z": 0.0,
+        "PS": 40.0,
+        "PB": 80.0
+       },
+       "half_width": 20.0,
+       "grid_step": 1.0,
+       "steps_per_half_width": 20,
+       "checks": {
+        "symmetric": true,
+        "congruent": true,
+        "inside_universe": true,
+        "disjoint": true,
+        "grid_aligned": true
+       },
+       "applies": true,
+       "implication": "Minimum",
+       "aggregation": "Maximum",
+       "grid": "midpoints",
+       "resolution": 200
+      },
+      "equivalence": {
+       "exit_vs_sampled": {
+        "max_abs": 0.0,
+        "finite_mismatch": 0
+       },
+       "direct_vs_sampled": {
+        "max_abs": 7.105427357601002e-14,
+        "finite_mismatch": 0
+       },
+       "direct_cont_vs_sampled": {
+        "max_abs": 0.030930641210612286,
+        "finite_mismatch": 0
+       }
+      },
+      "equivalent": true,
+      "exit_share_as_shipped": 0.0,
+      "active_terms": {
+       "3": 60
+      },
+      "times": {
+       "sampled": {
+        "wall": [
+         0.00608022694165508,
+         0.006383116791645686,
+         0.007426195917651058
+        ],
+        "cpu": [
+         0.006078914750000012,
+         0.006369665850000021,
+         0.0074160714333332935
+        ]
+       },
+       "exit": {
+        "wall": [
+         0.006205281677345435,
+         0.006374579543868701,
+         0.006841381980727116
+        ],
+        "cpu": [
+         0.0062049090833333174,
+         0.0063745357499999915,
+         0.0068411292166667085
+        ]
+       },
+       "direct": {
+        "wall": [
+         8.914402375618617e-05,
+         8.599281621476014e-05,
+         0.00013190813673039277
+        ],
+        "cpu": [
+         8.913364999999137e-05,
+         8.598576666667413e-05,
+         0.00013192340000003355
+        ]
+       },
+       "direct_cont": {
+        "wall": [
+         8.271485567092895e-05,
+         0.00011588286918898424,
+         0.00013374763851364452
+        ],
+        "cpu": [
+         8.26633166666646e-05,
+         0.00011587981666666044,
+         0.0001337448499999875
+        ]
+       }
+      },
+      "stats": {
+       "us": {
+        "sampled": [
+         6080.22694165508,
+         6231.671866650383,
+         6383.116791645686,
+         6904.656354648372,
+         7426.195917651057
+        ],
+        "exit": [
+         6205.281677345435,
+         6289.930610607067,
+         6374.579543868701,
+         6607.980762297908,
+         6841.381980727117
+        ],
+        "direct": [
+         85.99281621476014,
+         87.56841998547316,
+         89.14402375618617,
+         110.52608024328947,
+         131.90813673039275
+        ],
+        "direct_cont": [
+         82.71485567092896,
+         99.2988624299566,
+         115.88286918898424,
+         124.8152538513144,
+         133.74763851364452
+        ]
+       },
+       "speedup": {
+        "exit": [
+         1.0013392644515977,
+         null,
+         null
+        ],
+        "direct": [
+         71.60453974013853,
+         null,
+         null
+        ],
+        "direct_cont": [
+         55.08248834636605,
+         null,
+         null
+        ]
+       },
+       "direct_over_exit": [
+        71.50877058571562,
+        null,
+        null
+       ],
+       "blocks": 12,
+       "blocks_off_cpu": 0,
+       "decode_us": 1567.914942279458,
+       "fuzzy_share_of_tick": 0.8028035864088504,
+       "tick_saving": {
+        "exit": [
+         0.0010737282987512938,
+         null,
+         null
+        ],
+        "direct": [
+         0.7915919566808706,
+         null,
+         null
+        ],
+        "direct_cont": [
+         0.7882290163320465,
+         null,
+         null
+        ]
+       }
+      }
+     },
+     "lean": {
+      "spec": {
+       "centres": {
+        "NB": -80.0,
+        "NS": -40.0,
+        "Z": 0.0,
+        "PS": 40.0,
+        "PB": 80.0
+       },
+       "half_width": 20.0,
+       "grid_step": 1.0,
+       "steps_per_half_width": 20,
+       "checks": {
+        "symmetric": true,
+        "congruent": true,
+        "inside_universe": true,
+        "disjoint": true,
+        "grid_aligned": true
+       },
+       "applies": true,
+       "implication": "Minimum",
+       "aggregation": "Maximum",
+       "grid": "nodes",
+       "nodes": 201
+      },
+      "equivalence": {
+       "exit_vs_sampled": {
+        "max_abs": 0.0,
+        "finite_mismatch": 0
+       },
+       "direct_vs_sampled": {
+        "max_abs": 7.105427357601002e-15,
+        "finite_mismatch": 0
+       },
+       "direct_cont_vs_sampled": {
+        "max_abs": 0.048076561296023,
+        "finite_mismatch": 0
+       },
+       "direct_cont_vs_continuous": {
+        "max_abs": 7.105427357601002e-15,
+        "finite_mismatch": 0
+       },
+       "sampled_vs_continuous": {
+        "max_abs": 0.04807656129602211,
+        "finite_mismatch": 0
+       }
+      },
+      "equivalent": true,
+      "active_terms": {
+       "3": 60
+      },
+      "times": {
+       "sampled": {
+        "wall": [
+         2.107930059234301e-05,
+         2.3100273683667183e-05,
+         1.7859224850932757e-05
+        ],
+        "cpu": [
+         2.10739533333341e-05,
+         2.3099823333332383e-05,
+         1.7854673333334383e-05
+        ]
+       },
+       "exit": {
+        "wall": [
+         2.042108525832494e-05,
+         2.0489050075411797e-05,
+         2.0906142890453338e-05
+        ],
+        "cpu": [
+         2.0421376666662402e-05,
+         2.0490396666671036e-05,
+         2.0905896666671235e-05
+        ]
+       },
+       "direct": {
+        "wall": [
+         5.822976430257161e-06,
+         5.830312147736549e-06,
+         5.763790880640348e-06
+        ],
+        "cpu": [
+         5.805199999997512e-06,
+         5.816843333334987e-06,
+         5.7534800000051215e-06
+        ]
+       },
+       "direct_cont": {
+        "wall": [
+         5.389243985215823e-06,
+         5.234641333421072e-06,
+         5.976585671305657e-06
+        ],
+        "cpu": [
+         5.376273333332904e-06,
+         5.218543333332567e-06,
+         5.970046666661233e-06
+        ]
+       }
+      },
+      "stats": {
+       "us": {
+        "sampled": [
+         17.85922485093276,
+         19.469262721637886,
+         21.07930059234301,
+         22.089787138005097,
+         23.100273683667183
+        ],
+        "exit": [
+         20.42108525832494,
+         20.45506766686837,
+         20.489050075411797,
+         20.697596482932568,
+         20.90614289045334
+        ],
+        "direct": [
+         5.763790880640348,
+         5.793383655448754,
+         5.822976430257161,
+         5.826644288996855,
+         5.830312147736549
+        ],
+        "direct_cont": [
+         5.234641333421072,
+         5.311942659318448,
+         5.389243985215823,
+         5.68291482826074,
+         5.976585671305656
+        ]
+       },
+       "speedup": {
+        "exit": [
+         1.028808095775975,
+         null,
+         null
+        ],
+        "direct": [
+         3.620021623788727,
+         null,
+         null
+        ],
+        "direct_cont": [
+         3.911365054202282,
+         null,
+         null
+        ]
+       },
+       "direct_over_exit": [
+        3.518655849085574,
+        null,
+        null
+       ],
+       "blocks": 12,
+       "blocks_off_cpu": 0,
+       "decode_us": 1567.914942279458,
+       "fuzzy_share_of_tick": 0.013265813068174643,
+       "tick_saving": {
+        "exit": [
+         0.00037146170892630174,
+         null,
+         null
+        ],
+        "direct": [
+         0.009601245712830893,
+         null,
+         null
+        ],
+        "direct_cont": [
+         0.009874206075643443,
+         null,
+         null
+        ]
+       }
+      }
+     }
+    },
+    {
+     "core_share": 0.25,
+     "eligible_share_timed_ticks": 0.13333333333333333,
+     "pyfuzzylite": {
+      "spec": {
+       "centres": {
+        "NB": -80.0,
+        "NS": -40.0,
+        "Z": 0.0,
+        "PS": 40.0,
+        "PB": 80.0
+       },
+       "half_width": 20.0,
+       "grid_step": 1.0,
+       "steps_per_half_width": 20,
+       "checks": {
+        "symmetric": true,
+        "congruent": true,
+        "inside_universe": true,
+        "disjoint": true,
+        "grid_aligned": true
+       },
+       "applies": true,
+       "implication": "Minimum",
+       "aggregation": "Maximum",
+       "grid": "midpoints",
+       "resolution": 200
+      },
+      "equivalence": {
+       "exit_vs_sampled": {
+        "max_abs": 0.0,
+        "finite_mismatch": 0
+       },
+       "direct_vs_sampled": {
+        "max_abs": 8.881784197001252e-14,
+        "finite_mismatch": 0
+       },
+       "direct_cont_vs_sampled": {
+        "max_abs": 0.019664361344645886,
+        "finite_mismatch": 0
+       }
+      },
+      "equivalent": true,
+      "exit_share_as_shipped": 0.13333333333333333,
+      "active_terms": {
+       "1": 8,
+       "2": 23,
+       "3": 29
+      },
+      "times": {
+       "sampled": {
+        "wall": [
+         0.005263614825283488,
+         0.004931091082592805,
+         0.004823093224937717
+        ],
+        "cpu": [
+         0.00526336616666668,
+         0.004928681566666704,
+         0.0048230495833333125
+        ]
+       },
+       "exit": {
+        "wall": [
+         0.004467161900053421,
+         0.004572225936378042,
+         0.004448100334654251
+        ],
+        "cpu": [
+         0.004466047883333335,
+         0.004571564416666677,
+         0.004447082766666633
+        ]
+       },
+       "direct": {
+        "wall": [
+         9.094139871497949e-05,
+         8.520577102899551e-05,
+         9.593755627671878e-05
+        ],
+        "cpu": [
+         9.094773333332048e-05,
+         8.518353333328102e-05,
+         9.573951666664489e-05
+        ]
+       },
+       "direct_cont": {
+        "wall": [
+         8.273005175093809e-05,
+         8.156842862566312e-05,
+         7.993765175342559e-05
+        ],
+        "cpu": [
+         8.272089999999584e-05,
+         8.154436666666006e-05,
+         7.989805000002311e-05
+        ]
+       }
+      },
+      "stats": {
+       "us": {
+        "sampled": [
+         4823.093224937717,
+         4877.092153765261,
+         4931.091082592805,
+         5097.352953938147,
+         5263.614825283488
+        ],
+        "exit": [
+         4448.100334654251,
+         4457.631117353837,
+         4467.161900053421,
+         4519.693918215732,
+         4572.225936378042
+        ],
+        "direct": [
+         85.20577102899551,
+         88.07358487198749,
+         90.94139871497948,
+         93.43947749584913,
+         95.93755627671878
+        ],
+        "direct_cont": [
+         79.9376517534256,
+         80.75304018954435,
+         81.56842862566312,
+         82.14924018830061,
+         82.73005175093809
+        ]
+       },
+       "speedup": {
+        "exit": [
+         1.1038532278254423,
+         null,
+         null
+        ],
+        "direct": [
+         54.222731916048446,
+         null,
+         null
+        ],
+        "direct_cont": [
+         60.453427455648956,
+         null,
+         null
+        ]
+       },
+       "direct_over_exit": [
+        49.121323876422956,
+        null,
+        null
+       ],
+       "blocks": 12,
+       "blocks_off_cpu": 0,
+       "decode_us": 1567.914942279458,
+       "fuzzy_share_of_tick": 0.7587454241034842,
+       "tick_saving": {
+        "exit": [
+         0.07138463647577589,
+         null,
+         null
+        ],
+        "direct": [
+         0.744752299867726,
+         null,
+         null
+        ],
+        "direct_cont": [
+         0.7461945158086629,
+         null,
+         null
+        ]
+       }
+      }
+     },
+     "lean": {
+      "spec": {
+       "centres": {
+        "NB": -80.0,
+        "NS": -40.0,
+        "Z": 0.0,
+        "PS": 40.0,
+        "PB": 80.0
+       },
+       "half_width": 20.0,
+       "grid_step": 1.0,
+       "steps_per_half_width": 20,
+       "checks": {
+        "symmetric": true,
+        "congruent": true,
+        "inside_universe": true,
+        "disjoint": true,
+        "grid_aligned": true
+       },
+       "applies": true,
+       "implication": "Minimum",
+       "aggregation": "Maximum",
+       "grid": "nodes",
+       "nodes": 201
+      },
+      "equivalence": {
+       "exit_vs_sampled": {
+        "max_abs": 0.0,
+        "finite_mismatch": 0
+       },
+       "direct_vs_sampled": {
+        "max_abs": 7.105427357601002e-15,
+        "finite_mismatch": 0
+       },
+       "direct_cont_vs_sampled": {
+        "max_abs": 0.021718741487962046,
+        "finite_mismatch": 0
+       },
+       "direct_cont_vs_continuous": {
+        "max_abs": 7.105427357601002e-15,
+        "finite_mismatch": 0
+       },
+       "sampled_vs_continuous": {
+        "max_abs": 0.02171874148796138,
+        "finite_mismatch": 0
+       }
+      },
+      "equivalent": true,
+      "active_terms": {
+       "1": 8,
+       "2": 23,
+       "3": 29
+      },
+      "times": {
+       "sampled": {
+        "wall": [
+         1.6283032794793448e-05,
+         1.612751434246699e-05,
+         1.6123043994108837e-05
+        ],
+        "cpu": [
+         1.6279723333335975e-05,
+         1.6123203333341014e-05,
+         1.6115299999993245e-05
+        ]
+       },
+       "exit": {
+        "wall": [
+         1.6098488122224807e-05,
+         1.5451091652115186e-05,
+         1.591044788559278e-05
+        ],
+        "cpu": [
+         1.609425999999914e-05,
+         1.5444133333334756e-05,
+         1.5904819999998193e-05
+        ]
+       },
+       "direct": {
+        "wall": [
+         5.415861184398333e-06,
+         5.27087909479936e-06,
+         5.30400313436985e-06
+        ],
+        "cpu": [
+         5.404640000001848e-06,
+         5.2592800000065646e-06,
+         5.293923333340445e-06
+        ]
+       },
+       "direct_cont": {
+        "wall": [
+         4.8772525042295455e-06,
+         4.868979255358378e-06,
+         5.272673442959785e-06
+        ],
+        "cpu": [
+         4.868056666662568e-06,
+         4.857253333329463e-06,
+         5.261876666663075e-06
+        ]
+       }
+      },
+      "stats": {
+       "us": {
+        "sampled": [
+         16.123043994108837,
+         16.12527916828791,
+         16.12751434246699,
+         16.20527356863022,
+         16.28303279479345
+        ],
+        "exit": [
+         15.451091652115187,
+         15.680769768853985,
+         15.91044788559278,
+         16.00446800390879,
+         16.098488122224808
+        ],
+        "direct": [
+         5.27087909479936,
+         5.287441114584604,
+         5.30400313436985,
+         5.359932159384091,
+         5.4158611843983335
+        ],
+        "direct_cont": [
+         4.868979255358378,
+         4.8731158797939615,
+         4.877252504229546,
+         5.0749629735946655,
+         5.2726734429597855
+        ]
+       },
+       "speedup": {
+        "exit": [
+         1.0136430135993073,
+         null,
+         null
+        ],
+        "direct": [
+         3.0406306206647904,
+         null,
+         null
+        ],
+        "direct_cont": [
+         3.3066802115496863,
+         null,
+         null
+        ]
+       },
+       "direct_over_exit": [
+        2.9997055964189285,
+        null,
+        null
+       ],
+       "blocks": 12,
+       "blocks_off_cpu": 0,
+       "decode_us": 1567.914942279458,
+       "fuzzy_share_of_tick": 0.010181238687793746,
+       "tick_saving": {
+        "exit": [
+         0.0001370332316326423,
+         null,
+         null
+        ],
+        "direct": [
+         0.0068328416090431,
+         null,
+         null
+        ],
+        "direct_cont": [
+         0.007102247664642379,
+         null,
+         null
+        ]
+       }
+      }
+     }
+    },
+    {
+     "core_share": 0.5,
+     "eligible_share_timed_ticks": 0.2833333333333333,
+     "pyfuzzylite": {
+      "spec": {
+       "centres": {
+        "NB": -80.0,
+        "NS": -40.0,
+        "Z": 0.0,
+        "PS": 40.0,
+        "PB": 80.0
+       },
+       "half_width": 20.0,
+       "grid_step": 1.0,
+       "steps_per_half_width": 20,
+       "checks": {
+        "symmetric": true,
+        "congruent": true,
+        "inside_universe": true,
+        "disjoint": true,
+        "grid_aligned": true
+       },
+       "applies": true,
+       "implication": "Minimum",
+       "aggregation": "Maximum",
+       "grid": "midpoints",
+       "resolution": 200
+      },
+      "equivalence": {
+       "exit_vs_sampled": {
+        "max_abs": 0.0,
+        "finite_mismatch": 0
+       },
+       "direct_vs_sampled": {
+        "max_abs": 4.973799150320701e-14,
+        "finite_mismatch": 0
+       },
+       "direct_cont_vs_sampled": {
+        "max_abs": 0.028076066672769073,
+        "finite_mismatch": 0
+       }
+      },
+      "equivalent": true,
+      "exit_share_as_shipped": 0.2833333333333333,
+      "active_terms": {
+       "1": 17,
+       "2": 29,
+       "3": 14
+      },
+      "times": {
+       "sampled": {
+        "wall": [
+         0.0038874831361075243,
+         0.004113669708992044,
+         0.00392117602750659
+        ],
+        "cpu": [
+         0.0038869556999999943,
+         0.004112728183333303,
+         0.00392114493333331
+        ]
+       },
+       "exit": {
+        "wall": [
+         0.0032911412883549927,
+         0.0033074180750797193,
+         0.0032177303452044725
+        ],
+        "cpu": [
+         0.0032911150000000037,
+         0.0033048754499999927,
+         0.003216672150000003
+        ]
+       },
+       "direct": {
+        "wall": [
+         7.88188073784113e-05,
+         8.037216030061245e-05,
+         8.051379894216856e-05
+        ],
+        "cpu": [
+         7.87943499999777e-05,
+         8.035929999999543e-05,
+         8.048273333335723e-05
+        ]
+       },
+       "direct_cont": {
+        "wall": [
+         8.498247091968855e-05,
+         8.217341577013334e-05,
+         7.771312569578488e-05
+        ],
+        "cpu": [
+         8.497988333333595e-05,
+         8.215353333334008e-05,
+         7.76704999999822e-05
+        ]
+       }
+      },
+      "stats": {
+       "us": {
+        "sampled": [
+         3887.4831361075244,
+         3904.3295818070574,
+         3921.17602750659,
+         4017.4228682493176,
+         4113.669708992044
+        ],
+        "exit": [
+         3217.7303452044725,
+         3254.4358167797322,
+         3291.141288354993,
+         3299.2796817173557,
+         3307.418075079719
+        ],
+        "direct": [
+         78.8188073784113,
+         79.59548383951187,
+         80.37216030061245,
+         80.4429796213905,
+         80.51379894216856
+        ],
+        "direct_cont": [
+         77.71312569578488,
+         79.9432707329591,
+         82.17341577013335,
+         83.57794334491093,
+         84.98247091968855
+        ]
+       },
+       "speedup": {
+        "exit": [
+         1.1914335131648228,
+         null,
+         null
+        ],
+        "direct": [
+         48.7877395959047,
+         null,
+         null
+        ],
+        "direct_cont": [
+         47.71830391565366,
+         null,
+         null
+        ]
+       },
+       "direct_over_exit": [
+        40.94877226200319,
+        null,
+        null
+       ],
+       "blocks": 12,
+       "blocks_off_cpu": 0,
+       "decode_us": 1567.914942279458,
+       "fuzzy_share_of_tick": 0.714357996449716,
+       "tick_saving": {
+        "exit": [
+         0.11477943116984898,
+         null,
+         null
+        ],
+        "direct": [
+         0.6997158342514558,
+         null,
+         null
+        ],
+        "direct_cont": [
+         0.6993876823808755,
+         null,
+         null
+        ]
+       }
+      }
+     },
+     "lean": {
+      "spec": {
+       "centres": {
+        "NB": -80.0,
+        "NS": -40.0,
+        "Z": 0.0,
+        "PS": 40.0,
+        "PB": 80.0
+       },
+       "half_width": 20.0,
+       "grid_step": 1.0,
+       "steps_per_half_width": 20,
+       "checks": {
+        "symmetric": true,
+        "congruent": true,
+        "inside_universe": true,
+        "disjoint": true,
+        "grid_aligned": true
+       },
+       "applies": true,
+       "implication": "Minimum",
+       "aggregation": "Maximum",
+       "grid": "nodes",
+       "nodes": 201
+      },
+      "equivalence": {
+       "exit_vs_sampled": {
+        "max_abs": 0.0,
+        "finite_mismatch": 0
+       },
+       "direct_vs_sampled": {
+        "max_abs": 7.105427357601002e-15,
+        "finite_mismatch": 0
+       },
+       "direct_cont_vs_sampled": {
+        "max_abs": 0.029187449539895383,
+        "finite_mismatch": 0
+       },
+       "direct_cont_vs_continuous": {
+        "max_abs": 7.105427357601002e-15,
+        "finite_mismatch": 0
+       },
+       "sampled_vs_continuous": {
+        "max_abs": 0.02918744953989183,
+        "finite_mismatch": 0
+       }
+      },
+      "equivalent": true,
+      "active_terms": {
+       "1": 17,
+       "2": 29,
+       "3": 14
+      },
+      "times": {
+       "sampled": {
+        "wall": [
+         1.5115970745682716e-05,
+         1.5050340443849564e-05,
+         1.4866534620523452e-05
+        ],
+        "cpu": [
+         1.5112996666667063e-05,
+         1.5044106666669184e-05,
+         1.4861446666666704e-05
+        ]
+       },
+       "exit": {
+        "wall": [
+         1.4051940913001696e-05,
+         1.3263880585630735e-05,
+         1.3542423645655315e-05
+        ],
+        "cpu": [
+         1.405096333333115e-05,
+         1.3256996666666984e-05,
+         1.3536763333341638e-05
+        ]
+       },
+       "direct": {
+        "wall": [
+         5.29654324054718e-06,
+         5.041925857464472e-06,
+         5.017795289556185e-06
+        ],
+        "cpu": [
+         5.285350000002372e-06,
+         5.02728999999628e-06,
+         5.008500000004782e-06
+        ]
+       },
+       "direct_cont": {
+        "wall": [
+         4.688153664271037e-06,
+         4.665063073237737e-06,
+         4.7546221564213435e-06
+        ],
+        "cpu": [
+         4.672970000001442e-06,
+         4.653026666664081e-06,
+         4.73965333333363e-06
+        ]
+       }
+      },
+      "stats": {
+       "us": {
+        "sampled": [
+         14.866534620523453,
+         14.958437532186508,
+         15.050340443849564,
+         15.08315559476614,
+         15.115970745682716
+        ],
+        "exit": [
+         13.263880585630735,
+         13.403152115643026,
+         13.542423645655315,
+         13.797182279328506,
+         14.051940913001696
+        ],
+        "direct": [
+         5.017795289556186,
+         5.029860573510329,
+         5.041925857464472,
+         5.169234549005826,
+         5.29654324054718
+        ],
+        "direct_cont": [
+         4.665063073237738,
+         4.676608368754387,
+         4.688153664271037,
+         4.7213879103461895,
+         4.754622156421344
+        ]
+       },
+       "speedup": {
+        "exit": [
+         1.111347631535513,
+         null,
+         null
+        ],
+        "direct": [
+         2.9850380329508077,
+         null,
+         null
+        ],
+        "direct_cont": [
+         3.2102916247285056,
+         null,
+         null
+        ]
+       },
+       "direct_over_exit": [
+        2.6859624731700533,
+        null,
+        null
+       ],
+       "blocks": 12,
+       "blocks_off_cpu": 0,
+       "decode_us": 1567.914942279458,
+       "fuzzy_share_of_tick": 0.009507688265883637,
+       "tick_saving": {
+        "exit": [
+         0.0009525899365272582,
+         null,
+         null
+        ],
+        "direct": [
+         0.006322573650615242,
+         null,
+         null
+        ],
+        "direct_cont": [
+         0.006546060670232508,
+         null,
+         null
+        ]
+       }
+      }
+     }
+    },
+    {
+     "core_share": 0.75,
+     "eligible_share_timed_ticks": 0.5333333333333333,
+     "pyfuzzylite": {
+      "spec": {
+       "centres": {
+        "NB": -80.0,
+        "NS": -40.0,
+        "Z": 0.0,
+        "PS": 40.0,
+        "PB": 80.0
+       },
+       "half_width": 20.0,
+       "grid_step": 1.0,
+       "steps_per_half_width": 20,
+       "checks": {
+        "symmetric": true,
+        "congruent": true,
+        "inside_universe": true,
+        "disjoint": true,
+        "grid_aligned": true
+       },
+       "applies": true,
+       "implication": "Minimum",
+       "aggregation": "Maximum",
+       "grid": "midpoints",
+       "resolution": 200
+      },
+      "equivalence": {
+       "exit_vs_sampled": {
+        "max_abs": 7.105427357601002e-15,
+        "finite_mismatch": 0
+       },
+       "direct_vs_sampled": {
+        "max_abs": 3.197442310920451e-14,
+        "finite_mismatch": 0
+       },
+       "direct_cont_vs_sampled": {
+        "max_abs": 0.015119993668804455,
+        "finite_mismatch": 0
+       }
+      },
+      "equivalent": true,
+      "exit_share_as_shipped": 0.5333333333333333,
+      "active_terms": {
+       "1": 32,
+       "2": 26,
+       "3": 2
+      },
+      "times": {
+       "sampled": {
+        "wall": [
+         0.0030255617263416448,
+         0.002991408295929432,
+         0.0031455046342064937
+        ],
+        "cpu": [
+         0.0030251540166666463,
+         0.0029913860999999818,
+         0.0031449114166666923
+        ]
+       },
+       "exit": {
+        "wall": [
+         0.001802403728167216,
+         0.0018019808766742548,
+         0.0017993533673385778
+        ],
+        "cpu": [
+         0.001802394783333335,
+         0.0018015640166666458,
+         0.0017993517166666232
+        ]
+       },
+       "direct": {
+        "wall": [
+         9.00967667500178e-05,
+         7.70779171337684e-05,
+         8.098487742245198e-05
+        ],
+        "cpu": [
+         9.00788333333106e-05,
+         7.705411666666014e-05,
+         8.097713333334866e-05
+        ]
+       },
+       "direct_cont": {
+        "wall": [
+         7.73685984313488e-05,
+         7.708965179820855e-05,
+         7.732703040043513e-05
+        ],
+        "cpu": [
+         7.73453166666845e-05,
+         7.705011666668445e-05,
+         7.73008166666737e-05
+        ]
+       }
+      },
+      "stats": {
+       "us": {
+        "sampled": [
+         2991.408295929432,
+         3008.4850111355386,
+         3025.5617263416448,
+         3085.5331802740693,
+         3145.504634206494
+        ],
+        "exit": [
+         1799.3533673385778,
+         1800.6671220064163,
+         1801.980876674255,
+         1802.1923024207354,
+         1802.4037281672158
+        ],
+        "direct": [
+         77.07791713376841,
+         79.0313972781102,
+         80.98487742245197,
+         85.54082208623488,
+         90.0967667500178
+        ],
+        "direct_cont": [
+         77.08965179820855,
+         77.20834109932184,
+         77.32703040043512,
+         77.34781441589196,
+         77.3685984313488
+        ]
+       },
+       "speedup": {
+        "exit": [
+         1.6790198861186791,
+         null,
+         null
+        ],
+        "direct": [
+         37.359588884218624,
+         null,
+         null
+        ],
+        "direct_cont": [
+         39.126831984545206,
+         null,
+         null
+        ]
+       },
+       "direct_over_exit": [
+        22.250831686443718,
+        null,
+        null
+       ],
+       "blocks": 12,
+       "blocks_off_cpu": 0,
+       "decode_us": 1567.914942279458,
+       "fuzzy_share_of_tick": 0.6586648729512053,
+       "tick_saving": {
+        "exit": [
+         0.2663735853990289,
+         null,
+         null
+        ],
+        "direct": [
+         0.6410344628577624,
+         null,
+         null
+        ],
+        "direct_cont": [
+         0.6418307762573721,
+         null,
+         null
+        ]
+       }
+      }
+     },
+     "lean": {
+      "spec": {
+       "centres": {
+        "NB": -80.0,
+        "NS": -40.0,
+        "Z": 0.0,
+        "PS": 40.0,
+        "PB": 80.0
+       },
+       "half_width": 20.0,
+       "grid_step": 1.0,
+       "steps_per_half_width": 20,
+       "checks": {
+        "symmetric": true,
+        "congruent": true,
+        "inside_universe": true,
+        "disjoint": true,
+        "grid_aligned": true
+       },
+       "applies": true,
+       "implication": "Minimum",
+       "aggregation": "Maximum",
+       "grid": "nodes",
+       "nodes": 201
+      },
+      "equivalence": {
+       "exit_vs_sampled": {
+        "max_abs": 0.0,
+        "finite_mismatch": 0
+       },
+       "direct_vs_sampled": {
+        "max_abs": 7.105427357601002e-15,
+        "finite_mismatch": 0
+       },
+       "direct_cont_vs_sampled": {
+        "max_abs": 0.02148540665377885,
+        "finite_mismatch": 0
+       },
+       "direct_cont_vs_continuous": {
+        "max_abs": 3.552713678800501e-15,
+        "finite_mismatch": 0
+       },
+       "sampled_vs_continuous": {
+        "max_abs": 0.02148540665377885,
+        "finite_mismatch": 0
+       }
+      },
+      "equivalent": true,
+      "active_terms": {
+       "1": 32,
+       "2": 26,
+       "3": 2
+      },
+      "times": {
+       "sampled": {
+        "wall": [
+         1.3492299864689508e-05,
+         1.3894103467464447e-05,
+         1.348488653699557e-05
+        ],
+        "cpu": [
+         1.3486093333335466e-05,
+         1.389280666666437e-05,
+         1.3475773333328315e-05
+        ]
+       },
+       "exit": {
+        "wall": [
+         1.0292626296480496e-05,
+         1.0593722884853682e-05,
+         1.0149044295152028e-05
+        ],
+        "cpu": [
+         1.0285889999999871e-05,
+         1.0409593333330728e-05,
+         1.0143740000003732e-05
+        ]
+       },
+       "direct": {
+        "wall": [
+         4.999379937847455e-06,
+         4.917824019988378e-06,
+         4.981824507315954e-06
+        ],
+        "cpu": [
+         4.985616666666933e-06,
+         4.906806666665394e-06,
+         4.970913333330884e-06
+        ]
+       },
+       "direct_cont": {
+        "wall": [
+         4.5431250085433325e-06,
+         4.6096338580052055e-06,
+         4.47160874803861e-06
+        ],
+        "cpu": [
+         4.533809999998084e-06,
+         4.596156666665981e-06,
+         4.460069999995635e-06
+        ]
+       }
+      },
+      "stats": {
+       "us": {
+        "sampled": [
+         13.48488653699557,
+         13.488593200842539,
+         13.492299864689508,
+         13.693201666076979,
+         13.894103467464447
+        ],
+        "exit": [
+         10.149044295152027,
+         10.220835295816263,
+         10.292626296480496,
+         10.44317459066709,
+         10.593722884853682
+        ],
+        "direct": [
+         4.917824019988378,
+         4.949824263652166,
+         4.981824507315954,
+         4.990602222581705,
+         4.999379937847455
+        ],
+        "direct_cont": [
+         4.4716087480386095,
+         4.507366878290971,
+         4.543125008543332,
+         4.576379433274269,
+         4.609633858005205
+        ]
+       },
+       "speedup": {
+        "exit": [
+         1.3108704694061535,
+         null,
+         null
+        ],
+        "direct": [
+         2.7083049282197065,
+         null,
+         null
+        ],
+        "direct_cont": [
+         2.969828001500571,
+         null,
+         null
+        ]
+       },
+       "direct_over_exit": [
+        2.066035501926147,
+        null,
+        null
+       ],
+       "blocks": 12,
+       "blocks_off_cpu": 0,
+       "decode_us": 1567.914942279458,
+       "fuzzy_share_of_tick": 0.008531831336750426,
+       "tick_saving": {
+        "exit": [
+         0.002023307774833977,
+         null,
+         null
+        ],
+        "direct": [
+         0.005381583649404973,
+         null,
+         null
+        ],
+        "direct_cont": [
+         0.0056589944814040795,
+         null,
+         null
+        ]
+       }
+      }
+     }
+    }
+   ],
+   "decode": {
+    "wall": [
+     0.001518573627496759,
+     0.001994467588762442,
+     0.0015679149422794581
+    ],
+    "cpu": [
+     0.0015185649333333254,
+     0.0019941811499999554,
+     0.0015677021666666846
+    ]
+   },
+   "machine_by_repeat": [
+    {
+     "seconds": 4.292,
+     "own_cpu_share_of_wall": 0.9997,
+     "loadavg_start": [
+      0.19,
+      0.16,
+      0.28
+     ],
+     "loadavg_end": [
+      0.26,
+      0.17,
+      0.29
+     ],
+     "cpus": {
+      "cpu": {
+       "busy": 0.5023,
+       "steal": 0.0105
+      },
+      "cpu0": {
+       "busy": 0.007,
+       "steal": 0.0023
+      },
+      "cpu1": {
+       "busy": 1.0,
+       "steal": 0.0209
+      }
+     },
+     "other_processes_cpu_seconds": 0.59,
+     "busiest_other_processes": [
+      {
+       "name": "process-05",
+       "cpu_seconds": 0.5
+      },
+      {
+       "name": "process-51",
+       "cpu_seconds": 0.07
+      },
+      {
+       "name": "process-06",
+       "cpu_seconds": 0.01
+      },
+      {
+       "name": "process-46",
+       "cpu_seconds": 0.01
+      }
+     ]
+    },
+    {
+     "seconds": 4.422,
+     "own_cpu_share_of_wall": 0.9997,
+     "loadavg_start": [
+      0.26,
+      0.17,
+      0.29
+     ],
+     "loadavg_end": [
+      0.32,
+      0.19,
+      0.29
+     ],
+     "cpus": {
+      "cpu": {
+       "busy": 0.504,
+       "steal": 0.0192
+      },
+      "cpu0": {
+       "busy": 0.0045,
+       "steal": 0.0
+      },
+      "cpu1": {
+       "busy": 1.0,
+       "steal": 0.0362
+      }
+     },
+     "other_processes_cpu_seconds": 0.63,
+     "busiest_other_processes": [
+      {
+       "name": "process-03",
+       "cpu_seconds": 0.5
+      },
+      {
+       "name": "process-14",
+       "cpu_seconds": 0.07
+      },
+      {
+       "name": "process-01",
+       "cpu_seconds": 0.03
+      },
+      {
+       "name": "process-66",
+       "cpu_seconds": 0.01
+      },
+      {
+       "name": "process-16",
+       "cpu_seconds": 0.01
+      }
+     ]
+    },
+    {
+     "seconds": 4.436,
+     "own_cpu_share_of_wall": 0.9998,
+     "loadavg_start": [
+      0.32,
+      0.19,
+      0.29
+     ],
+     "loadavg_end": [
+      0.37,
+      0.2,
+      0.29
+     ],
+     "cpus": {
+      "cpu": {
+       "busy": 0.5079,
+       "steal": 0.0191
+      },
+      "cpu0": {
+       "busy": 0.0158,
+       "steal": 0.0023
+      },
+      "cpu1": {
+       "busy": 1.0,
+       "steal": 0.0383
+      }
+     },
+     "other_processes_cpu_seconds": 0.02,
+     "busiest_other_processes": [
+      {
+       "name": "process-01",
+       "cpu_seconds": 0.02
+      }
+     ]
+    }
+   ],
+   "orders": [
+    [
+     [
+      0.0,
+      "pyfuzzylite",
+      [
+       "sampled",
+       "direct",
+       "exit",
+       "direct_cont"
+      ]
+     ],
+     [
+      0.0,
+      "lean",
+      [
+       "direct",
+       "direct_cont",
+       "sampled",
+       "exit"
+      ]
+     ],
+     [
+      0.25,
+      "pyfuzzylite",
+      [
+       "exit",
+       "direct",
+       "direct_cont",
+       "sampled"
+      ]
+     ],
+     [
+      0.25,
+      "lean",
+      [
+       "sampled",
+       "exit",
+       "direct_cont",
+       "direct"
+      ]
+     ],
+     [
+      0.5,
+      "pyfuzzylite",
+      [
+       "direct_cont",
+       "sampled",
+       "exit",
+       "direct"
+      ]
+     ],
+     [
+      0.5,
+      "lean",
+      [
+       "direct_cont",
+       "exit",
+       "sampled",
+       "direct"
+      ]
+     ],
+     [
+      0.75,
+      "pyfuzzylite",
+      [
+       "direct_cont",
+       "direct",
+       "sampled",
+       "exit"
+      ]
+     ],
+     [
+      0.75,
+      "lean",
+      [
+       "exit",
+       "direct_cont",
+       "direct",
+       "sampled"
+      ]
+     ]
+    ],
+    [
+     [
+      0.0,
+      "pyfuzzylite",
+      [
+       "direct",
+       "direct_cont",
+       "sampled",
+       "exit"
+      ]
+     ],
+     [
+      0.75,
+      "lean",
+      [
+       "sampled",
+       "direct_cont",
+       "exit",
+       "direct"
+      ]
+     ],
+     [
+      0.75,
+      "pyfuzzylite",
+      [
+       "exit",
+       "direct_cont",
+       "direct",
+       "sampled"
+      ]
+     ],
+     [
+      0.5,
+      "lean",
+      [
+       "direct_cont",
+       "direct",
+       "sampled",
+       "exit"
+      ]
+     ],
+     [
+      0.5,
+      "pyfuzzylite",
+      [
+       "direct_cont",
+       "exit",
+       "sampled",
+       "direct"
+      ]
+     ],
+     [
+      0.25,
+      "lean",
+      [
+       "direct_cont",
+       "sampled",
+       "exit",
+       "direct"
+      ]
+     ],
+     [
+      0.25,
+      "pyfuzzylite",
+      [
+       "sampled",
+       "exit",
+       "direct_cont",
+       "direct"
+      ]
+     ],
+     [
+      0.0,
+      "lean",
+      [
+       "exit",
+       "direct",
+       "direct_cont",
+       "sampled"
+      ]
+     ]
+    ],
+    [
+     [
+      0.25,
+      "pyfuzzylite",
+      [
+       "direct_cont",
+       "sampled",
+       "exit",
+       "direct"
+      ]
+     ],
+     [
+      0.25,
+      "lean",
+      [
+       "direct_cont",
+       "exit",
+       "sampled",
+       "direct"
+      ]
+     ],
+     [
+      0.5,
+      "pyfuzzylite",
+      [
+       "direct_cont",
+       "direct",
+       "sampled",
+       "exit"
+      ]
+     ],
+     [
+      0.5,
+      "lean",
+      [
+       "exit",
+       "direct_cont",
+       "direct",
+       "sampled"
+      ]
+     ],
+     [
+      0.75,
+      "pyfuzzylite",
+      [
+       "sampled",
+       "direct_cont",
+       "exit",
+       "direct"
+      ]
+     ],
+     [
+      0.75,
+      "lean",
+      [
+       "direct",
+       "exit",
+       "sampled",
+       "direct_cont"
+      ]
+     ],
+     [
+      0.0,
+      "pyfuzzylite",
+      [
+       "exit",
+       "direct",
+       "direct_cont",
+       "sampled"
+      ]
+     ],
+     [
+      0.0,
+      "lean",
+      [
+       "sampled",
+       "exit",
+       "direct_cont",
+       "direct"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "subject": 4,
+   "timed_ticks": 60,
+   "train_sessions": [
+    "01T",
+    "02T",
+    "03T"
+   ],
+   "eval_session": "04E",
+   "confidence_quantiles": [
+    0.2195948463016619,
+    0.627894532185131,
+    0.78735197676782
+   ],
+   "designs": [
+    {
+     "core_share": 0.0,
+     "eligible_share_timed_ticks": 0.0,
+     "pyfuzzylite": {
+      "spec": {
+       "centres": {
+        "NB": -80.0,
+        "NS": -40.0,
+        "Z": 0.0,
+        "PS": 40.0,
+        "PB": 80.0
+       },
+       "half_width": 20.0,
+       "grid_step": 1.0,
+       "steps_per_half_width": 20,
+       "checks": {
+        "symmetric": true,
+        "congruent": true,
+        "inside_universe": true,
+        "disjoint": true,
+        "grid_aligned": true
+       },
+       "applies": true,
+       "implication": "Minimum",
+       "aggregation": "Maximum",
+       "grid": "midpoints",
+       "resolution": 200
+      },
+      "equivalence": {
+       "exit_vs_sampled": {
+        "max_abs": 0.0,
+        "finite_mismatch": 0
+       },
+       "direct_vs_sampled": {
+        "max_abs": 9.237055564881302e-14,
+        "finite_mismatch": 0
+       },
+       "direct_cont_vs_sampled": {
+        "max_abs": 0.028308543974389977,
+        "finite_mismatch": 0
+       }
+      },
+      "equivalent": true,
+      "exit_share_as_shipped": 0.0,
+      "active_terms": {
+       "2": 25,
+       "3": 35
+      },
+      "times": {
+       "sampled": {
+        "wall": [
+         0.006592118786647916,
+         0.006965444485346476,
+         0.006384762361024817
+        ],
+        "cpu": [
+         0.006592092783333333,
+         0.006962884733333278,
+         0.00638415763333325
+        ]
+       },
+       "exit": {
+        "wall": [
+         0.006827731678883234,
+         0.006412964997192224,
+         0.00629537928228577
+        ],
+        "cpu": [
+         0.006826705283333349,
+         0.0064127217666667255,
+         0.0062942539000000386
+        ]
+       },
+       "direct": {
+        "wall": [
+         8.446321201821168e-05,
+         8.252907233933608e-05,
+         8.504108215371768e-05
+        ],
+        "cpu": [
+         8.4447400000028e-05,
+         8.249468333332288e-05,
+         8.501166666666412e-05
+        ]
+       },
+       "direct_cont": {
+        "wall": [
+         8.330363780260087e-05,
+         8.236027012268703e-05,
+         0.00010257312096655369
+        ],
+        "cpu": [
+         8.326445000002754e-05,
+         8.233603333328195e-05,
+         0.00010259118333332632
+        ]
+       }
+      },
+      "stats": {
+       "us": {
+        "sampled": [
+         6384.762361024817,
+         6488.440573836368,
+         6592.118786647916,
+         6778.781635997196,
+         6965.444485346476
+        ],
+        "exit": [
+         6295.3792822857695,
+         6354.1721397389965,
+         6412.964997192224,
+         6620.348338037729,
+         6827.731678883234
+        ],
+        "direct": [
+         82.52907233933608,
+         83.49614217877388,
+         84.46321201821168,
+         84.75214708596468,
+         85.04108215371768
+        ],
+        "direct_cont": [
+         82.36027012268703,
+         82.83195396264394,
+         83.30363780260086,
+         92.93837938457729,
+         102.57312096655369
+        ]
+       },
+       "speedup": {
+        "exit": [
+         1.0279361870108648,
+         null,
+         null
+        ],
+        "direct": [
+         78.04721877290844,
+         null,
+         null
+        ],
+        "direct_cont": [
+         79.13362441948604,
+         null,
+         null
+        ]
+       },
+       "direct_over_exit": [
+        75.92613214625891,
+        null,
+        null
+       ],
+       "blocks": 12,
+       "blocks_off_cpu": 0,
+       "decode_us": 1647.610031068325,
+       "fuzzy_share_of_tick": 0.8000407455733496,
+       "tick_saving": {
+        "exit": [
+         0.02174268030162518,
+         null,
+         null
+        ],
+        "direct": [
+         0.7897900184090517,
+         null,
+         null
+        ],
+        "direct_cont": [
+         0.7899307480666975,
+         null,
+         null
+        ]
+       }
+      }
+     },
+     "lean": {
+      "spec": {
+       "centres": {
+        "NB": -80.0,
+        "NS": -40.0,
+        "Z": 0.0,
+        "PS": 40.0,
+        "PB": 80.0
+       },
+       "half_width": 20.0,
+       "grid_step": 1.0,
+       "steps_per_half_width": 20,
+       "checks": {
+        "symmetric": true,
+        "congruent": true,
+        "inside_universe": true,
+        "disjoint": true,
+        "grid_aligned": true
+       },
+       "applies": true,
+       "implication": "Minimum",
+       "aggregation": "Maximum",
+       "grid": "nodes",
+       "nodes": 201
+      },
+      "equivalence": {
+       "exit_vs_sampled": {
+        "max_abs": 0.0,
+        "finite_mismatch": 0
+       },
+       "direct_vs_sampled": {
+        "max_abs": 1.4210854715202004e-14,
+        "finite_mismatch": 0
+       },
+       "direct_cont_vs_sampled": {
+        "max_abs": 0.0373021505196931,
+        "finite_mismatch": 0
+       },
+       "direct_cont_vs_continuous": {
+        "max_abs": 2.1316282072803006e-14,
+        "finite_mismatch": 0
+       },
+       "sampled_vs_continuous": {
+        "max_abs": 0.0373021505196931,
+        "finite_mismatch": 0
+       }
+      },
+      "equivalent": true,
+      "active_terms": {
+       "2": 25,
+       "3": 35
+      },
+      "times": {
+       "sampled": {
+        "wall": [
+         2.8927363455295563e-05,
+         2.1174245824416477e-05,
+         2.3081870749592782e-05
+        ],
+        "cpu": [
+         2.8929086666664717e-05,
+         2.1175646666667564e-05,
+         2.308430666668452e-05
+        ]
+       },
+       "exit": {
+        "wall": [
+         2.5796868527928988e-05,
+         2.5699660181999206e-05,
+         1.9492444892724354e-05
+        ],
+        "cpu": [
+         2.5794583333341355e-05,
+         2.5699403333329465e-05,
+         1.9486206666670115e-05
+        ]
+       },
+       "direct": {
+        "wall": [
+         6.963539247711499e-06,
+         5.703481535116831e-06,
+         5.6495300183693565e-06
+        ],
+        "cpu": [
+         6.9418466666704146e-06,
+         5.69259666666729e-06,
+         5.638956666658146e-06
+        ]
+       },
+       "direct_cont": {
+        "wall": [
+         5.213341986139616e-06,
+         5.584744115670522e-06,
+         5.178858215610187e-06
+        ],
+        "cpu": [
+         5.201929999998356e-06,
+         5.573579999994157e-06,
+         5.168456666666544e-06
+        ]
+       }
+      },
+      "stats": {
+       "us": {
+        "sampled": [
+         21.174245824416477,
+         22.12805828700463,
+         23.08187074959278,
+         26.004617102444175,
+         28.927363455295563
+        ],
+        "exit": [
+         19.492444892724354,
+         22.596052537361782,
+         25.699660181999207,
+         25.7482643549641,
+         25.79686852792899
+        ],
+        "direct": [
+         5.649530018369356,
+         5.6765057767430935,
+         5.703481535116832,
+         6.3335103914141655,
+         6.963539247711499
+        ],
+        "direct_cont": [
+         5.1788582156101866,
+         5.196100100874901,
+         5.213341986139616,
+         5.399043050905068,
+         5.584744115670523
+        ]
+       },
+       "speedup": {
+        "exit": [
+         0.8981391421572181,
+         null,
+         null
+        ],
+        "direct": [
+         4.046979131513918,
+         null,
+         null
+        ],
+        "direct_cont": [
+         4.427461465401483,
+         null,
+         null
+        ]
+       },
+       "direct_over_exit": [
+        4.505960091877946,
+        null,
+        null
+       ],
+       "blocks": 12,
+       "blocks_off_cpu": 0,
+       "decode_us": 1647.610031068325,
+       "fuzzy_share_of_tick": 0.013815755451066036,
+       "tick_saving": {
+        "exit": [
+         -0.001566889400468122,
+         null,
+         null
+        ],
+        "direct": [
+         0.010401911444932565,
+         null,
+         null
+        ],
+        "direct_cont": [
+         0.010695286631849963,
+         null,
+         null
+        ]
+       }
+      }
+     }
+    },
+    {
+     "core_share": 0.25,
+     "eligible_share_timed_ticks": 0.0,
+     "pyfuzzylite": {
+      "spec": {
+       "centres": {
+        "NB": -80.0,
+        "NS": -40.0,
+        "Z": 0.0,
+        "PS": 40.0,
+        "PB": 80.0
+       },
+       "half_width": 20.0,
+       "grid_step": 1.0,
+       "steps_per_half_width": 20,
+       "checks": {
+        "symmetric": true,
+        "congruent": true,
+        "inside_universe": true,
+        "disjoint": true,
+        "grid_aligned": true
+       },
+       "applies": true,
+       "implication": "Minimum",
+       "aggregation": "Maximum",
+       "grid": "midpoints",
+       "resolution": 200
+      },
+      "equivalence": {
+       "exit_vs_sampled": {
+        "max_abs": 0.0,
+        "finite_mismatch": 0
+       },
+       "direct_vs_sampled": {
+        "max_abs": 1.0658141036401503e-13,
+        "finite_mismatch": 0
+       },
+       "direct_cont_vs_sampled": {
+        "max_abs": 0.013569028830850982,
+        "finite_mismatch": 0
+       }
+      },
+      "equivalent": true,
+      "exit_share_as_shipped": 0.0,
+      "active_terms": {
+       "2": 43,
+       "3": 17
+      },
+      "times": {
+       "sampled": {
+        "wall": [
+         0.005252240582679709,
+         0.005134646035730839,
+         0.0052334509945164125
+        ],
+        "cpu": [
+         0.005251970816666626,
+         0.005134036666666712,
+         0.005232290200000022
+        ]
+       },
+       "exit": {
+        "wall": [
+         0.005661843065172434,
+         0.004919787356629968,
+         0.005504386033862829
+        ],
+        "cpu": [
+         0.005660759699999988,
+         0.004919828183333408,
+         0.005499949666666618
+        ]
+       },
+       "direct": {
+        "wall": [
+         9.841197170317173e-05,
+         8.305422961711884e-05,
+         8.126654041310152e-05
+        ],
+        "cpu": [
+         9.841041666665735e-05,
+         8.289025000003391e-05,
+         8.122030000000299e-05
+        ]
+       },
+       "direct_cont": {
+        "wall": [
+         9.856318744520347e-05,
+         8.036280050873756e-05,
+         8.071417299409707e-05
+        ],
+        "cpu": [
+         9.857441666666726e-05,
+         8.032048333331451e-05,
+         8.066431666667503e-05
+        ]
+       }
+      },
+      "stats": {
+       "us": {
+        "sampled": [
+         5134.646035730839,
+         5184.048515123626,
+         5233.450994516413,
+         5242.8457885980615,
+         5252.240582679709
+        ],
+        "exit": [
+         4919.787356629968,
+         5212.086695246398,
+         5504.386033862829,
+         5583.1145495176315,
+         5661.843065172434
+        ],
+        "direct": [
+         81.26654041310152,
+         82.16038501511018,
+         83.05422961711884,
+         90.73310066014528,
+         98.41197170317173
+        ],
+        "direct_cont": [
+         80.36280050873756,
+         80.53848675141731,
+         80.71417299409707,
+         89.63868021965027,
+         98.56318744520347
+        ]
+       },
+       "speedup": {
+        "exit": [
+         0.9507783360978623,
+         null,
+         null
+        ],
+        "direct": [
+         63.01245606205361,
+         null,
+         null
+        ],
+        "direct_cont": [
+         64.83930641151653,
+         null,
+         null
+        ]
+       },
+       "direct_over_exit": [
+        66.27460225972989,
+        null,
+        null
+       ],
+       "blocks": 12,
+       "blocks_off_cpu": 0,
+       "decode_us": 1647.610031068325,
+       "fuzzy_share_of_tick": 0.7605587241644446,
+       "tick_saving": {
+        "exit": [
+         -0.03937402071265503,
+         null,
+         null
+        ],
+        "direct": [
+         0.7484887498816543,
+         null,
+         null
+        ],
+        "direct_cont": [
+         0.7488288219452969,
+         null,
+         null
+        ]
+       }
+      }
+     },
+     "lean": {
+      "spec": {
+       "centres": {
+        "NB": -80.0,
+        "NS": -40.0,
+        "Z": 0.0,
+        "PS": 40.0,
+        "PB": 80.0
+       },
+       "half_width": 20.0,
+       "grid_step": 1.0,
+       "steps_per_half_width": 20,
+       "checks": {
+        "symmetric": true,
+        "congruent": true,
+        "inside_universe": true,
+        "disjoint": true,
+        "grid_aligned": true
+       },
+       "applies": true,
+       "implication": "Minimum",
+       "aggregation": "Maximum",
+       "grid": "nodes",
+       "nodes": 201
+      },
+      "equivalence": {
+       "exit_vs_sampled": {
+        "max_abs": 0.0,
+        "finite_mismatch": 0
+       },
+       "direct_vs_sampled": {
+        "max_abs": 2.842170943040401e-14,
+        "finite_mismatch": 0
+       },
+       "direct_cont_vs_sampled": {
+        "max_abs": 0.021697020159635372,
+        "finite_mismatch": 0
+       },
+       "direct_cont_vs_continuous": {
+        "max_abs": 2.1316282072803006e-14,
+        "finite_mismatch": 0
+       },
+       "sampled_vs_continuous": {
+        "max_abs": 0.021697020159635372,
+        "finite_mismatch": 0
+       }
+      },
+      "equivalent": true,
+      "active_terms": {
+       "2": 43,
+       "3": 17
+      },
+      "times": {
+       "sampled": {
+        "wall": [
+         2.2847717627882957e-05,
+         3.050745464861393e-05,
+         1.8635143836339314e-05
+        ],
+        "cpu": [
+         2.285064333333272e-05,
+         3.050598666668236e-05,
+         1.8629176666659455e-05
+        ]
+       },
+       "exit": {
+        "wall": [
+         1.8851331745584806e-05,
+         2.1814657375216485e-05,
+         1.9055356582005818e-05
+        ],
+        "cpu": [
+         1.884281666666728e-05,
+         2.1816626666672316e-05,
+         1.9052503333346258e-05
+        ]
+       },
+       "direct": {
+        "wall": [
+         6.557200103998184e-06,
+         5.470523610711098e-06,
+         5.437141905228297e-06
+        ],
+        "cpu": [
+         6.554616666676338e-06,
+         5.454709999999826e-06,
+         5.426793333332587e-06
+        ]
+       },
+       "direct_cont": {
+        "wall": [
+         5.0071906298398974e-06,
+         5.1133396724859874e-06,
+         5.057680731018384e-06
+        ],
+        "cpu": [
+         4.994563333333702e-06,
+         5.100146666663363e-06,
+         5.044853333326197e-06
+        ]
+       }
+      },
+      "stats": {
+       "us": {
+        "sampled": [
+         18.635143836339314,
+         20.741430732111134,
+         22.847717627882957,
+         26.677586138248444,
+         30.50745464861393
+        ],
+        "exit": [
+         18.851331745584805,
+         18.95334416379531,
+         19.055356582005818,
+         20.435006978611153,
+         21.814657375216484
+        ],
+        "direct": [
+         5.437141905228297,
+         5.453832757969697,
+         5.470523610711098,
+         6.013861857354641,
+         6.557200103998184
+        ],
+        "direct_cont": [
+         5.007190629839897,
+         5.032435680429141,
+         5.057680731018384,
+         5.085510201752186,
+         5.113339672485988
+        ]
+       },
+       "speedup": {
+        "exit": [
+         1.1990181096615273,
+         null,
+         null
+        ],
+        "direct": [
+         4.176513850182076,
+         null,
+         null
+        ],
+        "direct_cont": [
+         4.517429794996664,
+         null,
+         null
+        ]
+       },
+       "direct_over_exit": [
+        3.4832783729689205,
+        null,
+        null
+       ],
+       "blocks": 12,
+       "blocks_off_cpu": 0,
+       "decode_us": 1647.610031068325,
+       "fuzzy_share_of_tick": 0.01367751901879326,
+       "tick_saving": {
+        "exit": [
+         0.002270252599227413,
+         null,
+         null
+        ],
+        "direct": [
+         0.010402654021470914,
+         null,
+         null
+        ],
+        "direct_cont": [
+         0.010649797584374518,
+         null,
+         null
+        ]
+       }
+      }
+     }
+    },
+    {
+     "core_share": 0.5,
+     "eligible_share_timed_ticks": 0.06666666666666667,
+     "pyfuzzylite": {
+      "spec": {
+       "centres": {
+        "NB": -80.0,
+        "NS": -40.0,
+        "Z": 0.0,
+        "PS": 40.0,
+        "PB": 80.0
+       },
+       "half_width": 20.0,
+       "grid_step": 1.0,
+       "steps_per_half_width": 20,
+       "checks": {
+        "symmetric": true,
+        "congruent": true,
+        "inside_universe": true,
+        "disjoint": true,
+        "grid_aligned": true
+       },
+       "applies": true,
+       "implication": "Minimum",
+       "aggregation": "Maximum",
+       "grid": "midpoints",
+       "resolution": 200
+      },
+      "equivalence": {
+       "exit_vs_sampled": {
+        "max_abs": 1.4210854715202004e-14,
+        "finite_mismatch": 0
+       },
+       "direct_vs_sampled": {
+        "max_abs": 1.4210854715202004e-13,
+        "finite_mismatch": 0
+       },
+       "direct_cont_vs_sampled": {
+        "max_abs": 0.01868960750168469,
+        "finite_mismatch": 0
+       }
+      },
+      "equivalent": true,
+      "exit_share_as_shipped": 0.06666666666666667,
+      "active_terms": {
+       "1": 4,
+       "2": 50,
+       "3": 6
+      },
+      "times": {
+       "sampled": {
+        "wall": [
+         0.004447284573689103,
+         0.004361379519104957,
+         0.004180897477393349
+        ],
+        "cpu": [
+         0.004445516733333339,
+         0.004361134700000117,
+         0.004179326983333335
+        ]
+       },
+       "exit": {
+        "wall": [
+         0.004514569789171219,
+         0.004374866622189681,
+         0.0039959072911490996
+        ],
+        "cpu": [
+         0.004514317800000001,
+         0.004374517749999996,
+         0.003995689550000018
+        ]
+       },
+       "direct": {
+        "wall": [
+         9.478816452125708e-05,
+         7.844831173618635e-05,
+         7.8419487302502e-05
+        ],
+        "cpu": [
+         9.477404999991279e-05,
+         7.839116666659151e-05,
+         7.837925000006388e-05
+        ]
+       },
+       "direct_cont": {
+        "wall": [
+         8.05610635628303e-05,
+         7.758125041921934e-05,
+         8.58064896116654e-05
+        ],
+        "cpu": [
+         8.052715000002782e-05,
+         7.752938333342267e-05,
+         8.580338333340857e-05
+        ]
+       }
+      },
+      "stats": {
+       "us": {
+        "sampled": [
+         4180.897477393349,
+         4271.138498249153,
+         4361.379519104958,
+         4404.33204639703,
+         4447.284573689103
+        ],
+        "exit": [
+         3995.9072911490994,
+         4185.38695666939,
+         4374.866622189681,
+         4444.71820568045,
+         4514.569789171219
+        ],
+        "direct": [
+         78.419487302502,
+         78.43389951934417,
+         78.44831173618635,
+         86.61823812872171,
+         94.78816452125707
+        ],
+        "direct_cont": [
+         77.58125041921934,
+         79.07115699102481,
+         80.5610635628303,
+         83.18377658724785,
+         85.8064896116654
+        ]
+       },
+       "speedup": {
+        "exit": [
+         0.9969171395954529,
+         null,
+         null
+        ],
+        "direct": [
+         55.595581633060895,
+         null,
+         null
+        ],
+        "direct_cont": [
+         54.137561325806956,
+         null,
+         null
+        ]
+       },
+       "direct_over_exit": [
+        55.76750506629014,
+        null,
+        null
+       ],
+       "blocks": 12,
+       "blocks_off_cpu": 0,
+       "decode_us": 1647.610031068325,
+       "fuzzy_share_of_tick": 0.7258091369087483,
+       "tick_saving": {
+        "exit": [
+         -0.002244487691667647,
+         null,
+         null
+        ],
+        "direct": [
+         0.7127539782866261,
+         null,
+         null
+        ],
+        "direct_cont": [
+         0.7124023797676068,
+         null,
+         null
+        ]
+       }
+      }
+     },
+     "lean": {
+      "spec": {
+       "centres": {
+        "NB": -80.0,
+        "NS": -40.0,
+        "Z": 0.0,
+        "PS": 40.0,
+        "PB": 80.0
+       },
+       "half_width": 20.0,
+       "grid_step": 1.0,
+       "steps_per_half_width": 20,
+       "checks": {
+        "symmetric": true,
+        "congruent": true,
+        "inside_universe": true,
+        "disjoint": true,
+        "grid_aligned": true
+       },
+       "applies": true,
+       "implication": "Minimum",
+       "aggregation": "Maximum",
+       "grid": "nodes",
+       "nodes": 201
+      },
+      "equivalence": {
+       "exit_vs_sampled": {
+        "max_abs": 0.0,
+        "finite_mismatch": 0
+       },
+       "direct_vs_sampled": {
+        "max_abs": 2.842170943040401e-14,
+        "finite_mismatch": 0
+       },
+       "direct_cont_vs_sampled": {
+        "max_abs": 0.025530836086993247,
+        "finite_mismatch": 0
+       },
+       "direct_cont_vs_continuous": {
+        "max_abs": 1.4210854715202004e-14,
+        "finite_mismatch": 0
+       },
+       "sampled_vs_continuous": {
+        "max_abs": 0.025530836086993247,
+        "finite_mismatch": 0
+       }
+      },
+      "equivalent": true,
+      "active_terms": {
+       "1": 4,
+       "2": 50,
+       "3": 6
+      },
+      "times": {
+       "sampled": {
+        "wall": [
+         1.8227302158872288e-05,
+         1.8565207719802858e-05,
+         1.816081814467907e-05
+        ],
+        "cpu": [
+         1.82269733333366e-05,
+         1.8562236666686733e-05,
+         1.8162439999992824e-05
+        ]
+       },
+       "exit": {
+        "wall": [
+         2.193641538421313e-05,
+         1.8688396861155827e-05,
+         1.746088887254397e-05
+        ],
+        "cpu": [
+         2.1931256666647412e-05,
+         1.868474000000712e-05,
+         1.745934666665505e-05
+        ]
+       },
+       "direct": {
+        "wall": [
+         6.039018432299296e-06,
+         5.253382648030917e-06,
+         5.303857227166494e-06
+        ],
+        "cpu": [
+         6.032506666665919e-06,
+         5.240346666658032e-06,
+         5.2924900000069405e-06
+        ]
+       },
+       "direct_cont": {
+        "wall": [
+         5.25547501941522e-06,
+         4.909650112191836e-06,
+         4.889536648988724e-06
+        ],
+        "cpu": [
+         5.243053333335487e-06,
+         4.896696666657855e-06,
+         4.877103333337611e-06
+        ]
+       }
+      },
+      "stats": {
+       "us": {
+        "sampled": [
+         18.16081814467907,
+         18.19406015177568,
+         18.227302158872288,
+         18.396254939337574,
+         18.565207719802856
+        ],
+        "exit": [
+         17.460888872543972,
+         18.0746428668499,
+         18.688396861155827,
+         20.31240612268448,
+         21.936415384213127
+        ],
+        "direct": [
+         5.253382648030917,
+         5.278619937598705,
+         5.303857227166493,
+         5.671437829732895,
+         6.0390184322992955
+        ],
+        "direct_cont": [
+         4.889536648988724,
+         4.8995933805902805,
+         4.909650112191836,
+         5.082562565803529,
+         5.25547501941522
+        ]
+       },
+       "speedup": {
+        "exit": [
+         0.9753272201083265,
+         null,
+         null
+        ],
+        "direct": [
+         3.4366125214516665,
+         null,
+         null
+        ],
+        "direct_cont": [
+         3.7125460556974383,
+         null,
+         null
+        ]
+       },
+       "direct_over_exit": [
+        3.5235482519087005,
+        null,
+        null
+       ],
+       "blocks": 12,
+       "blocks_off_cpu": 0,
+       "decode_us": 1647.610031068325,
+       "fuzzy_share_of_tick": 0.010941825948612195,
+       "tick_saving": {
+        "exit": [
+         -0.00027679455435799887,
+         null,
+         null
+        ],
+        "direct": [
+         0.007757927304144055,
+         null,
+         null
+        ],
+        "direct_cont": [
+         0.0079945693262141,
+         null,
+         null
+        ]
+       }
+      }
+     }
+    },
+    {
+     "core_share": 0.75,
+     "eligible_share_timed_ticks": 0.5166666666666667,
+     "pyfuzzylite": {
+      "spec": {
+       "centres": {
+        "NB": -80.0,
+        "NS": -40.0,
+        "Z": 0.0,
+        "PS": 40.0,
+        "PB": 80.0
+       },
+       "half_width": 20.0,
+       "grid_step": 1.0,
+       "steps_per_half_width": 20,
+       "checks": {
+        "symmetric": true,
+        "congruent": true,
+        "inside_universe": true,
+        "disjoint": true,
+        "grid_aligned": true
+       },
+       "applies": true,
+       "implication": "Minimum",
+       "aggregation": "Maximum",
+       "grid": "midpoints",
+       "resolution": 200
+      },
+      "equivalence": {
+       "exit_vs_sampled": {
+        "max_abs": 1.4210854715202004e-14,
+        "finite_mismatch": 0
+       },
+       "direct_vs_sampled": {
+        "max_abs": 5.3290705182007514e-14,
+        "finite_mismatch": 0
+       },
+       "direct_cont_vs_sampled": {
+        "max_abs": 0.021510663035648747,
+        "finite_mismatch": 0
+       }
+      },
+      "equivalent": true,
+      "exit_share_as_shipped": 0.5166666666666667,
+      "active_terms": {
+       "1": 31,
+       "2": 27,
+       "3": 2
+      },
+      "times": {
+       "sampled": {
+        "wall": [
+         0.0031662499066442253,
+         0.0031386406471331915,
+         0.00318341717744867
+        ],
+        "cpu": [
+         0.0031659714833332706,
+         0.003138421183333288,
+         0.0031830016000000683
+        ]
+       },
+       "exit": {
+        "wall": [
+         0.001985798589885235,
+         0.0020367559355994064,
+         0.0019770035209755103
+        ],
+        "cpu": [
+         0.0019857940666666942,
+         0.002036305300000052,
+         0.001976972583333255
+        ]
+       },
+       "direct": {
+        "wall": [
+         9.02754565080007e-05,
+         7.630015412966411e-05,
+         7.73514931400617e-05
+        ],
+        "cpu": [
+         9.025321666662478e-05,
+         7.62504333332951e-05,
+         7.731886666668686e-05
+        ]
+       },
+       "direct_cont": {
+        "wall": [
+         0.00011816339877744516,
+         7.994095794856548e-05,
+         7.603034997979799e-05
+        ],
+        "cpu": [
+         0.00011818483333326431,
+         7.994086666656131e-05,
+         7.609930000000986e-05
+        ]
+       }
+      },
+      "stats": {
+       "us": {
+        "sampled": [
+         3138.6406471331916,
+         3152.4452768887086,
+         3166.249906644225,
+         3174.8335420464477,
+         3183.41717744867
+        ],
+        "exit": [
+         1977.0035209755104,
+         1981.4010554303727,
+         1985.7985898852348,
+         2011.2772627423205,
+         2036.7559355994065
+        ],
+        "direct": [
+         76.30015412966411,
+         76.8258236348629,
+         77.3514931400617,
+         83.8134748240312,
+         90.2754565080007
+        ],
+        "direct_cont": [
+         76.03034997979799,
+         77.98565396418174,
+         79.94095794856548,
+         99.05217836300532,
+         118.16339877744517
+        ]
+       },
+       "speedup": {
+        "exit": [
+         1.5944466487042939,
+         null,
+         null
+        ],
+        "direct": [
+         40.93327456408684,
+         null,
+         null
+        ],
+        "direct_cont": [
+         39.60735507674815,
+         null,
+         null
+        ]
+       },
+       "direct_over_exit": [
+        25.672401517699402,
+        null,
+        null
+       ],
+       "blocks": 12,
+       "blocks_off_cpu": 0,
+       "decode_us": 1647.610031068325,
+       "fuzzy_share_of_tick": 0.6577361924968602,
+       "tick_saving": {
+        "exit": [
+         0.2452192901399448,
+         null,
+         null
+        ],
+        "direct": [
+         0.6416676956687581,
+         null,
+         null
+        ],
+        "direct_cont": [
+         0.6411297770666364,
+         null,
+         null
+        ]
+       }
+      }
+     },
+     "lean": {
+      "spec": {
+       "centres": {
+        "NB": -80.0,
+        "NS": -40.0,
+        "Z": 0.0,
+        "PS": 40.0,
+        "PB": 80.0
+       },
+       "half_width": 20.0,
+       "grid_step": 1.0,
+       "steps_per_half_width": 20,
+       "checks": {
+        "symmetric": true,
+        "congruent": true,
+        "inside_universe": true,
+        "disjoint": true,
+        "grid_aligned": true
+       },
+       "applies": true,
+       "implication": "Minimum",
+       "aggregation": "Maximum",
+       "grid": "nodes",
+       "nodes": 201
+      },
+      "equivalence": {
+       "exit_vs_sampled": {
+        "max_abs": 0.0,
+        "finite_mismatch": 0
+       },
+       "direct_vs_sampled": {
+        "max_abs": 2.842170943040401e-14,
+        "finite_mismatch": 0
+       },
+       "direct_cont_vs_sampled": {
+        "max_abs": 0.021623470251746824,
+        "finite_mismatch": 0
+       },
+       "direct_cont_vs_continuous": {
+        "max_abs": 1.4210854715202004e-14,
+        "finite_mismatch": 0
+       },
+       "sampled_vs_continuous": {
+        "max_abs": 0.021623470251746824,
+        "finite_mismatch": 0
+       }
+      },
+      "equivalent": true,
+      "active_terms": {
+       "1": 31,
+       "2": 27,
+       "3": 2
+      },
+      "times": {
+       "sampled": {
+        "wall": [
+         1.5098337704936664e-05,
+         1.581534743309021e-05,
+         1.6252081841230393e-05
+        ],
+        "cpu": [
+         1.5092953333327349e-05,
+         1.5812859999992193e-05,
+         1.6249376666669e-05
+        ]
+       },
+       "exit": {
+        "wall": [
+         1.1634513114889463e-05,
+         1.1901290466388067e-05,
+         1.1706510558724404e-05
+        ],
+        "cpu": [
+         1.1625446666675052e-05,
+         1.189666999998451e-05,
+         1.169795666667047e-05
+        ]
+       },
+       "direct": {
+        "wall": [
+         4.977071657776833e-06,
+         5.060673380891482e-06,
+         6.478366752465566e-06
+        ],
+        "cpu": [
+         4.965310000007624e-06,
+         5.051036666685604e-06,
+         6.474656666668466e-06
+        ]
+       },
+       "direct_cont": {
+        "wall": [
+         5.441484972834587e-06,
+         4.809607441226641e-06,
+         4.581868027647336e-06
+        ],
+        "cpu": [
+         5.4356233333171155e-06,
+         4.803323333343694e-06,
+         4.56954999999463e-06
+        ]
+       }
+      },
+      "stats": {
+       "us": {
+        "sampled": [
+         15.098337704936664,
+         15.456842569013435,
+         15.815347433090208,
+         16.0337146371603,
+         16.252081841230392
+        ],
+        "exit": [
+         11.634513114889463,
+         11.670511836806932,
+         11.706510558724403,
+         11.803900512556236,
+         11.901290466388067
+        ],
+        "direct": [
+         4.977071657776833,
+         5.018872519334157,
+         5.060673380891482,
+         5.769520066678524,
+         6.478366752465566
+        ],
+        "direct_cont": [
+         4.581868027647336,
+         4.695737734436989,
+         4.809607441226642,
+         5.125546207030614,
+         5.441484972834587
+        ]
+       },
+       "speedup": {
+        "exit": [
+         1.3509873291237626,
+         null,
+         null
+        ],
+        "direct": [
+         3.1251468416845736,
+         null,
+         null
+        ],
+        "direct_cont": [
+         3.28828238611022,
+         null,
+         null
+        ]
+       },
+       "direct_over_exit": [
+        2.313231793011348,
+        null,
+        null
+       ],
+       "blocks": 12,
+       "blocks_off_cpu": 0,
+       "decode_us": 1647.610031068325,
+       "fuzzy_share_of_tick": 0.009507698774764576,
+       "tick_saving": {
+        "exit": [
+         0.002470105919670089,
+         null,
+         null
+        ],
+        "direct": [
+         0.006465378123476535,
+         null,
+         null
+        ],
+        "direct_cont": [
+         0.006616311217866995,
+         null,
+         null
+        ]
+       }
+      }
+     }
+    }
+   ],
+   "decode": {
+    "wall": [
+     0.001647610031068325,
+     0.0021320109876493613,
+     0.0016106923421223959
+    ],
+    "cpu": [
+     0.001647343783333355,
+     0.0021317204000000107,
+     0.0016107118000000752
+    ]
+   },
+   "machine_by_repeat": [
+    {
+     "seconds": 4.746,
+     "own_cpu_share_of_wall": 0.9999,
+     "loadavg_start": [
+      0.42,
+      0.21,
+      0.3
+     ],
+     "loadavg_end": [
+      0.47,
+      0.23,
+      0.3
+     ],
+     "cpus": {
+      "cpu": {
+       "busy": 0.5011,
+       "steal": 0.0295
+      },
+      "cpu0": {
+       "busy": 0.0042,
+       "steal": 0.0021
+      },
+      "cpu1": {
+       "busy": 1.0,
+       "steal": 0.0589
+      }
+     },
+     "other_processes_cpu_seconds": 3.39,
+     "busiest_other_processes": [
+      {
+       "name": "process-09",
+       "cpu_seconds": 2.08
+      },
+      {
+       "name": "process-07",
+       "cpu_seconds": 0.79
+      },
+      {
+       "name": "process-05",
+       "cpu_seconds": 0.5
+      },
+      {
+       "name": "process-47",
+       "cpu_seconds": 0.01
+      },
+      {
+       "name": "process-01",
+       "cpu_seconds": 0.01
+      }
+     ]
+    },
+    {
+     "seconds": 4.609,
+     "own_cpu_share_of_wall": 0.9999,
+     "loadavg_start": [
+      0.47,
+      0.23,
+      0.3
+     ],
+     "loadavg_end": [
+      0.51,
+      0.24,
+      0.31
+     ],
+     "cpus": {
+      "cpu": {
+       "busy": 0.5027,
+       "steal": 0.0206
+      },
+      "cpu0": {
+       "busy": 0.0043,
+       "steal": 0.0
+      },
+      "cpu1": {
+       "busy": 1.0,
+       "steal": 0.0412
+      }
+     },
+     "other_processes_cpu_seconds": 3.4,
+     "busiest_other_processes": [
+      {
+       "name": "process-08",
+       "cpu_seconds": 2.08
+      },
+      {
+       "name": "process-06",
+       "cpu_seconds": 0.79
+      },
+      {
+       "name": "process-03",
+       "cpu_seconds": 0.5
+      },
+      {
+       "name": "process-01",
+       "cpu_seconds": 0.03
+      }
+     ]
+    },
+    {
+     "seconds": 4.473,
+     "own_cpu_share_of_wall": 0.9998,
+     "loadavg_start": [
+      0.51,
+      0.24,
+      0.31
+     ],
+     "loadavg_end": [
+      0.55,
+      0.25,
+      0.31
+     ],
+     "cpus": {
+      "cpu": {
+       "busy": 0.5,
+       "steal": 0.0134
+      },
+      "cpu0": {
+       "busy": 0.0022,
+       "steal": 0.0022
+      },
+      "cpu1": {
+       "busy": 1.0,
+       "steal": 0.0268
+      }
+     },
+     "other_processes_cpu_seconds": 0,
+     "busiest_other_processes": []
+    }
+   ],
+   "orders": [
+    [
+     [
+      0.0,
+      "pyfuzzylite",
+      [
+       "sampled",
+       "direct",
+       "exit",
+       "direct_cont"
+      ]
+     ],
+     [
+      0.0,
+      "lean",
+      [
+       "direct",
+       "direct_cont",
+       "sampled",
+       "exit"
+      ]
+     ],
+     [
+      0.25,
+      "pyfuzzylite",
+      [
+       "exit",
+       "direct",
+       "direct_cont",
+       "sampled"
+      ]
+     ],
+     [
+      0.25,
+      "lean",
+      [
+       "sampled",
+       "exit",
+       "direct_cont",
+       "direct"
+      ]
+     ],
+     [
+      0.5,
+      "pyfuzzylite",
+      [
+       "direct_cont",
+       "sampled",
+       "exit",
+       "direct"
+      ]
+     ],
+     [
+      0.5,
+      "lean",
+      [
+       "direct_cont",
+       "exit",
+       "sampled",
+       "direct"
+      ]
+     ],
+     [
+      0.75,
+      "pyfuzzylite",
+      [
+       "direct_cont",
+       "direct",
+       "sampled",
+       "exit"
+      ]
+     ],
+     [
+      0.75,
+      "lean",
+      [
+       "exit",
+       "direct_cont",
+       "direct",
+       "sampled"
+      ]
+     ]
+    ],
+    [
+     [
+      0.0,
+      "pyfuzzylite",
+      [
+       "direct",
+       "direct_cont",
+       "sampled",
+       "exit"
+      ]
+     ],
+     [
+      0.75,
+      "lean",
+      [
+       "sampled",
+       "direct_cont",
+       "exit",
+       "direct"
+      ]
+     ],
+     [
+      0.75,
+      "pyfuzzylite",
+      [
+       "exit",
+       "direct_cont",
+       "direct",
+       "sampled"
+      ]
+     ],
+     [
+      0.5,
+      "lean",
+      [
+       "direct_cont",
+       "direct",
+       "sampled",
+       "exit"
+      ]
+     ],
+     [
+      0.5,
+      "pyfuzzylite",
+      [
+       "direct_cont",
+       "exit",
+       "sampled",
+       "direct"
+      ]
+     ],
+     [
+      0.25,
+      "lean",
+      [
+       "direct_cont",
+       "sampled",
+       "exit",
+       "direct"
+      ]
+     ],
+     [
+      0.25,
+      "pyfuzzylite",
+      [
+       "sampled",
+       "exit",
+       "direct_cont",
+       "direct"
+      ]
+     ],
+     [
+      0.0,
+      "lean",
+      [
+       "exit",
+       "direct",
+       "direct_cont",
+       "sampled"
+      ]
+     ]
+    ],
+    [
+     [
+      0.25,
+      "pyfuzzylite",
+      [
+       "direct_cont",
+       "sampled",
+       "exit",
+       "direct"
+      ]
+     ],
+     [
+      0.25,
+      "lean",
+      [
+       "direct_cont",
+       "exit",
+       "sampled",
+       "direct"
+      ]
+     ],
+     [
+      0.5,
+      "pyfuzzylite",
+      [
+       "direct_cont",
+       "direct",
+       "sampled",
+       "exit"
+      ]
+     ],
+     [
+      0.5,
+      "lean",
+      [
+       "exit",
+       "direct_cont",
+       "direct",
+       "sampled"
+      ]
+     ],
+     [
+      0.75,
+      "pyfuzzylite",
+      [
+       "sampled",
+       "direct_cont",
+       "exit",
+       "direct"
+      ]
+     ],
+     [
+      0.75,
+      "lean",
+      [
+       "direct",
+       "exit",
+       "sampled",
+       "direct_cont"
+      ]
+     ],
+     [
+      0.0,
+      "pyfuzzylite",
+      [
+       "exit",
+       "direct",
+       "direct_cont",
+       "sampled"
+      ]
+     ],
+     [
+      0.0,
+      "lean",
+      [
+       "sampled",
+       "exit",
+       "direct_cont",
+       "direct"
+      ]
+     ]
+    ]
+   ]
+  }
+ ],
+ "finished": "2026-11-19 20:42:59 +0000"
+}

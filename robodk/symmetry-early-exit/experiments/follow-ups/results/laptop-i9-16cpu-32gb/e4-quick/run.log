@@ -1,0 +1,5 @@
+[00:18:39] E4 QUICK on laptop-i9-16cpu-32gb
+[00:19:20] step 0, data set 2b subject 1: largest difference to w3_bci.py 0.0e+00
+[00:20:00] 2a A01: accuracy 0.524822695035461, 23257 ticks, eligible 0.0% 0.0% 66.4% 66.4% 99.4% 99.4% 100.0% 100.0%
+[00:20:06] PhysioNet S001: accuracy 0.6666666666666666, 1220 ticks, eligible 0.0% 0.0% 9.8% 9.8% 31.6% 31.6% 60.2% 60.2%
+[00:20:06] finished; read <ROOT>/server-run/results/mac/e4-quick-20261120-0018/e4_summary.md

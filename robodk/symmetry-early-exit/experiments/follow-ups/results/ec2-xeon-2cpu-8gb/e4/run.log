@@ -1,0 +1,17 @@
+[04:07:39] E4 on ec2-xeon-2cpu-8gb
+[04:07:50] step 0, data set 2b subject 1: largest difference to w3_bci.py 0.0e+00
+[04:07:59] step 0, data set 2b subject 4: largest difference to w3_bci.py 0.0e+00
+[04:08:12] 2a A01: accuracy 0.524822695035461, 23257 ticks, eligible 0.0% 0.0% 66.4% 66.4% 99.4% 99.4% 100.0% 100.0%
+[04:08:26] 2a A02: accuracy 0.5, 23256 ticks, eligible 0.0% 0.0% 43.1% 43.1% 83.6% 83.6% 98.6% 98.6%
+[04:08:43] 2a A03: accuracy 0.8686131386861314, 23257 ticks, eligible 2.4% 0.0% 9.6% 5.2% 28.0% 20.3% 58.3% 44.3%
+[04:08:56] 2a A04: accuracy 0.49137931034482757, 23256 ticks, eligible 0.0% 0.0% 99.9% 99.9% 100.0% 100.0% 100.0% 100.0%
+[04:09:10] 2a A05: accuracy 0.4740740740740741, 23256 ticks, eligible 0.0% 0.0% 40.1% 40.1% 98.5% 98.5% 100.0% 100.0%
+[04:09:26] 2a A06: accuracy 0.5925925925925926, 23256 ticks, eligible 0.0% 0.0% 10.0% 10.0% 33.3% 33.3% 64.1% 64.0%
+[04:09:41] 2a A07: accuracy 0.5785714285714286, 23256 ticks, eligible 0.0% 0.0% 19.6% 19.6% 77.2% 77.2% 98.7% 98.7%
+[04:09:56] 2a A08: accuracy 0.6791044776119403, 23256 ticks, eligible 0.0% 0.0% 20.1% 20.1% 58.5% 58.5% 87.4% 87.4%
+[04:10:12] 2a A09: accuracy 0.823076923076923, 23256 ticks, eligible 0.1% 0.0% 12.5% 12.0% 39.7% 38.1% 68.6% 64.9%
+[04:10:26] PhysioNet S001: accuracy 0.6666666666666666, 1220 ticks, eligible 0.0% 0.0% 9.8% 9.8% 31.6% 31.6% 60.2% 60.2%
+[04:10:40] PhysioNet S002: accuracy 0.6666666666666666, 1200 ticks, eligible 0.0% 0.0% 10.9% 10.9% 34.0% 34.0% 64.4% 64.4%
+[04:10:51] PhysioNet S003: accuracy 0.6666666666666666, 1220 ticks, eligible 0.0% 0.0% 76.4% 76.4% 100.0% 100.0% 100.0% 100.0%
+[04:10:51] finished; read out/e4-20261120-0407/e4_summary.md
+e4 full: required checks passed

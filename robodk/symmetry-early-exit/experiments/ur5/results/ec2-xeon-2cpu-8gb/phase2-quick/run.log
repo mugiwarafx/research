@@ -1,0 +1,8 @@
+[02:44:00] brute-force checks passed = True, random vectors passed = True
+[02:44:00] Phase 2 QUICK on ec2-xeon-2cpu-8gb, pinned to [1]; waiting for a quiet machine
+[02:44:05] quiet check: {'limit': 0.05, 'window_s': 5.0, 'readings': [0.006], 'quiet': True}
+[02:44:11] J1: outputs compared on 60 rows; failed cells: none
+[02:44:17] J1: repeat 1 of 3
+[02:44:22] J1: repeat 2 of 3
+[02:44:29] J1: repeat 3 of 3
+[02:44:29] finished; read out/ur5-phase2-quick-1/phase2_summary.md

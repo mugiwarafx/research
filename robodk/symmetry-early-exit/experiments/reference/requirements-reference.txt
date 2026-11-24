@@ -1,0 +1,10 @@
+hypothesis==6.170.15
+mne==1.13.2
+networkx==3.7
+numpy==2.3.5
+packaging==26.3
+pyfuzzylite==7.1.1
+pytest==9.2.0
+scikit-fuzzy==0.5.0
+scikit-learn==1.9.1
+scipy==1.18.1

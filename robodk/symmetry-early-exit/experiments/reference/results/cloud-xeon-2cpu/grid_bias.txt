@@ -1,0 +1,13 @@
+grid           n  axis position   max |sampled - axis|  as % of range   exact hits
+nodes        101        on grid              0.000e+00       0.00000%    400/400
+nodes        101       off grid              3.500e-01       0.35000%    329/1800
+nodes        201        on grid              0.000e+00       0.00000%    400/400
+nodes        201       off grid              1.250e-01       0.12500%    675/1800
+nodes       1001        on grid              0.000e+00       0.00000%    400/400
+nodes       1001       off grid              4.960e-03       0.00496%    684/1800
+midpoints    100        on grid              0.000e+00       0.00000%    400/400
+midpoints    100       off grid              3.500e-01       0.35000%    329/1800
+midpoints    200        on grid              0.000e+00       0.00000%    400/400
+midpoints    200       off grid              1.250e-01       0.12500%    675/1800
+midpoints   1000        on grid              0.000e+00       0.00000%    400/400
+midpoints   1000       off grid              4.960e-03       0.00496%    684/1800

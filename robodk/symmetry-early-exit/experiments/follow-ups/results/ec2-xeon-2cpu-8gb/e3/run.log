@@ -1,0 +1,17 @@
+[03:58:23] E3 on ec2-xeon-2cpu-8gb, pinned to [1]
+[03:58:28] subject 1: 33218 evaluation ticks
+[03:58:33] subject 2: 29011 evaluation ticks
+[03:58:37] subject 3: 32711 evaluation ticks
+[03:58:42] subject 4: 32933 evaluation ticks
+[03:58:46] subject 5: 32969 evaluation ticks
+[03:58:51] subject 6: 32831 evaluation ticks
+[03:58:56] subject 7: 32842 evaluation ticks
+[03:59:01] subject 8: 33168 evaluation ticks
+[03:59:06] subject 9: 32609 evaluation ticks
+[04:00:24] core share 0.00: 25 rule bases; multi-term exit share up to 0.000% of uniform inputs; checks passed in 25 of 25
+[04:01:51] core share 0.25: 25 rule bases; multi-term exit share up to 0.056% of uniform inputs; checks passed in 25 of 25
+[04:03:10] core share 0.50: 25 rule bases; multi-term exit share up to 0.209% of uniform inputs; checks passed in 25 of 25
+[04:04:25] core share 0.75: 25 rule bases; multi-term exit share up to 1.114% of uniform inputs; checks passed in 25 of 25
+[04:04:25] timed cell: rule (2, 2), core share 0.75; waiting for a quiet machine
+[04:06:14] finished; read out/e3-20261120-0358/e3_summary.md
+e3 full: required checks passed

@@ -1,0 +1,16 @@
+[00:35:20] E3 on laptop-i9-16cpu-32gb, pinned to not pinned
+[00:35:39] subject 1: 33218 evaluation ticks
+[00:35:57] subject 2: 29011 evaluation ticks
+[00:36:13] subject 3: 32711 evaluation ticks
+[00:36:23] subject 4: 32933 evaluation ticks
+[00:36:30] subject 5: 32969 evaluation ticks
+[00:36:38] subject 6: 32831 evaluation ticks
+[00:36:48] subject 7: 32842 evaluation ticks
+[00:36:57] subject 8: 33168 evaluation ticks
+[00:37:08] subject 9: 32609 evaluation ticks
+[00:39:21] core share 0.00: 25 rule bases; multi-term exit share up to 0.000% of uniform inputs; checks passed in 25 of 25
+[00:41:59] core share 0.25: 25 rule bases; multi-term exit share up to 0.056% of uniform inputs; checks passed in 25 of 25
+[00:45:12] core share 0.50: 25 rule bases; multi-term exit share up to 0.209% of uniform inputs; checks passed in 25 of 25
+[00:48:46] core share 0.75: 25 rule bases; multi-term exit share up to 1.114% of uniform inputs; checks passed in 25 of 25
+[00:48:47] timed cell: rule (2, 2), core share 0.75; waiting for a quiet machine
+[00:54:25] finished; read <ROOT>/server-run/results/mac/e3-20261120-0018/e3_summary.md

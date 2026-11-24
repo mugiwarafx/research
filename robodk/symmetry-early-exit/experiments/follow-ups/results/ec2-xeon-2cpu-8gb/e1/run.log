@@ -1,0 +1,23 @@
+[20:43:28] E1 on ec2-xeon-2cpu-8gb, pinned to [1]; waiting for a quiet machine
+[20:43:33] quiet check: {'limit': 0.05, 'window_s': 5.0, 'readings': [0.002], 'quiet': True}
+[20:43:36] tank2: outputs compared on 1000 inputs, equivalent = True, exits 65.0%
+[20:45:14] tank2: timed, sampled 2666.0 us, exit 1244.6 us, direct 15.5 us
+[20:45:30] subject 1: 300 ticks from session 04E, outputs compared, all cells equivalent = True
+[20:51:09] subject 1: timed; core 0.75 pyfuzzylite tick saving exit 31.0% [30.4, 31.7], direct 62.0% [61.6, 62.9]
+[20:51:23] subject 2: 300 ticks from session 04E, outputs compared, all cells equivalent = True
+[20:56:53] subject 2: timed; core 0.75 pyfuzzylite tick saving exit 31.1% [30.4, 32.2], direct 62.0% [61.4, 62.7]
+[20:57:04] subject 3: 300 ticks from session 04E, outputs compared, all cells equivalent = True
+[21:01:08] subject 3: timed; core 0.75 pyfuzzylite tick saving exit 54.8% [53.0, 56.4], direct 54.7% [53.0, 56.4]
+[21:01:22] subject 4: 300 ticks from session 04E, outputs compared, all cells equivalent = True
+[21:07:14] subject 4: timed; core 0.75 pyfuzzylite tick saving exit 37.5% [35.0, 38.9], direct 63.6% [61.4, 64.9]
+[21:07:30] subject 5: 300 ticks from session 04E, outputs compared, all cells equivalent = True
+[21:13:29] subject 5: timed; core 0.75 pyfuzzylite tick saving exit 25.3% [23.3, 27.2], direct 64.2% [61.9, 65.5]
+[21:13:44] subject 6: 300 ticks from session 04E, outputs compared, all cells equivalent = True
+[21:19:29] subject 6: timed; core 0.75 pyfuzzylite tick saving exit 26.4% [25.4, 26.9], direct 64.3% [63.2, 64.9]
+[21:19:44] subject 7: 300 ticks from session 04E, outputs compared, all cells equivalent = True
+[21:25:39] subject 7: timed; core 0.75 pyfuzzylite tick saving exit 29.5% [26.6, 31.6], direct 61.5% [60.2, 62.7]
+[21:25:55] subject 8: 300 ticks from session 04E, outputs compared, all cells equivalent = True
+[21:31:32] subject 8: timed; core 0.75 pyfuzzylite tick saving exit 27.5% [26.2, 28.0], direct 63.5% [62.9, 64.1]
+[21:31:47] subject 9: 300 ticks from session 04E, outputs compared, all cells equivalent = True
+[21:37:41] subject 9: timed; core 0.75 pyfuzzylite tick saving exit 27.2% [26.5, 28.8], direct 62.5% [61.8, 63.6]
+[21:37:41] finished; read out/e1-20261119-2043/e1_summary.md

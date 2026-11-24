@@ -1,0 +1,29 @@
+### gcc -O2
+ns per defuzzification           1 active term (eligible)             2 active terms             3 active terms
+sampled-eval n=101                                  243.0                      456.0                      587.7
+sampled-table n=101                                 160.9                      239.4                      304.1
+sampled-table n=1001                               1277.0                     1843.3                     2325.1
+exact (closed form)                                  37.5                      127.8                      240.2
+check only                                           11.8                        9.8                        9.2
+check + sampled-table n=101                          11.4                      231.7                      324.5
+check + exact                                        12.6                      135.3                      252.6
+
+2-input, 25-rule inference, uniform inputs, sampled-table n=101 (synthetic rule base)
+  fuzzify + rules only            73.1 ns
+  full inference                 340.6 ns   (defuzzification share 79%)
+  full inference + early exit    326.7 ns   (eligible inputs 12.4%, predicted by cost model 307.4 ns)
+
+### gcc -O3 -march=native
+ns per defuzzification           1 active term (eligible)             2 active terms             3 active terms
+sampled-eval n=101                                  201.9                      296.5                      362.3
+sampled-table n=101                                  99.1                      111.0                      125.5
+sampled-table n=1001                                914.0                     1147.5                     1322.6
+exact (closed form)                                  31.4                      103.4                      193.5
+check only                                            7.4                        6.2                        6.3
+check + sampled-table n=101                           7.9                      117.9                      127.6
+check + exact                                         6.9                      110.5                      201.7
+
+2-input, 25-rule inference, uniform inputs, sampled-table n=101 (synthetic rule base)
+  fuzzify + rules only            36.4 ns
+  full inference                 160.6 ns   (defuzzification share 77%)
+  full inference + early exit    151.5 ns   (eligible inputs 12.4%, predicted by cost model 145.2 ns)

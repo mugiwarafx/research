@@ -1,0 +1,3 @@
+points   101: compute   4547.4 us, defuzz share 10.7%, with exit   4472.6 us (1.02x), exits 29.3% of defuzz calls, max deviation 1.1e-16 of range
+points   201: compute   4743.6 us, defuzz share 13.8%, with exit   4587.3 us (1.03x), exits 29.3% of defuzz calls, max deviation 1.4e-16 of range
+points  1001: compute   5972.9 us, defuzz share 32.5%, with exit   5447.9 us (1.10x), exits 29.3% of defuzz calls, max deviation 5.8e-16 of range

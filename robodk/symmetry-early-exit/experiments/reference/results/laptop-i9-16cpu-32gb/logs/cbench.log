@@ -1,0 +1,19 @@
+1200 rows; certificate disagreements: 0
+  max |diff| sampled              5.684e-14
+  max |diff| table                5.684e-14
+  max |diff| exact_vs_py          4.263e-14
+  max |diff| exact_vs_rational    2.842e-14
+  max |diff| shortcut_vs_exact    0.000e+00
+ns per defuzzification           1 active term (eligible)             2 active terms             3 active terms
+sampled-eval n=101                                  190.5                      277.2                      386.8
+sampled-table n=101                                 141.9                      150.7                      174.4
+sampled-table n=1001                               1312.8                     1603.8                     1771.8
+exact (closed form)                                  40.9                      122.8                      226.1
+check only                                            9.7                        8.7                        8.5
+check + sampled-table n=101                           8.5                      157.2                      173.9
+check + exact                                         9.0                      123.5                      226.2
+
+2-input, 25-rule inference, uniform inputs, sampled-table n=101 (synthetic rule base)
+  fuzzify + rules only            39.5 ns
+  full inference                 207.5 ns   (defuzzification share 81%)
+  full inference + early exit    200.3 ns   (eligible inputs 12.4%, predicted by cost model 186.7 ns)

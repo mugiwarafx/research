@@ -1,0 +1,38 @@
+18:55:49 HalfSpeed_payload1.6lb_1: 7906 rows, delimiter ',', 0 header line(s), 0 dropped, positions in deg
+18:55:50 HalfSpeed_payload1.6lb_2: 7441 rows, delimiter ',', 0 header line(s), 0 dropped, positions in deg
+18:55:52 HalfSpeed_payload1.6lb_3: 10440 rows, delimiter ',', 0 header line(s), 0 dropped, positions in deg
+18:55:54 FullSpeed_payload1.6lb_1: 8663 rows, delimiter ',', 0 header line(s), 0 dropped, positions in deg
+18:55:56 FullSpeed_payload1.6lb_2: 6793 rows, delimiter ',', 0 header line(s), 0 dropped, positions in deg
+18:55:57 FullSpeed_payload1.6lb_3: 6980 rows, delimiter ',', 0 header line(s), 0 dropped, positions in deg
+18:55:59 HalfSpeed_payload4.5lb_1: 10186 rows, delimiter ',', 0 header line(s), 0 dropped, positions in deg
+18:56:01 HalfSpeed_payload4.5lb_2: 9893 rows, delimiter ',', 0 header line(s), 0 dropped, positions in deg
+18:56:03 HalfSpeed_payload4.5lb_3: 9884 rows, delimiter ',', 0 header line(s), 0 dropped, positions in deg
+18:56:04 FullSpeed_payload4.5lb_1: 6933 rows, delimiter ',', 0 header line(s), 0 dropped, positions in deg
+18:56:05 FullSpeed_payload4.5lb_2: 6487 rows, delimiter ',', 0 header line(s), 0 dropped, positions in deg
+18:56:07 FullSpeed_payload4.5lb_3: 8354 rows, delimiter ',', 0 header line(s), 0 dropped, positions in deg
+18:56:08 coldStart_HalfSpeed_payload4.5lb_1: 10322 rows, delimiter ',', 0 header line(s), 0 dropped, positions in deg
+18:56:11 coldStart_HalfSpeed_payload4.5lb_2: 10359 rows, delimiter ',', 0 header line(s), 0 dropped, positions in deg
+18:56:13 coldStart_HalfSpeed_payload4.5lb_3: 10277 rows, delimiter ',', 0 header line(s), 0 dropped, positions in deg
+18:56:14 coldStart_FullSpeed_payload4.5lb_1: 7010 rows, delimiter ',', 0 header line(s), 0 dropped, positions in deg
+18:56:16 coldStart_FullSpeed_payload4.5lb_2: 6931 rows, delimiter ',', 0 header line(s), 0 dropped, positions in deg
+18:56:17 coldStart_FullSpeed_payload4.5lb_3: 8799 rows, delimiter ',', 0 header line(s), 0 dropped, positions in deg
+19:01:04 checks: HalfSpeed_payload1.6lb_2 done
+19:06:34 checks: HalfSpeed_payload1.6lb_3 done
+19:11:40 checks: FullSpeed_payload1.6lb_1 done
+19:16:18 checks: FullSpeed_payload1.6lb_2 done
+19:20:55 checks: FullSpeed_payload1.6lb_3 done
+19:27:09 checks: HalfSpeed_payload4.5lb_1 done
+19:33:14 checks: HalfSpeed_payload4.5lb_2 done
+19:40:01 checks: HalfSpeed_payload4.5lb_3 done
+19:48:56 checks: FullSpeed_payload4.5lb_1 done
+19:53:51 checks: FullSpeed_payload4.5lb_2 done
+20:00:05 checks: FullSpeed_payload4.5lb_3 done
+20:06:58 checks: coldStart_HalfSpeed_payload4.5lb_1 done
+20:11:55 checks: coldStart_HalfSpeed_payload4.5lb_2 done
+20:16:44 checks: coldStart_HalfSpeed_payload4.5lb_3 done
+20:21:39 checks: coldStart_FullSpeed_payload4.5lb_1 done
+20:26:45 checks: coldStart_FullSpeed_payload4.5lb_2 done
+20:32:15 checks: coldStart_FullSpeed_payload4.5lb_3 done
+20:32:15 required checks passed
+20:32:20 finished; read experiments/ur5/results/phase1-20261123-1855/phase1_summary.md
+exit 0

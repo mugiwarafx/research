@@ -1,0 +1,42 @@
+# Everything is ignored unless listed here, so that recordings and local files are not added by accident.
+/*
+
+!/.gitignore
+!/README.md
+!/paper/
+!/experiments/
+
+# Only the description and the checksums of the external data, never the data.
+!/inputs/
+/inputs/*
+!/inputs/replication/
+/inputs/replication/*
+!/inputs/replication/README.md
+!/inputs/replication/SHA256SUMS.txt
+!/inputs/replication/nist-ur5/
+/inputs/replication/nist-ur5/*
+!/inputs/replication/nist-ur5/SHA256SUMS
+
+# Word files are only for conversion to other editors.
+/paper/*.docx
+
+# The Catalan versions of the note and of its figures are not part of the repository.
+/paper/*.ca.*
+/paper/figures/*.ca.*
+
+# Environments, caches and build products.
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.hypothesis/
+.DS_Store
+.run_pid
+/experiments/reference/cbench/bench
+/experiments/reference/cbench/verify.txt
+/experiments/reference/results-*/
+
+# Load logs list the other programs running on a machine.
+load.log
+load.jsonl
+load-*.log

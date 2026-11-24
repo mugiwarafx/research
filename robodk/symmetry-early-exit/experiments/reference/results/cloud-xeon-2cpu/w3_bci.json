@@ -1,0 +1,1749 @@
+{
+ "args": {
+  "data_dir": "<HOME>/untrusted/bci2b",
+  "subjects": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "check_ticks": 300,
+  "time_ticks": 0,
+  "repeats": 5,
+  "seed": 20261118,
+  "out": "results/w3_bci_eligibility_sandbox.json"
+ },
+ "fs": 250,
+ "tick_s": 0.1,
+ "window_s": 1.0,
+ "smooth_s": 2.0,
+ "bands_hz": [
+  [
+   8.0,
+   13.0
+  ],
+  [
+   13.0,
+   30.0
+  ]
+ ],
+ "subjects": [
+  {
+   "subject": 1,
+   "train_sessions": [
+    "01T",
+    "02T",
+    "03T"
+   ],
+   "eval_sessions": [
+    "04E",
+    "05E"
+   ],
+   "held_out_session": "03T",
+   "held_out_trial_accuracy": 0.6129032258064516,
+   "held_out_trials": 124,
+   "ticks": 33218,
+   "imagery_share": 0.43349990968751884,
+   "confidence_quantiles": [
+    -0.5061808512241623,
+    -0.3889970214637742,
+    -0.2808431887542156,
+    -0.12938140131836914,
+    0.1270555334432865
+   ],
+   "abs_rate_quantiles": [
+    0.11977766910263199,
+    0.32869136603931076,
+    0.48755395997654516
+   ],
+   "designs": [
+    {
+     "core_share": 0.0,
+     "style": "interior",
+     "eligible_share": 0.0,
+     "eligible_share_imagery": 0.0,
+     "eligible_share_rest": 0.0
+    },
+    {
+     "core_share": 0.0,
+     "style": "edge",
+     "eligible_share": 0.0,
+     "eligible_share_imagery": 0.0,
+     "eligible_share_rest": 0.0
+    },
+    {
+     "core_share": 0.25,
+     "style": "interior",
+     "eligible_share": 0.08597748208802457,
+     "eligible_share_imagery": 0.07868055555555556,
+     "eligible_share_rest": 0.09156127112339249
+    },
+    {
+     "core_share": 0.25,
+     "style": "edge",
+     "eligible_share": 0.08558612800289,
+     "eligible_share_imagery": 0.07826388888888888,
+     "eligible_share_rest": 0.09118928685301307
+    },
+    {
+     "core_share": 0.5,
+     "style": "interior",
+     "eligible_share": 0.28960202299957855,
+     "eligible_share_imagery": 0.26993055555555556,
+     "eligible_share_rest": 0.30465511744074825
+    },
+    {
+     "core_share": 0.5,
+     "style": "edge",
+     "eligible_share": 0.28607983623336747,
+     "eligible_share_imagery": 0.26611111111111113,
+     "eligible_share_rest": 0.3013603996173876
+    },
+    {
+     "core_share": 0.75,
+     "style": "interior",
+     "eligible_share": 0.5988319585766753,
+     "eligible_share_imagery": 0.5790972222222223,
+     "eligible_share_rest": 0.6139334679562122
+    },
+    {
+     "core_share": 0.75,
+     "style": "edge",
+     "eligible_share": 0.5834186284544524,
+     "eligible_share_imagery": 0.5640277777777778,
+     "eligible_share_rest": 0.5982569879902221
+    }
+   ],
+   "cross_check": [
+    {
+     "core_share": 0.0,
+     "style": "interior",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 0.0,
+     "max_gap_pyfuzzylite": 0.0
+    },
+    {
+     "core_share": 0.0,
+     "style": "edge",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 0.0,
+     "max_gap_pyfuzzylite": 0.0
+    },
+    {
+     "core_share": 0.25,
+     "style": "interior",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 0.0,
+     "max_gap_pyfuzzylite": 3.552713678800501e-17
+    },
+    {
+     "core_share": 0.25,
+     "style": "edge",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 3.552713678800501e-19,
+     "max_gap_pyfuzzylite": 3.552713678800501e-17
+    },
+    {
+     "core_share": 0.5,
+     "style": "interior",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 0.0,
+     "max_gap_pyfuzzylite": 3.552713678800501e-17
+    },
+    {
+     "core_share": 0.5,
+     "style": "edge",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 3.552713678800501e-19,
+     "max_gap_pyfuzzylite": 3.552713678800501e-17
+    },
+    {
+     "core_share": 0.75,
+     "style": "interior",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 0.0,
+     "max_gap_pyfuzzylite": 7.105427357601002e-17
+    },
+    {
+     "core_share": 0.75,
+     "style": "edge",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 3.552713678800501e-19,
+     "max_gap_pyfuzzylite": 3.552713678800501e-17
+    }
+   ],
+   "timing": [
+    {
+     "core_share": 0.0,
+     "style": "interior",
+     "timed_ticks": 600,
+     "repeats": 3,
+     "eligible_share_timed_ticks": 0.0,
+     "decode_us": 1135.4466116665662,
+     "lean_us": 9.863278333265649,
+     "lean_exit_us": 10.484626666690627,
+     "lean_fuzzy_share_of_tick": 0.008611886109939291,
+     "lean_tick_saving": -0.0005425154701362687,
+     "pyfuzzylite_us": 4958.676696666847,
+     "pyfuzzylite_exit_us": 5155.342330000016,
+     "pyfuzzylite_fuzzy_share_of_tick": 0.8136817136414193,
+     "pyfuzzylite_tick_saving": -0.032271357729870324
+    },
+    {
+     "core_share": 0.0,
+     "style": "edge",
+     "timed_ticks": 600,
+     "repeats": 3,
+     "eligible_share_timed_ticks": 0.0,
+     "decode_us": 1135.4466116665662,
+     "lean_us": 10.007048333212273,
+     "lean_exit_us": 10.177429999960925,
+     "lean_fuzzy_share_of_tick": 0.008736318790246136,
+     "lean_tick_saving": -0.0001487460145255338,
+     "pyfuzzylite_us": 5197.486780000038,
+     "pyfuzzylite_exit_us": 5012.651618333545,
+     "pyfuzzylite_fuzzy_share_of_tick": 0.8207076339756423,
+     "pyfuzzylite_tick_saving": 0.029186342289611835
+    },
+    {
+     "core_share": 0.25,
+     "style": "interior",
+     "timed_ticks": 600,
+     "repeats": 3,
+     "eligible_share_timed_ticks": 0.03833333333333333,
+     "decode_us": 1135.4466116665662,
+     "lean_us": 10.5800100000882,
+     "lean_exit_us": 11.951243333214734,
+     "lean_fuzzy_share_of_tick": 0.009231905961051588,
+     "lean_tick_saving": -0.0011965108900632386,
+     "pyfuzzylite_us": 4307.793669999759,
+     "pyfuzzylite_exit_us": 4082.734711666565,
+     "pyfuzzylite_fuzzy_share_of_tick": 0.7914024454347668,
+     "pyfuzzylite_tick_saving": 0.041346504414149554
+    },
+    {
+     "core_share": 0.25,
+     "style": "edge",
+     "timed_ticks": 600,
+     "repeats": 3,
+     "eligible_share_timed_ticks": 0.03833333333333333,
+     "decode_us": 1135.4466116665662,
+     "lean_us": 9.099958333536051,
+     "lean_exit_us": 9.253700000044773,
+     "lean_fuzzy_share_of_tick": 0.00795071041411206,
+     "lean_tick_saving": -0.0001343253918525206,
+     "pyfuzzylite_us": 4040.1628183334046,
+     "pyfuzzylite_exit_us": 4007.1123466664935,
+     "pyfuzzylite_fuzzy_share_of_tick": 0.7806158623397954,
+     "pyfuzzylite_tick_saving": 0.006385812552882529
+    },
+    {
+     "core_share": 0.5,
+     "style": "interior",
+     "timed_ticks": 600,
+     "repeats": 3,
+     "eligible_share_timed_ticks": 0.20166666666666666,
+     "decode_us": 1135.4466116665662,
+     "lean_us": 15.484054999888029,
+     "lean_exit_us": 14.666830000275391,
+     "lean_fuzzy_share_of_tick": 0.013453508059469746,
+     "lean_tick_saving": 0.0007100558037780343,
+     "pyfuzzylite_us": 3720.3524333335736,
+     "pyfuzzylite_exit_us": 3067.888278333536,
+     "pyfuzzylite_fuzzy_share_of_tick": 0.7661668859967137,
+     "pyfuzzylite_tick_saving": 0.13436803066878533
+    },
+    {
+     "core_share": 0.5,
+     "style": "edge",
+     "timed_ticks": 600,
+     "repeats": 3,
+     "eligible_share_timed_ticks": 0.20166666666666666,
+     "decode_us": 1135.4466116665662,
+     "lean_us": 8.68949499969555,
+     "lean_exit_us": 8.035138333373956,
+     "lean_fuzzy_share_of_tick": 0.007594808824812507,
+     "lean_tick_saving": 0.0005719220488795093,
+     "pyfuzzylite_us": 3264.8614449999513,
+     "pyfuzzylite_exit_us": 3094.191853333162,
+     "pyfuzzylite_fuzzy_share_of_tick": 0.7419620178759186,
+     "pyfuzzylite_tick_saving": 0.03878582805315709
+    },
+    {
+     "core_share": 0.75,
+     "style": "interior",
+     "timed_ticks": 600,
+     "repeats": 3,
+     "eligible_share_timed_ticks": 0.565,
+     "decode_us": 1135.4466116665662,
+     "lean_us": 15.955264999926536,
+     "lean_exit_us": 5.984373333376425,
+     "lean_fuzzy_share_of_tick": 0.013857251167698096,
+     "lean_tick_saving": 0.008659784101983196,
+     "pyfuzzylite_us": 2737.3561166666605,
+     "pyfuzzylite_exit_us": 1459.738373333342,
+     "pyfuzzylite_fuzzy_share_of_tick": 0.7068152727326654,
+     "pyfuzzylite_tick_saving": 0.32989486760746484
+    },
+    {
+     "core_share": 0.75,
+     "style": "edge",
+     "timed_ticks": 600,
+     "repeats": 3,
+     "eligible_share_timed_ticks": 0.56,
+     "decode_us": 1135.4466116665662,
+     "lean_us": 7.220141666645456,
+     "lean_exit_us": 5.723600000161848,
+     "lean_fuzzy_share_of_tick": 0.006318676591914457,
+     "lean_tick_saving": 0.001309692140878456,
+     "pyfuzzylite_us": 2488.8941649999197,
+     "pyfuzzylite_exit_us": 1497.590986666637,
+     "pyfuzzylite_fuzzy_share_of_tick": 0.686716376402414,
+     "pyfuzzylite_tick_saving": 0.273512685317919
+    }
+   ],
+   "streaming_vs_batch_max_abs_diff": 3.11972669919669e-14
+  },
+  {
+   "subject": 2,
+   "train_sessions": [
+    "01T",
+    "02T",
+    "03T"
+   ],
+   "eval_sessions": [
+    "04E",
+    "05E"
+   ],
+   "held_out_session": "03T",
+   "held_out_trial_accuracy": 0.6030534351145038,
+   "held_out_trials": 131,
+   "ticks": 29011,
+   "imagery_share": 0.43431801730378133,
+   "confidence_quantiles": [
+    -0.16108543640152678,
+    -0.0293910798825891,
+    0.06690152415721973,
+    0.14619610287086293,
+    0.22792535711607798
+   ],
+   "abs_rate_quantiles": [
+    0.08075818742508956,
+    0.20415201155651763,
+    0.29036382243989567
+   ],
+   "designs": [
+    {
+     "core_share": 0.0,
+     "style": "interior",
+     "eligible_share": 0.0,
+     "eligible_share_imagery": 0.0,
+     "eligible_share_rest": 0.0
+    },
+    {
+     "core_share": 0.0,
+     "style": "edge",
+     "eligible_share": 0.0,
+     "eligible_share_imagery": 0.0,
+     "eligible_share_rest": 0.0
+    },
+    {
+     "core_share": 0.25,
+     "style": "interior",
+     "eligible_share": 0.10158215849160664,
+     "eligible_share_imagery": 0.11031746031746031,
+     "eligible_share_rest": 0.09487538845896046
+    },
+    {
+     "core_share": 0.25,
+     "style": "edge",
+     "eligible_share": 0.10158215849160664,
+     "eligible_share_imagery": 0.11031746031746031,
+     "eligible_share_rest": 0.09487538845896046
+    },
+    {
+     "core_share": 0.5,
+     "style": "interior",
+     "eligible_share": 0.3820964461755886,
+     "eligible_share_imagery": 0.39365079365079364,
+     "eligible_share_rest": 0.3732252757296935
+    },
+    {
+     "core_share": 0.5,
+     "style": "edge",
+     "eligible_share": 0.3820964461755886,
+     "eligible_share_imagery": 0.39365079365079364,
+     "eligible_share_rest": 0.3732252757296935
+    },
+    {
+     "core_share": 0.75,
+     "style": "interior",
+     "eligible_share": 0.7160387439247182,
+     "eligible_share_imagery": 0.7193650793650793,
+     "eligible_share_rest": 0.7134848577173847
+    },
+    {
+     "core_share": 0.75,
+     "style": "edge",
+     "eligible_share": 0.7160387439247182,
+     "eligible_share_imagery": 0.7193650793650793,
+     "eligible_share_rest": 0.7134848577173847
+    }
+   ],
+   "cross_check": [
+    {
+     "core_share": 0.0,
+     "style": "interior",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 0.0,
+     "max_gap_pyfuzzylite": 0.0
+    },
+    {
+     "core_share": 0.0,
+     "style": "edge",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 0.0,
+     "max_gap_pyfuzzylite": 0.0
+    },
+    {
+     "core_share": 0.25,
+     "style": "interior",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 0.0,
+     "max_gap_pyfuzzylite": 0.0
+    },
+    {
+     "core_share": 0.25,
+     "style": "edge",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 3.552713678800501e-19,
+     "max_gap_pyfuzzylite": 5.88418203051333e-19
+    },
+    {
+     "core_share": 0.5,
+     "style": "interior",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 0.0,
+     "max_gap_pyfuzzylite": 0.0
+    },
+    {
+     "core_share": 0.5,
+     "style": "edge",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 3.552713678800501e-19,
+     "max_gap_pyfuzzylite": 5.88418203051333e-19
+    },
+    {
+     "core_share": 0.75,
+     "style": "interior",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 0.0,
+     "max_gap_pyfuzzylite": 0.0
+    },
+    {
+     "core_share": 0.75,
+     "style": "edge",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 3.552713678800501e-19,
+     "max_gap_pyfuzzylite": 5.88418203051333e-19
+    }
+   ]
+  },
+  {
+   "subject": 3,
+   "train_sessions": [
+    "01T",
+    "02T",
+    "03T"
+   ],
+   "eval_sessions": [
+    "04E",
+    "05E"
+   ],
+   "held_out_session": "03T",
+   "held_out_trial_accuracy": 0.5084745762711864,
+   "held_out_trials": 118,
+   "ticks": 32711,
+   "imagery_share": 0.44021888661306596,
+   "confidence_quantiles": [
+    0.011418259460219904,
+    0.01261337489950165,
+    0.013628904486631566,
+    0.014607575165928255,
+    0.015851408109529008
+   ],
+   "abs_rate_quantiles": [
+    0.0010096179842089548,
+    0.0023449395976071763,
+    0.0033722940933329512
+   ],
+   "designs": [
+    {
+     "core_share": 0.0,
+     "style": "interior",
+     "eligible_share": 0.0,
+     "eligible_share_imagery": 0.0,
+     "eligible_share_rest": 0.0
+    },
+    {
+     "core_share": 0.0,
+     "style": "edge",
+     "eligible_share": 0.0,
+     "eligible_share_imagery": 0.0,
+     "eligible_share_rest": 0.0
+    },
+    {
+     "core_share": 0.25,
+     "style": "interior",
+     "eligible_share": 1.0,
+     "eligible_share_imagery": 1.0,
+     "eligible_share_rest": 1.0
+    },
+    {
+     "core_share": 0.25,
+     "style": "edge",
+     "eligible_share": 1.0,
+     "eligible_share_imagery": 1.0,
+     "eligible_share_rest": 1.0
+    },
+    {
+     "core_share": 0.5,
+     "style": "interior",
+     "eligible_share": 1.0,
+     "eligible_share_imagery": 1.0,
+     "eligible_share_rest": 1.0
+    },
+    {
+     "core_share": 0.5,
+     "style": "edge",
+     "eligible_share": 1.0,
+     "eligible_share_imagery": 1.0,
+     "eligible_share_rest": 1.0
+    },
+    {
+     "core_share": 0.75,
+     "style": "interior",
+     "eligible_share": 1.0,
+     "eligible_share_imagery": 1.0,
+     "eligible_share_rest": 1.0
+    },
+    {
+     "core_share": 0.75,
+     "style": "edge",
+     "eligible_share": 1.0,
+     "eligible_share_imagery": 1.0,
+     "eligible_share_rest": 1.0
+    }
+   ],
+   "cross_check": [
+    {
+     "core_share": 0.0,
+     "style": "interior",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 0.0,
+     "max_gap_pyfuzzylite": 0.0
+    },
+    {
+     "core_share": 0.0,
+     "style": "edge",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 0.0,
+     "max_gap_pyfuzzylite": 0.0
+    },
+    {
+     "core_share": 0.25,
+     "style": "interior",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 0.0,
+     "max_gap_pyfuzzylite": 0.0
+    },
+    {
+     "core_share": 0.25,
+     "style": "edge",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 3.552713678800501e-19,
+     "max_gap_pyfuzzylite": 5.88418203051333e-19
+    },
+    {
+     "core_share": 0.5,
+     "style": "interior",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 0.0,
+     "max_gap_pyfuzzylite": 0.0
+    },
+    {
+     "core_share": 0.5,
+     "style": "edge",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 3.552713678800501e-19,
+     "max_gap_pyfuzzylite": 5.88418203051333e-19
+    },
+    {
+     "core_share": 0.75,
+     "style": "interior",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 0.0,
+     "max_gap_pyfuzzylite": 0.0
+    },
+    {
+     "core_share": 0.75,
+     "style": "edge",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 3.552713678800501e-19,
+     "max_gap_pyfuzzylite": 5.88418203051333e-19
+    }
+   ]
+  },
+  {
+   "subject": 4,
+   "train_sessions": [
+    "01T",
+    "02T",
+    "03T"
+   ],
+   "eval_sessions": [
+    "04E",
+    "05E"
+   ],
+   "held_out_session": "03T",
+   "held_out_trial_accuracy": 0.9869281045751634,
+   "held_out_trials": 153,
+   "ticks": 32933,
+   "imagery_share": 0.43725138918410106,
+   "confidence_quantiles": [
+    -0.8193522875570807,
+    -0.4131611646294914,
+    0.07293532480071008,
+    0.5038081723598224,
+    0.8650334880495212
+   ],
+   "abs_rate_quantiles": [
+    0.2628591799784763,
+    0.7472024878771668,
+    0.9167161349186069
+   ],
+   "designs": [
+    {
+     "core_share": 0.0,
+     "style": "interior",
+     "eligible_share": 0.04126559985424954,
+     "eligible_share_imagery": 0.058472222222222224,
+     "eligible_share_rest": 0.027896185183186747
+    },
+    {
+     "core_share": 0.0,
+     "style": "edge",
+     "eligible_share": 0.0,
+     "eligible_share_imagery": 0.0,
+     "eligible_share_rest": 0.0
+    },
+    {
+     "core_share": 0.25,
+     "style": "interior",
+     "eligible_share": 0.11866516867579631,
+     "eligible_share_imagery": 0.14229166666666668,
+     "eligible_share_rest": 0.10030755948848001
+    },
+    {
+     "core_share": 0.25,
+     "style": "edge",
+     "eligible_share": 0.04026356542070264,
+     "eligible_share_imagery": 0.03138888888888889,
+     "eligible_share_rest": 0.04715912156693466
+    },
+    {
+     "core_share": 0.5,
+     "style": "interior",
+     "eligible_share": 0.32845474144475145,
+     "eligible_share_imagery": 0.35965277777777777,
+     "eligible_share_rest": 0.3042141045702261
+    },
+    {
+     "core_share": 0.5,
+     "style": "edge",
+     "eligible_share": 0.16205629611635744,
+     "eligible_share_imagery": 0.12861111111111112,
+     "eligible_share_rest": 0.18804295041277722
+    },
+    {
+     "core_share": 0.75,
+     "style": "interior",
+     "eligible_share": 0.6276682962378162,
+     "eligible_share_imagery": 0.6509722222222222,
+     "eligible_share_rest": 0.6095613230453785
+    },
+    {
+     "core_share": 0.75,
+     "style": "edge",
+     "eligible_share": 0.3561473294264112,
+     "eligible_share_imagery": 0.2954861111111111,
+     "eligible_share_rest": 0.40328063454378676
+    }
+   ],
+   "cross_check": [
+    {
+     "core_share": 0.0,
+     "style": "interior",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 7.105427357601002e-17,
+     "max_gap_pyfuzzylite": 2.1316282072803005e-16
+    },
+    {
+     "core_share": 0.0,
+     "style": "edge",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 0.0,
+     "max_gap_pyfuzzylite": 0.0
+    },
+    {
+     "core_share": 0.25,
+     "style": "interior",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 7.105427357601002e-17,
+     "max_gap_pyfuzzylite": 1.4210854715202004e-16
+    },
+    {
+     "core_share": 0.25,
+     "style": "edge",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 3.552713678800501e-19,
+     "max_gap_pyfuzzylite": 3.552713678800501e-17
+    },
+    {
+     "core_share": 0.5,
+     "style": "interior",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 7.105427357601002e-17,
+     "max_gap_pyfuzzylite": 2.842170943040401e-16
+    },
+    {
+     "core_share": 0.5,
+     "style": "edge",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 3.552713678800501e-19,
+     "max_gap_pyfuzzylite": 3.552713678800501e-17
+    },
+    {
+     "core_share": 0.75,
+     "style": "interior",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 7.105427357601002e-17,
+     "max_gap_pyfuzzylite": 7.105427357601002e-17
+    },
+    {
+     "core_share": 0.75,
+     "style": "edge",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 3.552713678800501e-19,
+     "max_gap_pyfuzzylite": 3.552713678800501e-17
+    }
+   ],
+   "timing": [
+    {
+     "core_share": 0.0,
+     "style": "interior",
+     "timed_ticks": 600,
+     "repeats": 3,
+     "eligible_share_timed_ticks": 0.058333333333333334,
+     "decode_us": 1124.8048866665763,
+     "lean_us": 9.852246666544792,
+     "lean_exit_us": 11.734220000031806,
+     "lean_fuzzy_share_of_tick": 0.008683016549328206,
+     "lean_tick_saving": -0.0016586273317284923,
+     "pyfuzzylite_us": 5352.694386666599,
+     "pyfuzzylite_exit_us": 4769.471108333315,
+     "pyfuzzylite_fuzzy_share_of_tick": 0.8263519856656384,
+     "pyfuzzylite_tick_saving": 0.09003833944595255
+    },
+    {
+     "core_share": 0.0,
+     "style": "edge",
+     "timed_ticks": 600,
+     "repeats": 3,
+     "eligible_share_timed_ticks": 0.0,
+     "decode_us": 1124.8048866665763,
+     "lean_us": 9.3460133333186,
+     "lean_exit_us": 9.520975000138302,
+     "lean_fuzzy_share_of_tick": 0.008240537774399743,
+     "lean_tick_saving": -0.00015426665606818146,
+     "pyfuzzylite_us": 5166.078815000219,
+     "pyfuzzylite_exit_us": 5148.009921666699,
+     "pyfuzzylite_fuzzy_share_of_tick": 0.8212008137475894,
+     "pyfuzzylite_tick_saving": 0.00287223452068157
+    },
+    {
+     "core_share": 0.25,
+     "style": "interior",
+     "timed_ticks": 600,
+     "repeats": 3,
+     "eligible_share_timed_ticks": 0.10833333333333334,
+     "decode_us": 1124.8048866665763,
+     "lean_us": 8.873336666586814,
+     "lean_exit_us": 8.694881666618432,
+     "lean_fuzzy_share_of_tick": 0.007827032824621114,
+     "lean_tick_saving": 0.00015741239118424573,
+     "pyfuzzylite_us": 4098.427010000023,
+     "pyfuzzylite_exit_us": 3722.4655716666653,
+     "pyfuzzylite_fuzzy_share_of_tick": 0.7846534657240831,
+     "pyfuzzylite_tick_saving": 0.07197869935150532
+    },
+    {
+     "core_share": 0.25,
+     "style": "edge",
+     "timed_ticks": 600,
+     "repeats": 3,
+     "eligible_share_timed_ticks": 0.02,
+     "decode_us": 1124.8048866665763,
+     "lean_us": 8.791950000007395,
+     "lean_exit_us": 9.152815000182576,
+     "lean_fuzzy_share_of_tick": 0.007755799694943312,
+     "lean_tick_saving": -0.00031833628015082366,
+     "pyfuzzylite_us": 4297.319610000159,
+     "pyfuzzylite_exit_us": 4027.2339166665465,
+     "pyfuzzylite_fuzzy_share_of_tick": 0.7925527369653624,
+     "pyfuzzylite_tick_saving": 0.04981178383116219
+    },
+    {
+     "core_share": 0.5,
+     "style": "interior",
+     "timed_ticks": 600,
+     "repeats": 3,
+     "eligible_share_timed_ticks": 0.38166666666666665,
+     "decode_us": 1124.8048866665763,
+     "lean_us": 8.01841333327502,
+     "lean_exit_us": 7.223465000076128,
+     "lean_fuzzy_share_of_tick": 0.007078256011573978,
+     "lean_tick_saving": 0.0007017408038826502,
+     "pyfuzzylite_us": 3201.4271933333775,
+     "pyfuzzylite_exit_us": 2220.419768333386,
+     "pyfuzzylite_fuzzy_share_of_tick": 0.7400035721924128,
+     "pyfuzzylite_tick_saving": 0.2267579285760375
+    },
+    {
+     "core_share": 0.5,
+     "style": "edge",
+     "timed_ticks": 600,
+     "repeats": 3,
+     "eligible_share_timed_ticks": 0.09333333333333334,
+     "decode_us": 1124.8048866665763,
+     "lean_us": 7.870570000250154,
+     "lean_exit_us": 7.7034049998777245,
+     "lean_fuzzy_share_of_tick": 0.006948654139122272,
+     "lean_tick_saving": 0.00014758419932957132,
+     "pyfuzzylite_us": 3145.624078333261,
+     "pyfuzzylite_exit_us": 3067.592184999815,
+     "pyfuzzylite_fuzzy_share_of_tick": 0.736606112433808,
+     "pyfuzzylite_tick_saving": 0.01827261241739187
+    },
+    {
+     "core_share": 0.75,
+     "style": "interior",
+     "timed_ticks": 600,
+     "repeats": 3,
+     "eligible_share_timed_ticks": 0.6516666666666666,
+     "decode_us": 1124.8048866665763,
+     "lean_us": 6.9496766669393155,
+     "lean_exit_us": 5.055916666757791,
+     "lean_fuzzy_share_of_tick": 0.006140621732038312,
+     "lean_tick_saving": 0.0016732956610341096,
+     "pyfuzzylite_us": 2524.3963150001036,
+     "pyfuzzylite_exit_us": 1173.5337850003211,
+     "pyfuzzylite_fuzzy_share_of_tick": 0.6917668211462689,
+     "pyfuzzylite_tick_saving": 0.3701803368317456
+    },
+    {
+     "core_share": 0.75,
+     "style": "edge",
+     "timed_ticks": 600,
+     "repeats": 3,
+     "eligible_share_timed_ticks": 0.22666666666666666,
+     "decode_us": 1124.8048866665763,
+     "lean_us": 7.277023333169079,
+     "lean_exit_us": 6.634454999812078,
+     "lean_fuzzy_share_of_tick": 0.0064280007205227,
+     "lean_tick_saving": 0.0005675987997698373,
+     "pyfuzzylite_us": 2339.4578233330776,
+     "pyfuzzylite_exit_us": 1950.9410283334698,
+     "pyfuzzylite_fuzzy_share_of_tick": 0.6753118972704328,
+     "pyfuzzylite_tick_saving": 0.11214992265977618
+    }
+   ],
+   "streaming_vs_batch_max_abs_diff": 4.9960036108132044e-14
+  },
+  {
+   "subject": 5,
+   "train_sessions": [
+    "01T",
+    "02T",
+    "03T"
+   ],
+   "eval_sessions": [
+    "04E",
+    "05E"
+   ],
+   "held_out_session": "03T",
+   "held_out_trial_accuracy": 0.8671328671328671,
+   "held_out_trials": 143,
+   "ticks": 32969,
+   "imagery_share": 0.43677393915496376,
+   "confidence_quantiles": [
+    -0.7354316170742641,
+    -0.5475944013238291,
+    -0.3498828411617978,
+    -0.08780838237788091,
+    0.2844396629100808
+   ],
+   "abs_rate_quantiles": [
+    0.1875827858639234,
+    0.5175310193642877,
+    0.7164835003458208
+   ],
+   "designs": [
+    {
+     "core_share": 0.0,
+     "style": "interior",
+     "eligible_share": 0.0067639297521914525,
+     "eligible_share_imagery": 0.008958333333333334,
+     "eligible_share_rest": 0.005062200441596209
+    },
+    {
+     "core_share": 0.0,
+     "style": "edge",
+     "eligible_share": 0.0,
+     "eligible_share_imagery": 0.0,
+     "eligible_share_rest": 0.0
+    },
+    {
+     "core_share": 0.25,
+     "style": "interior",
+     "eligible_share": 0.0810154994085353,
+     "eligible_share_imagery": 0.08055555555555556,
+     "eligible_share_rest": 0.0813721794388497
+    },
+    {
+     "core_share": 0.25,
+     "style": "edge",
+     "eligible_share": 0.06342321574812702,
+     "eligible_share_imagery": 0.05875,
+     "eligible_share_rest": 0.06704722925305617
+    },
+    {
+     "core_share": 0.5,
+     "style": "interior",
+     "eligible_share": 0.28654190299978766,
+     "eligible_share_imagery": 0.28215277777777775,
+     "eligible_share_rest": 0.28994560827185095
+    },
+    {
+     "core_share": 0.5,
+     "style": "edge",
+     "eligible_share": 0.2489308137947769,
+     "eligible_share_imagery": 0.23972222222222223,
+     "eligible_share_rest": 0.25607194787010606
+    },
+    {
+     "core_share": 0.75,
+     "style": "interior",
+     "eligible_share": 0.5959234432345537,
+     "eligible_share_imagery": 0.5914583333333333,
+     "eligible_share_rest": 0.599386073563466
+    },
+    {
+     "core_share": 0.75,
+     "style": "edge",
+     "eligible_share": 0.5146956231611514,
+     "eligible_share_imagery": 0.4995833333333333,
+     "eligible_share_rest": 0.5264149927298185
+    }
+   ],
+   "cross_check": [
+    {
+     "core_share": 0.0,
+     "style": "interior",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 7.105427357601002e-17,
+     "max_gap_pyfuzzylite": 7.105427357601002e-17
+    },
+    {
+     "core_share": 0.0,
+     "style": "edge",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 0.0,
+     "max_gap_pyfuzzylite": 0.0
+    },
+    {
+     "core_share": 0.25,
+     "style": "interior",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 7.105427357601002e-17,
+     "max_gap_pyfuzzylite": 7.105427357601002e-17
+    },
+    {
+     "core_share": 0.25,
+     "style": "edge",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 3.552713678800501e-19,
+     "max_gap_pyfuzzylite": 3.552713678800501e-17
+    },
+    {
+     "core_share": 0.5,
+     "style": "interior",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 7.105427357601002e-17,
+     "max_gap_pyfuzzylite": 7.105427357601002e-17
+    },
+    {
+     "core_share": 0.5,
+     "style": "edge",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 3.552713678800501e-19,
+     "max_gap_pyfuzzylite": 3.552713678800501e-17
+    },
+    {
+     "core_share": 0.75,
+     "style": "interior",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 7.105427357601002e-17,
+     "max_gap_pyfuzzylite": 7.105427357601002e-17
+    },
+    {
+     "core_share": 0.75,
+     "style": "edge",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 3.552713678800501e-19,
+     "max_gap_pyfuzzylite": 3.552713678800501e-17
+    }
+   ]
+  },
+  {
+   "subject": 6,
+   "train_sessions": [
+    "01T",
+    "02T",
+    "03T"
+   ],
+   "eval_sessions": [
+    "04E",
+    "05E"
+   ],
+   "held_out_session": "03T",
+   "held_out_trial_accuracy": 0.5970149253731343,
+   "held_out_trials": 134,
+   "ticks": 32831,
+   "imagery_share": 0.4386098504462246,
+   "confidence_quantiles": [
+    -0.3731034343718875,
+    -0.10969287558964425,
+    0.08595736306533586,
+    0.2901252268856297,
+    0.5392147957011844
+   ],
+   "abs_rate_quantiles": [
+    0.18652076974876808,
+    0.4551179095183211,
+    0.6280469123478727
+   ],
+   "designs": [
+    {
+     "core_share": 0.0,
+     "style": "interior",
+     "eligible_share": 0.0010356065913313635,
+     "eligible_share_imagery": 0.0016666666666666668,
+     "eligible_share_rest": 0.0005425641582117085
+    },
+    {
+     "core_share": 0.0,
+     "style": "edge",
+     "eligible_share": 0.0,
+     "eligible_share_imagery": 0.0,
+     "eligible_share_rest": 0.0
+    },
+    {
+     "core_share": 0.25,
+     "style": "interior",
+     "eligible_share": 0.07352806798452682,
+     "eligible_share_imagery": 0.07430555555555556,
+     "eligible_share_rest": 0.07292062286365363
+    },
+    {
+     "core_share": 0.25,
+     "style": "edge",
+     "eligible_share": 0.06898967439310408,
+     "eligible_share_imagery": 0.0675,
+     "eligible_share_rest": 0.07015354565677391
+    },
+    {
+     "core_share": 0.5,
+     "style": "interior",
+     "eligible_share": 0.27178581218969877,
+     "eligible_share_imagery": 0.27194444444444443,
+     "eligible_share_rest": 0.27166187401660247
+    },
+    {
+     "core_share": 0.5,
+     "style": "edge",
+     "eligible_share": 0.25679997563278606,
+     "eligible_share_imagery": 0.2502083333333333,
+     "eligible_share_rest": 0.26194997558461286
+    },
+    {
+     "core_share": 0.75,
+     "style": "interior",
+     "eligible_share": 0.586823429076178,
+     "eligible_share_imagery": 0.5870833333333333,
+     "eligible_share_rest": 0.5866203678584992
+    },
+    {
+     "core_share": 0.75,
+     "style": "edge",
+     "eligible_share": 0.5505467393621882,
+     "eligible_share_imagery": 0.5373611111111111,
+     "eligible_share_rest": 0.5608485703434432
+    }
+   ],
+   "cross_check": [
+    {
+     "core_share": 0.0,
+     "style": "interior",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 0.0,
+     "max_gap_pyfuzzylite": 0.0
+    },
+    {
+     "core_share": 0.0,
+     "style": "edge",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 0.0,
+     "max_gap_pyfuzzylite": 0.0
+    },
+    {
+     "core_share": 0.25,
+     "style": "interior",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 0.0,
+     "max_gap_pyfuzzylite": 3.552713678800501e-17
+    },
+    {
+     "core_share": 0.25,
+     "style": "edge",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 3.552713678800501e-19,
+     "max_gap_pyfuzzylite": 3.552713678800501e-17
+    },
+    {
+     "core_share": 0.5,
+     "style": "interior",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 0.0,
+     "max_gap_pyfuzzylite": 7.105427357601002e-17
+    },
+    {
+     "core_share": 0.5,
+     "style": "edge",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 3.552713678800501e-19,
+     "max_gap_pyfuzzylite": 3.552713678800501e-17
+    },
+    {
+     "core_share": 0.75,
+     "style": "interior",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 0.0,
+     "max_gap_pyfuzzylite": 7.105427357601002e-17
+    },
+    {
+     "core_share": 0.75,
+     "style": "edge",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 3.552713678800501e-19,
+     "max_gap_pyfuzzylite": 3.552713678800501e-17
+    }
+   ]
+  },
+  {
+   "subject": 7,
+   "train_sessions": [
+    "01T",
+    "02T",
+    "03T"
+   ],
+   "eval_sessions": [
+    "04E",
+    "05E"
+   ],
+   "held_out_session": "03T",
+   "held_out_trial_accuracy": 0.6086956521739131,
+   "held_out_trials": 138,
+   "ticks": 32842,
+   "imagery_share": 0.43846294379148654,
+   "confidence_quantiles": [
+    -0.36662378915996446,
+    -0.21378756587432124,
+    -0.07554299220873872,
+    0.0722477898998477,
+    0.24551890431496518
+   ],
+   "abs_rate_quantiles": [
+    0.12012933434698336,
+    0.2898193105606881,
+    0.4081707534715138
+   ],
+   "designs": [
+    {
+     "core_share": 0.0,
+     "style": "interior",
+     "eligible_share": 0.0,
+     "eligible_share_imagery": 0.0,
+     "eligible_share_rest": 0.0
+    },
+    {
+     "core_share": 0.0,
+     "style": "edge",
+     "eligible_share": 0.0,
+     "eligible_share_imagery": 0.0,
+     "eligible_share_rest": 0.0
+    },
+    {
+     "core_share": 0.25,
+     "style": "interior",
+     "eligible_share": 0.05629985993544851,
+     "eligible_share_imagery": 0.050277777777777775,
+     "eligible_share_rest": 0.06100206051404403
+    },
+    {
+     "core_share": 0.25,
+     "style": "edge",
+     "eligible_share": 0.05629985993544851,
+     "eligible_share_imagery": 0.050277777777777775,
+     "eligible_share_rest": 0.06100206051404403
+    },
+    {
+     "core_share": 0.5,
+     "style": "interior",
+     "eligible_share": 0.23217221850070033,
+     "eligible_share_imagery": 0.22305555555555556,
+     "eligible_share_rest": 0.2392907493764234
+    },
+    {
+     "core_share": 0.5,
+     "style": "edge",
+     "eligible_share": 0.23205042323853603,
+     "eligible_share_imagery": 0.22291666666666668,
+     "eligible_share_rest": 0.23918230126884285
+    },
+    {
+     "core_share": 0.75,
+     "style": "interior",
+     "eligible_share": 0.5491139394677547,
+     "eligible_share_imagery": 0.5426388888888889,
+     "eligible_share_rest": 0.5541698297364711
+    },
+    {
+     "core_share": 0.75,
+     "style": "edge",
+     "eligible_share": 0.546830278302174,
+     "eligible_share_imagery": 0.5388888888888889,
+     "eligible_share_rest": 0.5530311246068756
+    }
+   ],
+   "cross_check": [
+    {
+     "core_share": 0.0,
+     "style": "interior",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 0.0,
+     "max_gap_pyfuzzylite": 0.0
+    },
+    {
+     "core_share": 0.0,
+     "style": "edge",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 0.0,
+     "max_gap_pyfuzzylite": 0.0
+    },
+    {
+     "core_share": 0.25,
+     "style": "interior",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 0.0,
+     "max_gap_pyfuzzylite": 3.552713678800501e-17
+    },
+    {
+     "core_share": 0.25,
+     "style": "edge",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 3.552713678800501e-19,
+     "max_gap_pyfuzzylite": 3.552713678800501e-17
+    },
+    {
+     "core_share": 0.5,
+     "style": "interior",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 0.0,
+     "max_gap_pyfuzzylite": 3.552713678800501e-17
+    },
+    {
+     "core_share": 0.5,
+     "style": "edge",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 3.552713678800501e-19,
+     "max_gap_pyfuzzylite": 3.552713678800501e-17
+    },
+    {
+     "core_share": 0.75,
+     "style": "interior",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 0.0,
+     "max_gap_pyfuzzylite": 3.552713678800501e-17
+    },
+    {
+     "core_share": 0.75,
+     "style": "edge",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 3.552713678800501e-19,
+     "max_gap_pyfuzzylite": 3.552713678800501e-17
+    }
+   ]
+  },
+  {
+   "subject": 8,
+   "train_sessions": [
+    "01T",
+    "02T",
+    "03T"
+   ],
+   "eval_sessions": [
+    "04E",
+    "05E"
+   ],
+   "held_out_session": "03T",
+   "held_out_trial_accuracy": 0.8584905660377359,
+   "held_out_trials": 106,
+   "ticks": 33168,
+   "imagery_share": 0.4341534008683068,
+   "confidence_quantiles": [
+    -0.4634683701603978,
+    -0.3375788820663047,
+    -0.15954921865081817,
+    0.08802444832174383,
+    0.4135986439240649
+   ],
+   "abs_rate_quantiles": [
+    0.13534263653696144,
+    0.38001938742786456,
+    0.5130202326912237
+   ],
+   "designs": [
+    {
+     "core_share": 0.0,
+     "style": "interior",
+     "eligible_share": 3.014954172696575e-05,
+     "eligible_share_imagery": 6.944444444444444e-05,
+     "eligible_share_rest": 0.0
+    },
+    {
+     "core_share": 0.0,
+     "style": "edge",
+     "eligible_share": 0.0,
+     "eligible_share_imagery": 0.0,
+     "eligible_share_rest": 0.0
+    },
+    {
+     "core_share": 0.25,
+     "style": "interior",
+     "eligible_share": 0.08725277375783888,
+     "eligible_share_imagery": 0.09944444444444445,
+     "eligible_share_rest": 0.07789855072463768
+    },
+    {
+     "core_share": 0.25,
+     "style": "edge",
+     "eligible_share": 0.08658948383984563,
+     "eligible_share_imagery": 0.09791666666666667,
+     "eligible_share_rest": 0.07789855072463768
+    },
+    {
+     "core_share": 0.5,
+     "style": "interior",
+     "eligible_share": 0.30665098890496867,
+     "eligible_share_imagery": 0.32722222222222225,
+     "eligible_share_rest": 0.2908674339300938
+    },
+    {
+     "core_share": 0.5,
+     "style": "edge",
+     "eligible_share": 0.30215870718765075,
+     "eligible_share_imagery": 0.31916666666666665,
+     "eligible_share_rest": 0.2891091219096334
+    },
+    {
+     "core_share": 0.75,
+     "style": "interior",
+     "eligible_share": 0.6106789676796913,
+     "eligible_share_imagery": 0.6226388888888889,
+     "eligible_share_rest": 0.601502557544757
+    },
+    {
+     "core_share": 0.75,
+     "style": "edge",
+     "eligible_share": 0.5938856729377714,
+     "eligible_share_imagery": 0.5986805555555555,
+     "eligible_share_rest": 0.5902067348678602
+    }
+   ],
+   "cross_check": [
+    {
+     "core_share": 0.0,
+     "style": "interior",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 0.0,
+     "max_gap_pyfuzzylite": 0.0
+    },
+    {
+     "core_share": 0.0,
+     "style": "edge",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 0.0,
+     "max_gap_pyfuzzylite": 0.0
+    },
+    {
+     "core_share": 0.25,
+     "style": "interior",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 0.0,
+     "max_gap_pyfuzzylite": 3.552713678800501e-17
+    },
+    {
+     "core_share": 0.25,
+     "style": "edge",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 3.552713678800501e-19,
+     "max_gap_pyfuzzylite": 3.552713678800501e-17
+    },
+    {
+     "core_share": 0.5,
+     "style": "interior",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 0.0,
+     "max_gap_pyfuzzylite": 3.552713678800501e-17
+    },
+    {
+     "core_share": 0.5,
+     "style": "edge",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 3.552713678800501e-19,
+     "max_gap_pyfuzzylite": 3.552713678800501e-17
+    },
+    {
+     "core_share": 0.75,
+     "style": "interior",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 0.0,
+     "max_gap_pyfuzzylite": 7.105427357601002e-17
+    },
+    {
+     "core_share": 0.75,
+     "style": "edge",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 3.552713678800501e-19,
+     "max_gap_pyfuzzylite": 3.552713678800501e-17
+    }
+   ]
+  },
+  {
+   "subject": 9,
+   "train_sessions": [
+    "01T",
+    "02T",
+    "03T"
+   ],
+   "eval_sessions": [
+    "04E",
+    "05E"
+   ],
+   "held_out_session": "03T",
+   "held_out_trial_accuracy": 0.8518518518518519,
+   "held_out_trials": 135,
+   "ticks": 32609,
+   "imagery_share": 0.4415958784384679,
+   "confidence_quantiles": [
+    -0.67999981659701,
+    -0.4754142173930631,
+    -0.18928752924057335,
+    0.16279742840079048,
+    0.5112726557944005
+   ],
+   "abs_rate_quantiles": [
+    0.17651828054840668,
+    0.5034601299114008,
+    0.662895234772477
+   ],
+   "designs": [
+    {
+     "core_share": 0.0,
+     "style": "interior",
+     "eligible_share": 0.0034346346100769727,
+     "eligible_share_imagery": 0.0038194444444444443,
+     "eligible_share_rest": 0.003130320171343841
+    },
+    {
+     "core_share": 0.0,
+     "style": "edge",
+     "eligible_share": 0.0,
+     "eligible_share_imagery": 0.0,
+     "eligible_share_rest": 0.0
+    },
+    {
+     "core_share": 0.25,
+     "style": "interior",
+     "eligible_share": 0.08841117482903493,
+     "eligible_share_imagery": 0.08645833333333333,
+     "eligible_share_rest": 0.08995551650282828
+    },
+    {
+     "core_share": 0.25,
+     "style": "edge",
+     "eligible_share": 0.0767272838786838,
+     "eligible_share_imagery": 0.07381944444444444,
+     "eligible_share_rest": 0.07902685485199626
+    },
+    {
+     "core_share": 0.5,
+     "style": "interior",
+     "eligible_share": 0.31380907111533624,
+     "eligible_share_imagery": 0.30951388888888887,
+     "eligible_share_rest": 0.31720577736284256
+    },
+    {
+     "core_share": 0.5,
+     "style": "edge",
+     "eligible_share": 0.2831120242877733,
+     "eligible_share_imagery": 0.27631944444444445,
+     "eligible_share_rest": 0.28848371684331925
+    },
+    {
+     "core_share": 0.75,
+     "style": "interior",
+     "eligible_share": 0.6243368395228311,
+     "eligible_share_imagery": 0.6271527777777778,
+     "eligible_share_rest": 0.6221099456312812
+    },
+    {
+     "core_share": 0.75,
+     "style": "edge",
+     "eligible_share": 0.5648440614554264,
+     "eligible_share_imagery": 0.5613194444444445,
+     "eligible_share_rest": 0.5676313910703499
+    }
+   ],
+   "cross_check": [
+    {
+     "core_share": 0.0,
+     "style": "interior",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 0.0,
+     "max_gap_pyfuzzylite": 0.0
+    },
+    {
+     "core_share": 0.0,
+     "style": "edge",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 0.0,
+     "max_gap_pyfuzzylite": 0.0
+    },
+    {
+     "core_share": 0.25,
+     "style": "interior",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 0.0,
+     "max_gap_pyfuzzylite": 3.552713678800501e-17
+    },
+    {
+     "core_share": 0.25,
+     "style": "edge",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 3.552713678800501e-19,
+     "max_gap_pyfuzzylite": 3.552713678800501e-17
+    },
+    {
+     "core_share": 0.5,
+     "style": "interior",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 0.0,
+     "max_gap_pyfuzzylite": 7.105427357601002e-17
+    },
+    {
+     "core_share": 0.5,
+     "style": "edge",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 3.552713678800501e-19,
+     "max_gap_pyfuzzylite": 3.552713678800501e-17
+    },
+    {
+     "core_share": 0.75,
+     "style": "interior",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 0.0,
+     "max_gap_pyfuzzylite": 7.105427357601002e-17
+    },
+    {
+     "core_share": 0.75,
+     "style": "edge",
+     "ticks_checked": 300,
+     "disagreements_lean": 0,
+     "disagreements_pyfuzzylite": 0,
+     "max_gap_lean": 3.552713678800501e-19,
+     "max_gap_pyfuzzylite": 3.552713678800501e-17
+    }
+   ]
+  }
+ ],
+ "note": "eligibility: all subjects; timing: subjects 4 and 1 only (600 ticks, 3 repeats), cloud sandbox"
+}

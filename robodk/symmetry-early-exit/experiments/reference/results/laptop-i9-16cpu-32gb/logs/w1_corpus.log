@@ -1,0 +1,20 @@
+rule firing threshold (fuzzylite lib.abs_tolerance): 1e-05
+AllTerms.fll                           AllOutputTerms       eligible   0.00%  dev 0.0e+00 (hi-res 0.0e+00)  eps-variant   0.00% dev 0.0e+00  defuzz share 99%
+ObstacleAvoidance.fll                  mSteer               eligible   0.00%  dev 0.0e+00 (hi-res 0.0e+00)  eps-variant   0.00% dev 0.0e+00  defuzz share 98%
+SimpleDimmer.fll                       Power                eligible  49.72%  dev 2.2e-15 (hi-res 1.8e-13)  eps-variant  50.18% dev 3.5e-03  defuzz share 98%
+SimpleDimmerChained.fll                Power                eligible  49.72%  dev 2.2e-15 (hi-res 1.8e-13)  eps-variant  50.18% dev 3.5e-03  defuzz share 27%
+SimpleDimmerChained.fll                InversePower         eligible   0.00%  dev 0.0e+00 (hi-res 0.0e+00)  eps-variant   0.56% dev 3.6e-03  defuzz share 72%
+SimpleDimmerInverse.fll                Power                eligible  49.72%  dev 2.2e-15 (hi-res 1.8e-13)  eps-variant  50.18% dev 3.5e-03  defuzz share 27%
+SimpleDimmerInverse.fll                InversePower         eligible   0.00%  dev 0.0e+00 (hi-res 0.0e+00)  eps-variant   0.56% dev 3.6e-03  defuzz share 72%
+matlab/mam21.fll                       force                eligible   0.00%  dev 0.0e+00 (hi-res 0.0e+00)  eps-variant   0.00% dev 0.0e+00  defuzz share 99%
+matlab/mam22.fll                       force                eligible   0.00%  dev 0.0e+00 (hi-res 0.0e+00)  eps-variant   0.00% dev 0.0e+00  defuzz share 50%
+matlab/mam22.fll                       force2               eligible   0.00%  dev 0.0e+00 (hi-res 0.0e+00)  eps-variant   0.00% dev 0.0e+00  defuzz share 50%
+matlab/shower.fll                      cold                 eligible  29.88%  dev 2.8e-16 (hi-res 1.1e-14)  eps-variant  30.70% dev 6.4e-03  defuzz share 49%
+matlab/shower.fll                      hot                  eligible  30.14%  dev 2.5e-16 (hi-res 1.3e-14)  eps-variant  30.78% dev 6.9e-03  defuzz share 49%
+matlab/tank.fll                        valve                eligible   0.00%  dev 0.0e+00 (hi-res 0.0e+00)  eps-variant   9.42% dev 1.1e-02  defuzz share 99%
+matlab/tank2.fll                       valve                eligible  67.52%  dev 3.3e-16 (hi-res 3.3e-15)  eps-variant  69.36% dev 6.7e-02  defuzz share 99%
+matlab/tipper.fll                      tip                  eligible   0.00%  dev 0.0e+00 (hi-res 0.0e+00)  eps-variant   9.70% dev 1.4e-02  defuzz share 99%
+matlab/tipper1.fll                     tip                  eligible   0.00%  dev 0.0e+00 (hi-res 0.0e+00)  eps-variant  19.00% dev 6.5e-03  defuzz share 99%
+octave/investment_portfolio.fll        PercentageInStocks   eligible   0.00%  dev 0.0e+00 (hi-res 0.0e+00)  eps-variant   0.00% dev 0.0e+00  defuzz share 99%
+octave/mamdani_tip_calculator.fll      Tip                  eligible  14.48%  dev 0.0e+00 (hi-res 4.9e-15)  eps-variant  14.78% dev 4.2e-03  defuzz share 49%
+octave/mamdani_tip_calculator.fll      CheckPlusTip         eligible  14.48%  dev 3.0e-15 (hi-res 8.9e-15)  eps-variant  14.78% dev 4.2e-03  defuzz share 50%

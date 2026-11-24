@@ -1,0 +1,27 @@
+[21:38:59] start  tests
+[21:40:42] done   tests
+[21:40:42] start  note_cases
+[21:40:42] done   note_cases
+[21:40:42] start  grid_bias
+[21:41:35] done   grid_bias
+[21:41:35] start  cbench
+[21:41:44] done   cbench
+[21:41:44] start  w1_corpus
+[21:57:57] done   w1_corpus
+[21:57:57] start  w1_corpus_exact
+[22:14:36] done   w1_corpus_exact
+[22:14:36] start  pyfuzzylite
+[22:36:34] done   pyfuzzylite
+[22:36:34] start  skfuzzy
+[22:40:55] done   skfuzzy
+[22:40:55] start  w2_loop
+[00:14:17] done   w2_loop
+[00:14:17] start  w2_loop_exact
+[00:40:14] done   w2_loop_exact
+[00:40:14] start  w3_bci
+[02:10:59] done   w3_bci
+[02:10:59] start  w4_lean
+[02:11:39] done   w4_lean
+[02:11:39] start  w4_fuzzylite
+[02:15:07] done   w4_fuzzylite
+[02:15:08] finished; results in <ROOT>/out/e2-original-ec2-xeon-2cpu-8gb-20261119-2138/ (start with <ROOT>/out/e2-original-ec2-xeon-2cpu-8gb-20261119-2138/SUMMARY.md)

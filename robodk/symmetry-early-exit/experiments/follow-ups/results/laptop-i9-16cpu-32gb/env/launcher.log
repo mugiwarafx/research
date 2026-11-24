@@ -1,0 +1,21 @@
+2026-11-20 00:18:30 start on laptop-i9-16cpu-32gb
+macOS 26.7.3, CPU Intel(R) Core(TM) i9-9880H CPU @ 2.30GHz, 16 logical CPUs
+power: Now drawing from 'AC Power'
+Python 3.13.12
+215e20b7dbf3e04598727d0bac9ccb0240d26e847d23cd96617ea1c47d256692  server-run/e3_cocentred.py
+8baa5a9c6e7d78f0fe8c8f6e463f29d767dd2cb2bcf19b9ae01a5d75be61fb9e  server-run/e4_eeg_replication.py
+ee45e7dd20a8a5cec1233b7ce24e7f8310495dccf217978ef48a254a71b57231  server-run/srv_common.py
+2026-11-20 00:18:32 e4 quick: start
+2026-11-20 00:20:07 e4 quick: exit 0
+2026-11-20 00:20:07 e4 full: start
+2026-11-20 00:34:17 e4 full: exit 0
+2026-11-20 00:34:17 e3 quick: start
+2026-11-20 00:35:16 e3 quick: exit 0
+2026-11-20 00:35:16 e3 full: start
+2026-11-20 00:54:26 e3 full: exit 0
+2026-11-20 00:54:26 ended: E4 exit 0, E3 exit 0
+<ROOT>/server-run/mac_e3_e4.sh: line 95: 95252 Terminated: 15          ( n=0; while :; do
+    echo "$(now) load $(uptime | sed 's/.*load averages*: *//')"; if [ $((n % 3)) -eq 0 ]; then
+        ps -A -c -o pcpu,comm -r 2> /dev/null | sed -n '2,6p' | sed 's/^/    /';
+    fi; n=$((n + 1)); sleep 20;
+done ) >> "$OUT/load-$STAMP.log" 2>&1

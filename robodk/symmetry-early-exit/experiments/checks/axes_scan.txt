@@ -1,0 +1,143 @@
+
+AllTerms.fll :: AllOutputTerms  range [0, 6.5]  resolution 200  implication Minimum  aggregation Maximum
+    A                            Sigmoid      0.500 -20.000                                axis        -  rules naming it: 1
+    B                            ZShape       0.000 1.000                                  axis        -  rules naming it: 1
+    C                            Ramp         1.000 0.000                                  axis        -  rules naming it: 1
+    D                            Triangle     0.500 1.000 1.500                            axis        1  rules naming it: 1
+    E                            Trapezoid    1.000 1.250 1.750 2.000                      axis      1.5  rules naming it: 1
+    F                            Concave      0.850 0.250                                  axis        -  rules naming it: 1
+    G                            Rectangle    1.750 2.250                                  axis        2  rules naming it: 1
+    H                            Discrete     2.000 0.000 2.250 1.000 2.500 0.500 2.750 1.000 3.000 0.000 axis        -  rules naming it: 1
+    I                            Gaussian     3.000 0.200                                  axis        -  rules naming it: 1
+    J                            Cosine       3.250 0.650                                  axis     3.25  rules naming it: 1
+    K                            GaussianProduct 3.500 0.100 3.300 0.300                      axis        -  rules naming it: 1
+    L                            Spike        3.640 1.040                                  axis        -  rules naming it: 1
+    M                            Bell         4.000 0.250 3.000                            axis        -  rules naming it: 1
+    N                            PiShape      4.000 4.500 4.500 5.000                      axis      4.5  rules naming it: 1
+    O                            Concave      5.650 6.250                                  axis        -  rules naming it: 1
+    P                            SigmoidDifference 4.750 10.000 30.000 5.250                    axis        -  rules naming it: 1
+    Q                            SigmoidProduct 5.250 20.000 -10.000 5.750                   axis        -  rules naming it: 1
+    R                            Ramp         5.500 6.500                                  axis        -  rules naming it: 1
+    S                            SShape       5.500 6.500                                  axis        -  rules naming it: 1
+    T                            Sigmoid      6.000 20.000                                 axis        -  rules naming it: 1
+    certified 5 of 20; groups of distinct terms sharing an axis: none
+
+ObstacleAvoidance.fll :: mSteer  range [0, 1]  resolution 100  implication AlgebraicProduct  aggregation Maximum
+    left                         Ramp         1.000 0.000                                  axis        -  rules naming it: 1
+    right                        Ramp         0.000 1.000                                  axis        -  rules naming it: 1
+    certified 0 of 2; groups of distinct terms sharing an axis: none
+
+SimpleDimmer.fll :: Power  range [0, 1]  resolution 200  implication Minimum  aggregation Maximum
+    LOW                          Triangle     0.000 0.250 0.500                            axis     0.25  rules naming it: 1
+    MEDIUM                       Triangle     0.250 0.500 0.750                            axis      0.5  rules naming it: 1
+    HIGH                         Triangle     0.500 0.750 1.000                            axis     0.75  rules naming it: 1
+    certified 3 of 3; groups of distinct terms sharing an axis: none
+
+SimpleDimmerChained.fll :: Power  range [0, 1]  resolution 200  implication Minimum  aggregation Maximum
+    LOW                          Triangle     0.000 0.250 0.500                            axis     0.25  rules naming it: 1
+    MEDIUM                       Triangle     0.250 0.500 0.750                            axis      0.5  rules naming it: 1
+    HIGH                         Triangle     0.500 0.750 1.000                            axis     0.75  rules naming it: 1
+    certified 3 of 3; groups of distinct terms sharing an axis: none
+
+SimpleDimmerChained.fll :: InversePower  range [0, 1]  resolution 500  implication Minimum  aggregation Maximum
+    LOW                          Cosine       0.200 0.500                                  axis        -  rules naming it: 1
+    MEDIUM                       Cosine       0.500 0.500                                  axis      0.5  rules naming it: 1
+    HIGH                         Cosine       0.800 0.500                                  axis        -  rules naming it: 1
+    certified 1 of 3; groups of distinct terms sharing an axis: none
+
+SimpleDimmerInverse.fll :: Power  range [0, 1]  resolution 200  implication Minimum  aggregation Maximum
+    LOW                          Triangle     0.000 0.250 0.500                            axis     0.25  rules naming it: 1
+    MEDIUM                       Triangle     0.250 0.500 0.750                            axis      0.5  rules naming it: 1
+    HIGH                         Triangle     0.500 0.750 1.000                            axis     0.75  rules naming it: 1
+    certified 3 of 3; groups of distinct terms sharing an axis: none
+
+SimpleDimmerInverse.fll :: InversePower  range [0, 1]  resolution 500  implication Minimum  aggregation Maximum
+    LOW                          Cosine       0.200 0.500                                  axis        -  rules naming it: 1
+    MEDIUM                       Cosine       0.500 0.500                                  axis      0.5  rules naming it: 1
+    HIGH                         Cosine       0.800 0.500                                  axis        -  rules naming it: 1
+    certified 1 of 3; groups of distinct terms sharing an axis: none
+
+matlab/mam21.fll :: force  range [-5, 5]  resolution 200  implication Minimum  aggregation Maximum
+    negBig                       Bell         -5.000 1.670 8.000                           axis        -  rules naming it: 1
+    negSmall                     Bell         -1.670 1.670 8.000                           axis        -  rules naming it: 1
+    posSmall                     Bell         1.670 1.670 8.000                            axis        -  rules naming it: 1
+    posBig                       Bell         5.000 1.670 8.000                            axis        -  rules naming it: 1
+    certified 0 of 4; groups of distinct terms sharing an axis: none
+
+matlab/mam22.fll :: force  range [-5, 5]  resolution 200  implication Minimum  aggregation Maximum
+    negBig                       Bell         -5.000 1.670 8.000                           axis        -  rules naming it: 1
+    negSmall                     Bell         -1.670 1.670 8.000                           axis        -  rules naming it: 1
+    posSmall                     Bell         1.670 1.670 8.000                            axis        -  rules naming it: 1
+    posBig                       Bell         5.000 1.670 8.000                            axis        -  rules naming it: 1
+    certified 0 of 4; groups of distinct terms sharing an axis: none
+
+matlab/mam22.fll :: force2  range [-5, 5]  resolution 200  implication Minimum  aggregation Maximum
+    negBig2                      Bell         -3.000 1.670 8.000                           axis        -  rules naming it: 1
+    negSmall2                    Bell         -1.000 1.670 8.000                           axis        -  rules naming it: 1
+    posSmall2                    Bell         1.000 1.670 8.000                            axis        -  rules naming it: 1
+    posBig2                      Bell         3.000 1.670 8.000                            axis        -  rules naming it: 1
+    certified 0 of 4; groups of distinct terms sharing an axis: none
+
+matlab/shower.fll :: cold  range [-1, 1]  resolution 200  implication Minimum  aggregation Maximum
+    closeFast                    Triangle     -1.000 -0.600 -0.300                         axis        -  rules naming it: 1
+    closeSlow                    Triangle     -0.600 -0.300 0.000                          axis     -0.3  rules naming it: 3
+    steady                       Triangle     -0.300 0.000 0.300                           axis        0  rules naming it: 1
+    openSlow                     Triangle     0.000 0.300 0.600                            axis      0.3  rules naming it: 3
+    openFast                     Triangle     0.300 0.600 1.000                            axis        -  rules naming it: 1
+    certified 3 of 5; groups of distinct terms sharing an axis: none
+
+matlab/shower.fll :: hot  range [-1, 1]  resolution 200  implication Minimum  aggregation Maximum
+    closeFast                    Triangle     -1.000 -0.600 -0.300                         axis        -  rules naming it: 1
+    closeSlow                    Triangle     -0.600 -0.300 0.000                          axis     -0.3  rules naming it: 3
+    steady                       Triangle     -0.300 0.000 0.300                           axis        0  rules naming it: 1
+    openSlow                     Triangle     0.000 0.300 0.600                            axis      0.3  rules naming it: 3
+    openFast                     Triangle     0.300 0.600 1.000                            axis        -  rules naming it: 1
+    certified 3 of 5; groups of distinct terms sharing an axis: none
+
+matlab/tank.fll :: valve  range [-1, 1]  resolution 200  implication AlgebraicProduct  aggregation Maximum
+    close_fast                   Triangle     -1.000 -0.900 -0.800                         axis     -0.9  rules naming it: 1
+    close_slow                   Triangle     -0.600 -0.500 -0.400                         axis     -0.5  rules naming it: 1
+    no_change                    Triangle     -0.100 0.000 0.100                           axis        0  rules naming it: 1
+    open_slow                    Triangle     0.200 0.300 0.400                            axis      0.3  rules naming it: 1
+    open_fast                    Triangle     0.800 0.900 1.000                            axis      0.9  rules naming it: 1
+    certified 5 of 5; groups of distinct terms sharing an axis: none
+
+matlab/tank2.fll :: valve  range [-1, 1]  resolution 200  implication AlgebraicProduct  aggregation Maximum
+    close_fast                   Triangle     -1.000 -0.900 -0.800                         axis     -0.9  rules naming it: 1
+    close_slow                   Triangle     -0.600 -0.500 -0.400                         axis     -0.5  rules naming it: 1
+    no_change                    Triangle     -0.100 0.000 0.100                           axis        0  rules naming it: 0
+    open_slow                    Triangle     0.400 0.500 0.600                            axis      0.5  rules naming it: 1
+    open_fast                    Triangle     0.800 0.900 1.000                            axis      0.9  rules naming it: 1
+    certified 5 of 5; groups of distinct terms sharing an axis: none
+
+matlab/tipper.fll :: tip  range [0, 30]  resolution 200  implication Minimum  aggregation Maximum
+    cheap                        Triangle     0.000 5.000 10.000                           axis        5  rules naming it: 1
+    average                      Triangle     10.000 15.000 20.000                         axis       15  rules naming it: 1
+    generous                     Triangle     20.000 25.000 30.000                         axis       25  rules naming it: 1
+    certified 3 of 3; groups of distinct terms sharing an axis: none
+
+matlab/tipper1.fll :: tip  range [0, 30]  resolution 200  implication Minimum  aggregation Maximum
+    cheap                        Triangle     0.000 5.000 10.000                           axis        5  rules naming it: 1
+    average                      Triangle     10.000 15.000 20.000                         axis       15  rules naming it: 1
+    generous                     Triangle     20.000 25.000 30.000                         axis       25  rules naming it: 1
+    certified 3 of 3; groups of distinct terms sharing an axis: none
+
+octave/investment_portfolio.fll :: PercentageInStocks  range [0, 100]  resolution 200  implication EinsteinProduct  aggregation EinsteinSum
+    AboutFifteen                 Gaussian     15.000 10.000                                axis        -  rules naming it: 1
+    AboutFifty                   Gaussian     50.000 10.000                                axis       50  rules naming it: 2
+    AboutEightyFive              Gaussian     85.000 10.000                                axis        -  rules naming it: 1
+    certified 1 of 3; groups of distinct terms sharing an axis: none
+
+octave/mamdani_tip_calculator.fll :: Tip  range [0, 30]  resolution 200  implication Minimum  aggregation AlgebraicSum
+    AboutTenPercent              Gaussian     10.000 2.000                                 axis        -  rules naming it: 1
+    AboutFifteenPercent          Gaussian     15.000 2.000                                 axis       15  rules naming it: 2
+    AboutTwentyPercent           Gaussian     20.000 2.000                                 axis        -  rules naming it: 1
+    certified 1 of 3; groups of distinct terms sharing an axis: none
+
+octave/mamdani_tip_calculator.fll :: CheckPlusTip  range [1, 1.3]  resolution 200  implication Minimum  aggregation AlgebraicSum
+    PlusAboutTenPercent          Gaussian     1.100 0.020                                  axis        -  rules naming it: 1
+    PlusAboutFifteenPercent      Gaussian     1.150 0.020                                  axis     1.15  rules naming it: 2
+    PlusAboutTwentyPercent       Gaussian     1.200 0.020                                  axis        -  rules naming it: 1
+    certified 1 of 3; groups of distinct terms sharing an axis: none
+
+centroid outputs: 19; outputs' groups of two or more certified terms on one axis: 0
