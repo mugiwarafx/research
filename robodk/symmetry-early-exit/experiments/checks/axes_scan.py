@@ -1,7 +1,7 @@
 """Check 1: certified axes of every output term of the W1 corpus, the example controllers of pyfuzzylite.
 
 Reads the controller definitions shipped with pyfuzzylite and the certificate of the experiment
-package (flcommon.axis_of), unchanged.  No timing, no random inputs.  Run from the top folder of the repository:
+package (flcommon.axis_of), unchanged.  No timing, no random inputs.  Run from the folder that holds `experiments/`:
 
     experiments/reference/.venv/bin/python -B experiments/checks/axes_scan.py > experiments/checks/axes_scan.txt
 """

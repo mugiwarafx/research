@@ -10,7 +10,7 @@
 # experiments/follow-ups/results/laptop-i9-16cpu-32gb/, with the start time in every name.  Nothing is
 # overwritten.
 set -u
-ROOT=$(cd "$(dirname "$0")/../.." && pwd)   # the top folder of the repository
+ROOT=$(cd "$(dirname "$0")/../.." && pwd)   # the folder that holds experiments/
 SELF=$ROOT/experiments/follow-ups/laptop_e3_e4.sh
 PY=$ROOT/experiments/reference/.venv/bin/python
 OUT=$ROOT/experiments/follow-ups/results/laptop-i9-16cpu-32gb

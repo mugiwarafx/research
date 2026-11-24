@@ -37,7 +37,7 @@ older names.
 
 ## Running them
 
-`ROOT` below is the top folder of a copy of this repository on the machine that runs the experiments.
+`ROOT` below is the folder that holds `experiments/` in a copy of this repository, on the machine that runs the experiments.
 
 ### 1. Copy to the machine
 

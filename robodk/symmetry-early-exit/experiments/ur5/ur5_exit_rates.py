@@ -1,7 +1,7 @@
 """Phase 1 of experiments/ur5/PROTOCOL.md: how often the early exit applies to the joint controller on
 the NIST UR5 recordings. Nothing is timed.
 
-Run from the top folder of the repository:
+Run from the folder that holds `experiments/`:
 
     experiments/reference/.venv/bin/python -B experiments/ur5/ur5_exit_rates.py --out NEW_FOLDER
     experiments/reference/.venv/bin/python -B experiments/ur5/ur5_exit_rates.py --out NEW_FOLDER --quick
@@ -24,7 +24,7 @@ import sys
 import time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-ROOT = os.path.dirname(os.path.dirname(HERE))                 # the top folder of the repository
+ROOT = os.path.dirname(os.path.dirname(HERE))                 # the folder that holds experiments/
 REF = os.path.join(ROOT, "experiments", "reference")
 FOLLOW = os.path.join(ROOT, "experiments", "follow-ups")
 for _p in (FOLLOW, REF, HERE):

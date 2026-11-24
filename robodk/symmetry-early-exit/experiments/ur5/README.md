@@ -33,7 +33,7 @@ arm published by NIST. [PROTOCOL.md](PROTOCOL.md) fixed the design before any re
 
 The recordings go in `inputs/replication/nist-ur5/` (the main [`README.md`](../../README.md) says where to download
 them). Use Python 3.13.12 with the library versions of
-`experiments/reference/requirements-reference.txt`. From the top folder of the repository:
+`experiments/reference/requirements-reference.txt`. From the folder that holds `experiments/`:
 
 ```bash
 python -m pytest -q experiments/ur5/test_joint_controller.py

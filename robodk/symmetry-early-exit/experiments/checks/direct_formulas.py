@@ -9,7 +9,7 @@ forms that need only the firing height of each output term:
 
 S(a) is the sum of the samples of one clipped triangle and has a closed form on each grid (below).
 No timing and no random numbers.  Nothing in experiments/reference is modified.  Run from
-the top folder of the repository:
+the folder that holds `experiments/`:
 
     experiments/reference/.venv/bin/python -B experiments/checks/direct_formulas.py > experiments/checks/direct_formulas.txt
 """

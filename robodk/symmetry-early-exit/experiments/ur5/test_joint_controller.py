@@ -1,4 +1,4 @@
-"""Tests of the joint controller before Phase 1 runs. Run from the top folder of the repository:
+"""Tests of the joint controller before Phase 1 runs. Run from the folder that holds `experiments/`:
 
     experiments/reference/.venv/bin/python -m pytest -q experiments/ur5/test_joint_controller.py
 """
