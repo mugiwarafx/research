@@ -58,6 +58,19 @@
     text-align: left;
   }
 
+  header {
+    margin: 0 0 5mm;
+  }
+
+  header .kind {
+    margin: 0 0 2mm;
+  }
+
+  .byline {
+    margin: 0 0 0.6mm;
+    text-align: left;
+  }
+
   h2 {
     margin: 4.5mm 0 1.5mm;
     font-size: 12pt;
@@ -177,9 +190,12 @@
 <body>
 <main class="sheet">
 
+<header>
 <h1>Symmetry early exit for centroid defuzzification in Mamdani controllers</h1>
-
 <p class="kind">Implementation and reproducibility note</p>
+<p class="byline">Jordi Martí Ruiz (RoboDK Global), jordi@robodk.com, ORCID <a href="https://orcid.org/0009-0003-2070-8145">0009-0003-2070-8145</a></p>
+<p class="byline">© 2026 RoboDK Global S.L.U. The code, the protocols and the results are under the MIT license.</p>
+</header>
 
 <h2>Abstract</h2>
 
@@ -287,9 +303,11 @@
 
 <h2>4. Reproduction</h2>
 
-<p>The code and the result files are in the repository <a href="https://github.com/mugiwarafx/research/tree/main/robodk/symmetry-early-exit">github.com/mugiwarafx/research</a>, folder <code>robodk/symmetry-early-exit/</code>; the paths below are relative to that folder. The experiments are in three folders. <code>experiments/reference/</code> holds the symmetry check, the exact-arithmetic tests and the original benchmark: exit rates and early-exit timings for the example controllers and the left–right EEG controller, first run on the laptop. <code>experiments/follow-ups/</code> holds four later experiments, called E1 to E4 in its files: the direct formulas of the first two controllers (E1), the original benchmark repeated on the EC2 instance (E2), two terms on one axis (E3) and the exit rates for data set 2a (E4). <code>experiments/ur5/</code> holds the joint controller, its exit rates and its timings. In these files the tank controller is called <code>tank2</code> and the left–right EEG controller <code>governor</code>, and the two layouts of the joint controller are <code>passino</code> (with overlap) and <code>interior</code> (without).</p>
+<p>The code and the result files are in the repository <a href="https://github.com/mugiwarafx/research/tree/main/robodk/symmetry-early-exit">github.com/mugiwarafx/research</a>, folder <code>robodk/<wbr>symmetry-early-exit/<wbr></code>; the paths below are relative to that folder. The experiments are in three folders. <code>experiments/<wbr>reference/<wbr></code> holds the symmetry check, the exact-arithmetic tests and the original benchmark: exit rates and early-exit timings for the example controllers and the left–right EEG controller, first run on the laptop. <code>experiments/<wbr>follow-ups/<wbr></code> holds four later experiments, called E1 to E4 in its files: the direct formulas of the first two controllers (E1), the original benchmark repeated on the EC2 instance (E2), two terms on one axis (E3) and the exit rates for data set 2a (E4). <code>experiments/<wbr>ur5/<wbr></code> holds the joint controller, its exit rates and its timings. In these files the tank controller is called <code>tank2</code> and the left–right EEG controller <code>governor</code>, and the two layouts of the joint controller are <code>passino</code> (with overlap) and <code>interior</code> (without).</p>
 
-<p>Use Python 3.13.12 and the library versions pinned in <code>experiments/reference/requirements-reference.txt</code>. Each folder has a <code>README.md</code> with its commands and a <code>REPORT.md</code> with the full results, and each of the last two a <code>PROTOCOL.md</code>, the design of each experiment written before it ran. The <code>README.md</code> of <code>robodk/symmetry-early-exit/</code> says where the input files go and describes the machines. <code>paper/figures/make_figures.py</code> draws Figures 2 to 4, and the notebook <code>paper/note.ipynb</code> checks the statements of sections 1 to 3 on this code. The recordings are public: <a href="https://www.bbci.de/competition/iv/">BCI Competition IV data sets 2a and 2b</a> and the robot recordings of NIST [5]. E4 also reads three participants of <a href="https://physionet.org/content/eegmmidb/1.0.0/">PhysioNet EEG Motor Movement/Imagery</a>, which this note does not report.</p>
+<p>Use Python 3.13.12 and the library versions pinned in <code>experiments/<wbr>reference/<wbr>requirements-reference.txt</code>. Each folder has a <code>README.md</code> with its commands and a <code>REPORT.md</code> with the full results, and each of the last two a <code>PROTOCOL.md</code>, the design of each experiment written before it ran. The <code>README.md</code> of <code>robodk/<wbr>symmetry-early-exit/<wbr></code> says where the input files go and describes the machines. <code>paper/<wbr>figures/<wbr>make_figures.py</code> draws Figures 2 to 4, and the notebook <code>paper/<wbr>note.ipynb</code> checks the statements of sections 1 to 3 on this code. The recordings are public: <a href="https://www.bbci.de/competition/iv/">BCI Competition IV data sets 2a and 2b</a> and the robot recordings of NIST [5]. E4 also reads three participants of <a href="https://physionet.org/content/eegmmidb/1.0.0/">PhysioNet EEG Motor Movement/Imagery</a>, which this note does not report.</p>
+
+<p><b>Use of AI tools.</b> The code, the experiments and the text of this note were developed under the author's direction with Claude, an AI assistant made by Anthropic (models Claude Fable 5.2 and Claude Opus 5.5). The author takes full responsibility for the content.</p>
 
 <h2>References</h2>
 

@@ -11,7 +11,8 @@ keeps the text, the tables and the figures, not the page layout.
 
 The note uses a small subset of Markdown, and only that subset is supported:
 
-- `# Title`, then one line with the kind of document; `## Section`.
+- `# Title`, then one line with the kind of document, then optional lines such as the authors and a
+  copyright notice, each its own paragraph; `## Section`.
 - Paragraphs with `**bold**`, `_italic_`, `` `code` `` and `[text](address)`.
 - A figure: a paragraph with only `![description](file)`, followed by a paragraph that starts with
   `**Figure N.**` and is its caption.
@@ -88,6 +89,19 @@ CSS = """
   .kind {
     margin: 0 0 5mm;
     font-style: italic;
+    text-align: left;
+  }
+
+  header {
+    margin: 0 0 5mm;
+  }
+
+  header .kind {
+    margin: 0 0 2mm;
+  }
+
+  .byline {
+    margin: 0 0 0.6mm;
     text-align: left;
   }
 
@@ -267,7 +281,8 @@ def inline(text, letters=True):
     out = []
     for part in SPANS.split(text):
         if part.startswith("`") and part.endswith("`") and len(part) > 2:
-            out.append("<code>" + html.escape(part[1:-1], quote=False) + "</code>")
+            # A long path may break after a slash, so that justified lines keep even spacing.
+            out.append("<code>" + html.escape(part[1:-1], quote=False).replace("/", "/<wbr>") + "</code>")
             continue
         link = re.fullmatch(r"\[([^\]]+)\]\(([^)\s]+)\)", part)
         if link:
@@ -305,9 +320,13 @@ def build(source):
         image = re.fullmatch(r"!\[(.*?)\]\((\S+?)\)", block)
         if block.startswith("# "):
             title = block[2:].strip()
-            out.append(f"<h1>{inline(title)}</h1>")
-            out.append(f'<p class="kind">{inline(following)}</p>')
-            i += 1
+            head = [f"<h1>{inline(title)}</h1>", f'<p class="kind">{inline(following)}</p>']
+            i += 2
+            while not blocks[i].startswith("## "):                # names and notices: no letter is a variable
+                head.append(f'<p class="byline">{inline(blocks[i], letters=False)}</p>')
+                i += 1
+            out.append("<header>\n" + "\n".join(head) + "\n</header>")
+            continue
         elif block.startswith("## "):
             if i == last_heading:
                 references = True
