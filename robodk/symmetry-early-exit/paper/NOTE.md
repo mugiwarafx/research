@@ -2,6 +2,10 @@
 
 Implementation and reproducibility note
 
+Jordi Martí Ruiz (RoboDK Global), jordi@robodk.com, ORCID [0009-0003-2070-8145](https://orcid.org/0009-0003-2070-8145)
+
+© 2026 RoboDK Global S.L.U. The code, the protocols and the results are under the MIT license.
+
 ## Abstract
 
 A Mamdani fuzzy controller with a centroid defuzzifier can skip aggregating and sampling its output when the output terms of all fired rules share a symmetry axis and the sample grid preserves that symmetry: the centroid is then the axis. We give the conditions for this early exit and time it on three controllers, against sampling and against a direct formula, a closed-form expression that gives the same sampled centroid from the rule activations without sampling the output. On a published example controller for the water level of a tank, with uniformly drawn inputs, 65% of the inferences took the early exit and the time per inference fell by a factor of 2.14. With the direct formula it fell by a factor of 172. On two controllers fed with recorded data, from EEG and from a robot arm, the direct formula was again faster than the early exit: 21 to 84 times with a general-purpose library and 1.8 to 3.3 times with a minimal engine (medians over participants or joints), also where the output terms overlap. The gain from the early exit depends on how often it applies and on the cost of sampling.
@@ -90,6 +94,8 @@ We timed both layouts on the EC2 instance, on 300 consecutive readings of one re
 The code and the result files are in the repository [github.com/mugiwarafx/research](https://github.com/mugiwarafx/research/tree/main/robodk/symmetry-early-exit), folder `robodk/symmetry-early-exit/`; the paths below are relative to that folder. The experiments are in three folders. `experiments/reference/` holds the symmetry check, the exact-arithmetic tests and the original benchmark: exit rates and early-exit timings for the example controllers and the left–right EEG controller, first run on the laptop. `experiments/follow-ups/` holds four later experiments, called E1 to E4 in its files: the direct formulas of the first two controllers (E1), the original benchmark repeated on the EC2 instance (E2), two terms on one axis (E3) and the exit rates for data set 2a (E4). `experiments/ur5/` holds the joint controller, its exit rates and its timings. In these files the tank controller is called `tank2` and the left–right EEG controller `governor`, and the two layouts of the joint controller are `passino` (with overlap) and `interior` (without).
 
 Use Python 3.13.12 and the library versions pinned in `experiments/reference/requirements-reference.txt`. Each folder has a `README.md` with its commands and a `REPORT.md` with the full results, and each of the last two a `PROTOCOL.md`, the design of each experiment written before it ran. The `README.md` of `robodk/symmetry-early-exit/` says where the input files go and describes the machines. `paper/figures/make_figures.py` draws Figures 2 to 4, and the notebook `paper/note.ipynb` checks the statements of sections 1 to 3 on this code. The recordings are public: [BCI Competition IV data sets 2a and 2b](https://www.bbci.de/competition/iv/) and the robot recordings of NIST [5]. E4 also reads three participants of [PhysioNet EEG Motor Movement/Imagery](https://physionet.org/content/eegmmidb/1.0.0/), which this note does not report.
+
+**Use of AI tools.** The code, the experiments and the text of this note were developed under the author's direction with Claude, an AI assistant made by Anthropic (models Claude Fable 5.2 and Claude Opus 5.5). The author takes full responsibility for the content.
 
 ## References
 

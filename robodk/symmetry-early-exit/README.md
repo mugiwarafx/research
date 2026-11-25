@@ -7,7 +7,7 @@ terms that share that axis. The note states when this is exact and measures what
 controllers: a tank controller with random inputs, a left–right EEG controller on EEG recordings and a
 joint controller on recordings of a robot arm.
 
-Everything in this folder is under the [MIT license](../../LICENSE) of the repository. The recordings
+This study belongs to RoboDK Global S.L.U. and is under the [MIT license](../LICENSE). The recordings
 are not included and keep their own licences; [Data](#data) says where to get them.
 
 - **Read the note:** [`paper/NOTE.md`](paper/NOTE.md), or [`paper/NOTE.pdf`](paper/NOTE.pdf) to print.
