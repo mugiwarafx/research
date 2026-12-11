@@ -4,7 +4,7 @@ Implementation and reproducibility note
 
 Jordi Martí Ruiz (RoboDK Global), jordi@robodk.com, ORCID [0009-0003-2070-8145](https://orcid.org/0009-0003-2070-8145)
 
-© 2026 RoboDK Global S.L.U. The code, the protocols and the results are under the MIT license.
+© 2026 RoboDK Global S.L.U. The code, the protocols and the results are under the MIT license. Permission is granted to arXiv.org to distribute this article under its perpetual, non-exclusive distribution license.
 
 ## Abstract
 
@@ -110,3 +110,4 @@ Use Python 3.13.12 and the library versions pinned in `experiments/reference/req
 [5] H. Qiao and B. A. Weiss. Degradation Measurement of Robot Arm Position Accuracy, data set. National Institute of Standards and Technology (2019). [doi:10.18434/M31962](https://doi.org/10.18434/M31962)
 
 [6] O. Cordón, F. Herrera and I. Zwir. Linguistic modeling by hierarchical systems of linguistic rules. _IEEE Transactions on Fuzzy Systems_ 10(1), 2–20 (2002). [doi:10.1109/91.983275](https://doi.org/10.1109/91.983275)
+
